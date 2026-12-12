@@ -47,5 +47,8 @@ def screen(decisions):
     return ProfileDecisions(decisions.engine, decisions.training_sha256, kept, pending)
 
 
-def profile(events, examples=None, encoder=None):
-    return screen(prepare(events, examples, encoder))
+def profile(events, examples=None, encoder=None, feedback=None):
+    from .feedback import personalize
+    from .generalize import refine
+    result = refine(events, screen(prepare(events, examples, encoder, with_scores=True)))
+    return personalize(events, result, feedback) if feedback is not None else result

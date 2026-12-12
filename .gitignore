@@ -20,6 +20,15 @@
 !benchmark/README.md
 !benchmark/RESULTS.md
 !benchmark/results.json
+!benchmark/v5/
+!benchmark/v5/*.py
+!benchmark/v5/dev.jsonl
+!benchmark/v5/blind.jsonl
+!benchmark/v5/confirm.jsonl
+!benchmark/v5/first.json
+!benchmark/v5/splits.json
+!benchmark/v5/results.json
+!benchmark/v5/README.md
 !benchmark/v4/
 !benchmark/v4/*.py
 !benchmark/v4/train.jsonl

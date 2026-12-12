@@ -1,0 +1,300 @@
+{"id":"d5_0001","family":"d501","lang":"zh","case":"negative","context":"","text":"把会议室预约记录里的重复项合并一下。","labels":[],"limits":[]}
+{"id":"d5_0002","family":"d501","lang":"zh","case":"direct","context":"把会议室预约记录里的重复项合并一下。","text":"挑周一上午的记录试跑，没问题再处理整周。","labels":["pilot"],"limits":[]}
+{"id":"d5_0003","family":"d501","lang":"zh","case":"negative","context":"挑周一上午的记录试跑，没问题再处理整周。","text":"哪一列标着预约已取消？","labels":[],"limits":[]}
+{"id":"d5_0004","family":"d501","lang":"zh","case":"mixed","context":"哪一列标着预约已取消？","text":"只动预约状态这一列，其余列别改。把修改预览给我看，我点头了才能落表。","labels":["preserve"],"limits":["handoff"]}
+{"id":"d5_0005","family":"d501","lang":"zh","case":"negative","context":"只动预约状态这一列，其余列别改。把修改预览给我看，我点头了才能落表。","text":"行。","labels":[],"limits":[]}
+{"id":"d5_0006","family":"d502","lang":"zh","case":"negative","context":"","text":"我想办一个周末的旧书交换会，场地差不多能放六张桌子。","labels":[],"limits":[]}
+{"id":"d5_0007","family":"d502","lang":"zh","case":"paraphrase","context":"我想办一个周末的旧书交换会，场地差不多能放六张桌子。","text":"按书的类型分桌和按读者年龄分桌，各有什么利弊？","labels":["compare"],"limits":[]}
+{"id":"d5_0008","family":"d502","lang":"zh","case":"direct","context":"按书的类型分桌和按读者年龄分桌，各有什么利弊？","text":"给志愿者的说明控制在三行以内。","labels":["brevity"],"limits":[]}
+{"id":"d5_0009","family":"d502","lang":"zh","case":"quoted","context":"给志愿者的说明控制在三行以内。","text":"一张传单上写着“记得保留原版”，这里的原版是指什么？","labels":[],"limits":[]}
+{"id":"d5_0010","family":"d502","lang":"zh","case":"counter","context":"一张传单上写着“记得保留原版”，这里的原版是指什么？","text":"给摊主的那份展开写，把每个环节都讲透。","labels":[],"limits":["brevity"]}
+{"id":"d5_0011","family":"d503","lang":"zh","case":"direct","context":"","text":"帮我挑出这个小程序上线前非修不可的问题。","labels":["triage"],"limits":[]}
+{"id":"d5_0012","family":"d503","lang":"zh","case":"negative","context":"帮我挑出这个小程序上线前非修不可的问题。","text":"积分兑换那个也算吗？","labels":[],"limits":[]}
+{"id":"d5_0013","family":"d503","lang":"zh","case":"paraphrase","context":"积分兑换那个也算吗？","text":"把刚才那次闪退在真机上复现一遍，记下系统版本和操作路径。","labels":["precision"],"limits":[]}
+{"id":"d5_0014","family":"d503","lang":"zh","case":"negative","context":"把刚才那次闪退在真机上复现一遍，记下系统版本和操作路径。","text":"安卓端呢？","labels":[],"limits":[]}
+{"id":"d5_0015","family":"d503","lang":"zh","case":"mixed","context":"安卓端呢？","text":"剩下的样式问题不用再排查了，直接修，小地方你拿主意就行。","labels":["handoff"],"limits":["triage"]}
+{"id":"d5_0016","family":"d504","lang":"zh","case":"negative","context":"","text":"能帮我把这段展签译成英文吗？","labels":[],"limits":[]}
+{"id":"d5_0017","family":"d504","lang":"zh","case":"paraphrase","context":"能帮我把这段展签译成英文吗？","text":"隔壁展厅那块的口吻就挺好，这一块也照着它写。","labels":["reference"],"limits":[]}
+{"id":"d5_0018","family":"d504","lang":"zh","case":"negative","context":"隔壁展厅那块的口吻就挺好，这一块也照着它写。","text":"作品名用斜体吗？","labels":[],"limits":[]}
+{"id":"d5_0019","family":"d504","lang":"zh","case":"counter","context":"作品名用斜体吗？","text":"下一块别再学刚才的调子了，换个写法。","labels":[],"limits":["reference"]}
+{"id":"d5_0020","family":"d504","lang":"zh","case":"negative","context":"下一块别再学刚才的调子了，换个写法。","text":"嗯，再来一版。","labels":[],"limits":[]}
+{"id":"d5_0021","family":"d505","lang":"zh","case":"direct","context":"","text":"做个每月都能套用的家庭收支表模板。","labels":["reuse"],"limits":[]}
+{"id":"d5_0022","family":"d505","lang":"zh","case":"negative","context":"做个每月都能套用的家庭收支表模板。","text":"宠物开销放哪儿？","labels":[],"limits":[]}
+{"id":"d5_0023","family":"d505","lang":"zh","case":"quoted","context":"宠物开销放哪儿？","text":"备注里有一句“不要备份”，帮我把这句话翻成日语。","labels":[],"limits":[]}
+{"id":"d5_0024","family":"d505","lang":"zh","case":"mixed","context":"备注里有一句“不要备份”，帮我把这句话翻成日语。","text":"存一份调整前的表，再拿三个月的账单核对一下总额。","labels":["archive","precision"],"limits":[]}
+{"id":"d5_0025","family":"d505","lang":"zh","case":"counter","context":"存一份调整前的表，再拿三个月的账单核对一下总额。","text":"旅行花销那张只做这一次就好，不用留成模板。","labels":[],"limits":["reuse"]}
+{"id":"d5_0026","family":"d506","lang":"zh","case":"negative","context":"","text":"我在给团队选一个画时序图的工具。","labels":[],"limits":[]}
+{"id":"d5_0027","family":"d506","lang":"zh","case":"paraphrase","context":"我在给团队选一个画时序图的工具。","text":"好几年没人发版的就别往名单里放了。","labels":["tools"],"limits":[]}
+{"id":"d5_0028","family":"d506","lang":"zh","case":"mixed","context":"好几年没人发版的就别往名单里放了。","text":"排前两名的上手难度和导出效果放一起比一比，四句话说完。","labels":["compare","brevity"],"limits":[]}
+{"id":"d5_0029","family":"d506","lang":"zh","case":"negative","context":"排前两名的上手难度和导出效果放一起比一比，四句话说完。","text":"能离线用吗？","labels":[],"limits":[]}
+{"id":"d5_0030","family":"d506","lang":"zh","case":"counter","context":"能离线用吗？","text":"这回不考虑有多少人在用，能跑在旧电脑上就行。","labels":[],"limits":["tools"]}
+{"id":"d5_0031","family":"d507","lang":"zh","case":"direct","context":"","text":"把开头的称呼换了就行，正文原样留下。","labels":["preserve"],"limits":[]}
+{"id":"d5_0032","family":"d507","lang":"zh","case":"negative","context":"把开头的称呼换了就行，正文原样留下。","text":"末尾那个日期是活动当天吗？","labels":[],"limits":[]}
+{"id":"d5_0033","family":"d507","lang":"zh","case":"counter","context":"末尾那个日期是活动当天吗？","text":"算了，从头到尾重新写一份邀请函。","labels":[],"limits":["preserve"]}
+{"id":"d5_0034","family":"d507","lang":"zh","case":"negative","context":"算了，从头到尾重新写一份邀请函。","text":"主题换成春季观鸟。","labels":[],"limits":[]}
+{"id":"d5_0035","family":"d507","lang":"zh","case":"paraphrase","context":"主题换成春季观鸟。","text":"名字和场次都定好了，剩下的细节你看着办，直接出成稿。","labels":["handoff"],"limits":[]}
+{"id":"d5_0036","family":"d508","lang":"zh","case":"negative","context":"","text":"这个照片整理脚本能按拍摄月份建文件夹吗？","labels":[],"limits":[]}
+{"id":"d5_0037","family":"d508","lang":"zh","case":"counter","context":"这个照片整理脚本能按拍摄月份建文件夹吗？","text":"不挑几张试了，直接处理整个相册。","labels":[],"limits":["pilot"]}
+{"id":"d5_0038","family":"d508","lang":"zh","case":"negative","context":"不挑几张试了，直接处理整个相册。","text":"没有拍摄日期的怎么办？","labels":[],"limits":[]}
+{"id":"d5_0039","family":"d508","lang":"zh","case":"paraphrase","context":"没有拍摄日期的怎么办？","text":"按原来的目录再留一套底片，我想随时能退回去。","labels":["archive"],"limits":[]}
+{"id":"d5_0040","family":"d508","lang":"zh","case":"quoted","context":"按原来的目录再留一套底片，我想随时能退回去。","text":"日志里那行“跳过检查”是哪个函数打出来的？","labels":[],"limits":[]}
+{"id":"d5_0041","family":"d509","lang":"zh","case":"negative","context":"","text":"我需要给烘焙班的学员发个课前提醒。","labels":[],"limits":[]}
+{"id":"d5_0042","family":"d509","lang":"zh","case":"direct","context":"我需要给烘焙班的学员发个课前提醒。","text":"写短点，手机一屏能看完。","labels":["brevity"],"limits":[]}
+{"id":"d5_0043","family":"d509","lang":"zh","case":"paraphrase","context":"写短点，手机一屏能看完。","text":"下周换种面包也要发，把品名和材料做成能替换的空位吧。","labels":["reuse"],"limits":[]}
+{"id":"d5_0044","family":"d509","lang":"zh","case":"negative","context":"下周换种面包也要发，把品名和材料做成能替换的空位吧。","text":"牛奶可以用燕麦奶代替吗？","labels":[],"limits":[]}
+{"id":"d5_0045","family":"d509","lang":"zh","case":"mixed","context":"牛奶可以用燕麦奶代替吗？","text":"别照公众号那篇的风格写，改材料说明就够了，其他段落不动。","labels":["preserve"],"limits":["reference"]}
+{"id":"d5_0046","family":"d510","lang":"zh","case":"direct","context":"","text":"查一下这几条引文是否都能在原书里找到。","labels":["precision"],"limits":[]}
+{"id":"d5_0047","family":"d510","lang":"zh","case":"negative","context":"查一下这几条引文是否都能在原书里找到。","text":"第三条呢？","labels":[],"limits":[]}
+{"id":"d5_0048","family":"d510","lang":"zh","case":"paraphrase","context":"第三条呢？","text":"附上每句在这一版书里的页码，我好翻过去看。","labels":["precision"],"limits":[]}
+{"id":"d5_0049","family":"d510","lang":"zh","case":"quoted","context":"附上每句在这一版书里的页码，我好翻过去看。","text":"导师的原话是“先把缺口找出来”。这句话怎么理解？","labels":[],"limits":[]}
+{"id":"d5_0050","family":"d510","lang":"zh","case":"counter","context":"导师的原话是“先把缺口找出来”。这句话怎么理解？","text":"剩下的先按现成页码填，别再查证了。","labels":[],"limits":["precision"]}
+{"id":"d5_0051","family":"d511","lang":"zh","case":"negative","context":"","text":"帮我规划一条周五晚上的骑行路线。","labels":[],"limits":[]}
+{"id":"d5_0052","family":"d511","lang":"zh","case":"paraphrase","context":"帮我规划一条周五晚上的骑行路线。","text":"沿河走快还是走老城区快？红灯和坡度也一起考虑。","labels":["compare"],"limits":[]}
+{"id":"d5_0053","family":"d511","lang":"zh","case":"negative","context":"沿河走快还是走老城区快？红灯和坡度也一起考虑。","text":"到桥头大概几点？","labels":[],"limits":[]}
+{"id":"d5_0054","family":"d511","lang":"zh","case":"counter","context":"到桥头大概几点？","text":"后半程就走绿道吧，不用再比路线了。","labels":[],"limits":["compare"]}
+{"id":"d5_0055","family":"d511","lang":"zh","case":"negative","context":"后半程就走绿道吧，不用再比路线了。","text":"回程呢？","labels":[],"limits":[]}
+{"id":"d5_0056","family":"d512","lang":"zh","case":"direct","context":"","text":"推荐几个社区里用得多的静态站点生成器。","labels":["tools"],"limits":[]}
+{"id":"d5_0057","family":"d512","lang":"zh","case":"negative","context":"推荐几个社区里用得多的静态站点生成器。","text":"其中哪些能直接写 Markdown？","labels":[],"limits":[]}
+{"id":"d5_0058","family":"d512","lang":"zh","case":"quoted","context":"其中哪些能直接写 Markdown？","text":"有人说“别管热度”，这条评论在回谁？","labels":[],"limits":[]}
+{"id":"d5_0059","family":"d512","lang":"zh","case":"paraphrase","context":"有人说“别管热度”，这条评论在回谁？","text":"拿一篇带脚注的老文章迁过去看看效果，再决定要不要搬整站。","labels":["pilot"],"limits":[]}
+{"id":"d5_0060","family":"d512","lang":"zh","case":"mixed","context":"拿一篇带脚注的老文章迁过去看看效果，再决定要不要搬整站。","text":"迁之前把旧站打个包留好，等我确认再开工。","labels":["archive"],"limits":["handoff"]}
+{"id":"d5_0061","family":"d513","lang":"zh","case":"negative","context":"","text":"能把这份器材清单变成仓库盘点表吗？","labels":[],"limits":[]}
+{"id":"d5_0062","family":"d513","lang":"zh","case":"paraphrase","context":"能把这份器材清单变成仓库盘点表吗？","text":"先告诉我，照现在的字段，月底盘点还缺哪些关键信息？","labels":["triage"],"limits":[]}
+{"id":"d5_0063","family":"d513","lang":"zh","case":"negative","context":"先告诉我，照现在的字段，月底盘点还缺哪些关键信息？","text":"条码是贴在盒子上还是架子上？","labels":[],"limits":[]}
+{"id":"d5_0064","family":"d513","lang":"zh","case":"counter","context":"条码是贴在盒子上还是架子上？","text":"别再列缺项了，直接把空着的栏目补上。","labels":[],"limits":["triage"]}
+{"id":"d5_0065","family":"d513","lang":"zh","case":"negative","context":"别再列缺项了，直接把空着的栏目补上。","text":"对，就这个意思。","labels":[],"limits":[]}
+{"id":"d5_0066","family":"d514","lang":"zh","case":"negative","context":"","text":"我想用剪纸做一张新年贺卡。","labels":[],"limits":[]}
+{"id":"d5_0067","family":"d514","lang":"zh","case":"paraphrase","context":"我想用剪纸做一张新年贺卡。","text":"字和图的摆法就学我刚传上来的那张。","labels":["reference"],"limits":[]}
+{"id":"d5_0068","family":"d514","lang":"zh","case":"paraphrase","context":"字和图的摆法就学我刚传上来的那张。","text":"里面那一页也按我上一条说的来。","labels":["reference"],"limits":[]}
+{"id":"d5_0069","family":"d514","lang":"zh","case":"negative","context":"里面那一页也按我上一条说的来。","text":"兔子的耳朵能再长一点吗？","labels":[],"limits":[]}
+{"id":"d5_0070","family":"d514","lang":"zh","case":"counter","context":"兔子的耳朵能再长一点吗？","text":"成品覆盖这份草稿就好，不用把草稿另存下来。","labels":[],"limits":["archive"]}
+{"id":"d5_0071","family":"d515","lang":"zh","case":"direct","context":"","text":"读书会流程你来定，不用每一步都问我。","labels":["handoff"],"limits":[]}
+{"id":"d5_0072","family":"d515","lang":"zh","case":"negative","context":"读书会流程你来定，不用每一步都问我。","text":"如果只有四个人来呢？","labels":[],"limits":[]}
+{"id":"d5_0073","family":"d515","lang":"zh","case":"negative","context":"如果只有四个人来呢？","text":"那就放在窗边吧。","labels":[],"limits":[]}
+{"id":"d5_0074","family":"d515","lang":"zh","case":"mixed","context":"那就放在窗边吧。","text":"帮我过一眼，还有哪些会让活动办不下去的漏洞？只写最要紧的两条。","labels":["triage","brevity"],"limits":[]}
+{"id":"d5_0075","family":"d515","lang":"zh","case":"counter","context":"帮我过一眼，还有哪些会让活动办不下去的漏洞？只写最要紧的两条。","text":"暂时停在这里，等我确认再往下做。","labels":[],"limits":["handoff"]}
+{"id":"d5_0076","family":"d516","lang":"zh","case":"negative","context":"","text":"我的播客开头有一段空白，能剪掉吗？","labels":[],"limits":[]}
+{"id":"d5_0077","family":"d516","lang":"zh","case":"quoted","context":"我的播客开头有一段空白，能剪掉吗？","text":"节目里有嘉宾说“先试一小段”，这句话是几分几秒出现的？","labels":[],"limits":[]}
+{"id":"d5_0078","family":"d516","lang":"zh","case":"counter","context":"节目里有嘉宾说“先试一小段”，这句话是几分几秒出现的？","text":"这批录音不用试剪了，所有集数一起处理。","labels":[],"limits":["pilot"]}
+{"id":"d5_0079","family":"d516","lang":"zh","case":"mixed","context":"这批录音不用试剪了，所有集数一起处理。","text":"降噪先拿一期做样片，测过前后的底噪数值再用于其余几期。","labels":["pilot","precision"],"limits":[]}
+{"id":"d5_0080","family":"d516","lang":"zh","case":"negative","context":"降噪先拿一期做样片，测过前后的底噪数值再用于其余几期。","text":"那一集多长？","labels":[],"limits":[]}
+{"id":"d5_0081","family":"d517","lang":"zh","case":"negative","context":"","text":"给社团报销写个文件重命名脚本。","labels":[],"limits":[]}
+{"id":"d5_0082","family":"d517","lang":"zh","case":"direct","context":"给社团报销写个文件重命名脚本。","text":"写成能反复用的命令行工具，每回传个目录进去就行。","labels":["reuse"],"limits":[]}
+{"id":"d5_0083","family":"d517","lang":"zh","case":"paraphrase","context":"写成能反复用的命令行工具，每回传个目录进去就行。","text":"第三方库要挑还有人在修 bug 的。","labels":["tools"],"limits":[]}
+{"id":"d5_0084","family":"d517","lang":"zh","case":"negative","context":"第三方库要挑还有人在修 bug 的。","text":"Windows 上怎么调？","labels":[],"limits":[]}
+{"id":"d5_0085","family":"d517","lang":"zh","case":"mixed","context":"Windows 上怎么调？","text":"临时导出那段只用这一次，不用封装，库有没有人维护也无所谓。","labels":[],"limits":["tools","reuse"]}
+{"id":"d5_0086","family":"d518","lang":"zh","case":"direct","context":"","text":"把两个班次的交接方案对照一下。","labels":["compare"],"limits":[]}
+{"id":"d5_0087","family":"d518","lang":"zh","case":"negative","context":"把两个班次的交接方案对照一下。","text":"第二个班次是谁锁门？","labels":[],"limits":[]}
+{"id":"d5_0088","family":"d518","lang":"zh","case":"quoted","context":"第二个班次是谁锁门？","text":"交接本上那句“等我批准再动”，换个礼貌点的说法。","labels":[],"limits":[]}
+{"id":"d5_0089","family":"d518","lang":"zh","case":"counter","context":"交接本上那句“等我批准再动”，换个礼貌点的说法。","text":"不用再做对照了，就按早班的安排写。","labels":[],"limits":["compare"]}
+{"id":"d5_0090","family":"d518","lang":"zh","case":"paraphrase","context":"不用再做对照了，就按早班的安排写。","text":"版式跟上个月贴在门上的那张一样，大家看得惯。","labels":["reference"],"limits":[]}
+{"id":"d5_0091","family":"d519","lang":"zh","case":"negative","context":"","text":"这份菜谱能改成四人份的吗？","labels":[],"limits":[]}
+{"id":"d5_0092","family":"d519","lang":"zh","case":"counter","context":"这份菜谱能改成四人份的吗？","text":"单位换算先凭印象写，不必核实。","labels":[],"limits":["precision"]}
+{"id":"d5_0093","family":"d519","lang":"zh","case":"negative","context":"单位换算先凭印象写，不必核实。","text":"两勺够吗？","labels":[],"limits":[]}
+{"id":"d5_0094","family":"d519","lang":"zh","case":"mixed","context":"两勺够吗？","text":"还是按包装标注重新算一遍，顺便找找步骤里漏了哪些配料。","labels":["precision","triage"],"limits":[]}
+{"id":"d5_0095","family":"d519","lang":"zh","case":"negative","context":"还是按包装标注重新算一遍，顺便找找步骤里漏了哪些配料。","text":"行，接着说。","labels":[],"limits":[]}
+{"id":"d5_0096","family":"d520","lang":"zh","case":"paraphrase","context":"","text":"改地图之前先给当前版本拍个快照，回头还能恢复。","labels":["archive"],"limits":[]}
+{"id":"d5_0097","family":"d520","lang":"zh","case":"negative","context":"改地图之前先给当前版本拍个快照，回头还能恢复。","text":"这个图标代表饮水处吗？","labels":[],"limits":[]}
+{"id":"d5_0098","family":"d520","lang":"zh","case":"direct","context":"这个图标代表饮水处吗？","text":"只换图例里的字，图标和路线都保留。","labels":["preserve"],"limits":[]}
+{"id":"d5_0099","family":"d520","lang":"zh","case":"counter","context":"只换图例里的字，图标和路线都保留。","text":"这次不留任何旧版，直接覆盖。","labels":[],"limits":["archive"]}
+{"id":"d5_0100","family":"d520","lang":"zh","case":"negative","context":"这次不留任何旧版，直接覆盖。","text":"那个蓝色可以再深一点吗？","labels":[],"limits":[]}
+{"id":"d5_0101","family":"d521","lang":"zh","case":"negative","context":"","text":"我刚接手一个老项目，想把构建流程搬到云端。","labels":[],"limits":[]}
+{"id":"d5_0102","family":"d521","lang":"zh","case":"paraphrase","context":"我刚接手一个老项目，想把构建流程搬到云端。","text":"现有配置里，哪些地方会卡住迁移？按影响大小排一下。","labels":["triage"],"limits":[]}
+{"id":"d5_0103","family":"d521","lang":"zh","case":"negative","context":"现有配置里，哪些地方会卡住迁移？按影响大小排一下。","text":"缓存目录怎么设？","labels":[],"limits":[]}
+{"id":"d5_0104","family":"d521","lang":"zh","case":"mixed","context":"缓存目录怎么设？","text":"你自己挑个小模块先迁，跑通就继续搬其余的，不用等我回复。","labels":["pilot","handoff"],"limits":[]}
+{"id":"d5_0105","family":"d521","lang":"zh","case":"negative","context":"你自己挑个小模块先迁，跑通就继续搬其余的，不用等我回复。","text":"好的。","labels":[],"limits":[]}
+{"id":"d5_0106","family":"d522","lang":"zh","case":"direct","context":"","text":"演讲稿的结构请照这篇获奖稿来。","labels":["reference"],"limits":[]}
+{"id":"d5_0107","family":"d522","lang":"zh","case":"negative","context":"演讲稿的结构请照这篇获奖稿来。","text":"中间能穿插一个现场提问吗？","labels":[],"limits":[]}
+{"id":"d5_0108","family":"d522","lang":"zh","case":"counter","context":"中间能穿插一个现场提问吗？","text":"这里别压缩，把铺垫、提问和收尾都写得详细些。","labels":[],"limits":["brevity"]}
+{"id":"d5_0109","family":"d522","lang":"zh","case":"paraphrase","context":"这里别压缩，把铺垫、提问和收尾都写得详细些。","text":"结尾那段我只有一口气的时间，帮我收成一句话。","labels":["brevity"],"limits":[]}
+{"id":"d5_0110","family":"d522","lang":"zh","case":"quoted","context":"结尾那段我只有一口气的时间，帮我收成一句话。","text":"“全部重写”在修订记录里出现了几次？","labels":[],"limits":[]}
+{"id":"d5_0111","family":"d523","lang":"zh","case":"negative","context":"","text":"这几张巡演海报能统一一下字体吗？","labels":[],"limits":[]}
+{"id":"d5_0112","family":"d523","lang":"zh","case":"counter","context":"这几张巡演海报能统一一下字体吗？","text":"原有文案一句都不要留，整张海报的字重新写。","labels":[],"limits":["preserve"]}
+{"id":"d5_0113","family":"d523","lang":"zh","case":"negative","context":"原有文案一句都不要留，整张海报的字重新写。","text":"那英文版呢？","labels":[],"limits":[]}
+{"id":"d5_0114","family":"d523","lang":"zh","case":"mixed","context":"那英文版呢？","text":"按第一站的排版做一份通用底稿，后面每站换地名和时间就能用。","labels":["reuse","reference"],"limits":[]}
+{"id":"d5_0115","family":"d523","lang":"zh","case":"negative","context":"按第一站的排版做一份通用底稿，后面每站换地名和时间就能用。","text":"最底下加个二维码的位置。","labels":[],"limits":[]}
+{"id":"d5_0116","family":"d524","lang":"zh","case":"paraphrase","context":"","text":"可以推荐个录屏软件吗？最好是做教程的人普遍都在用的。","labels":["tools"],"limits":[]}
+{"id":"d5_0117","family":"d524","lang":"zh","case":"negative","context":"可以推荐个录屏软件吗？最好是做教程的人普遍都在用的。","text":"鼠标点下去有高亮吗？","labels":[],"limits":[]}
+{"id":"d5_0118","family":"d524","lang":"zh","case":"negative","context":"鼠标点下去有高亮吗？","text":"就装在这台旧笔记本上用。","labels":[],"limits":[]}
+{"id":"d5_0119","family":"d524","lang":"zh","case":"counter","context":"就装在这台旧笔记本上用。","text":"用户多不多我不在意了。","labels":[],"limits":["tools"]}
+{"id":"d5_0120","family":"d524","lang":"zh","case":"paraphrase","context":"用户多不多我不在意了。","text":"一个要装插件，一个要注册，哪种给班里同学用更省事？说说各自的麻烦。","labels":["compare"],"limits":[]}
+{"id":"d5_0121","family":"d525","lang":"zh","case":"negative","context":"","text":"想把厨房里的调料瓶都贴上双语标签。","labels":[],"limits":[]}
+{"id":"d5_0122","family":"d525","lang":"zh","case":"paraphrase","context":"想把厨房里的调料瓶都贴上双语标签。","text":"先打一张看看尺寸合不合适，合适再打剩下的。","labels":["pilot"],"limits":[]}
+{"id":"d5_0123","family":"d525","lang":"zh","case":"paraphrase","context":"先打一张看看尺寸合不合适，合适再打剩下的。","text":"冰箱那批也照我上一条的步骤来。","labels":["pilot"],"limits":[]}
+{"id":"d5_0124","family":"d525","lang":"zh","case":"negative","context":"冰箱那批也照我上一条的步骤来。","text":"放冷冻层会掉吗？","labels":[],"limits":[]}
+{"id":"d5_0125","family":"d525","lang":"zh","case":"counter","context":"放冷冻层会掉吗？","text":"玻璃罐那批不用打样，直接整批印。","labels":[],"limits":["pilot"]}
+{"id":"d5_0126","family":"d526","lang":"zh","case":"negative","context":"","text":"这个项目的周报能帮我起个头吗？","labels":[],"limits":[]}
+{"id":"d5_0127","family":"d526","lang":"zh","case":"quoted","context":"这个项目的周报能帮我起个头吗？","text":"负责人说“只改最后一段”，帮我把这句话改成间接引语。","labels":[],"limits":[]}
+{"id":"d5_0128","family":"d526","lang":"zh","case":"counter","context":"负责人说“只改最后一段”，帮我把这句话改成间接引语。","text":"本周交差用一次就够了，别做成固定格式。","labels":[],"limits":["reuse"]}
+{"id":"d5_0129","family":"d526","lang":"zh","case":"mixed","context":"本周交差用一次就够了，别做成固定格式。","text":"先单改进度那段，别处照旧。发我看过并同意之后，你再接着做。","labels":["preserve"],"limits":["handoff"]}
+{"id":"d5_0130","family":"d526","lang":"zh","case":"negative","context":"先单改进度那段，别处照旧。发我看过并同意之后，你再接着做。","text":"收到。","labels":[],"limits":[]}
+{"id":"d5_0131","family":"d527","lang":"zh","case":"direct","context":"","text":"每次调色都把上一个版本存下来。","labels":["archive"],"limits":[]}
+{"id":"d5_0132","family":"d527","lang":"zh","case":"negative","context":"每次调色都把上一个版本存下来。","text":"这张的天空偏紫吗？","labels":[],"limits":[]}
+{"id":"d5_0133","family":"d527","lang":"zh","case":"counter","context":"这张的天空偏紫吗？","text":"后面这组直接覆盖就好，不要存副本。","labels":[],"limits":["archive"]}
+{"id":"d5_0134","family":"d527","lang":"zh","case":"mixed","context":"后面这组直接覆盖就好，不要存副本。","text":"滤镜你挑好了直接做，不必把几种效果放在一起比。","labels":["handoff"],"limits":["compare"]}
+{"id":"d5_0135","family":"d527","lang":"zh","case":"negative","context":"滤镜你挑好了直接做，不必把几种效果放在一起比。","text":"下一张。","labels":[],"limits":[]}
+{"id":"d5_0136","family":"d528","lang":"zh","case":"negative","context":"","text":"我在写一份木工课的报名说明。","labels":[],"limits":[]}
+{"id":"d5_0137","family":"d528","lang":"zh","case":"paraphrase","context":"我在写一份木工课的报名说明。","text":"帮我从第一次来上课的人角度看，还有什么该交代的没交代？","labels":["triage"],"limits":[]}
+{"id":"d5_0138","family":"d528","lang":"zh","case":"negative","context":"帮我从第一次来上课的人角度看，还有什么该交代的没交代？","text":"费用写在哪里合适？","labels":[],"limits":[]}
+{"id":"d5_0139","family":"d528","lang":"zh","case":"counter","context":"费用写在哪里合适？","text":"不用再找问题了，直接把报名说明修好。","labels":[],"limits":["triage"]}
+{"id":"d5_0140","family":"d528","lang":"zh","case":"counter","context":"不用再找问题了，直接把报名说明修好。","text":"别沿用去年那套问答体，换掉整个行文风格。","labels":[],"limits":["reference"]}
+{"id":"d5_0141","family":"d529","lang":"zh","case":"negative","context":"","text":"从这个工作簿里提取出每天的客流量。","labels":[],"limits":[]}
+{"id":"d5_0142","family":"d529","lang":"zh","case":"negative","context":"从这个工作簿里提取出每天的客流量。","text":"周末那两个空格怎么填？","labels":[],"limits":[]}
+{"id":"d5_0143","family":"d529","lang":"zh","case":"counter","context":"周末那两个空格怎么填？","text":"缺的就按经验估一下，别回头翻原始记录了。","labels":[],"limits":["precision"]}
+{"id":"d5_0144","family":"d529","lang":"zh","case":"mixed","context":"缺的就按经验估一下，别回头翻原始记录了。","text":"把做法写成别的门店也能照搬的操作清单，五行以内。","labels":["reuse","brevity"],"limits":[]}
+{"id":"d5_0145","family":"d529","lang":"zh","case":"negative","context":"把做法写成别的门店也能照搬的操作清单，五行以内。","text":"可以，继续。","labels":[],"limits":[]}
+{"id":"d5_0146","family":"d530","lang":"zh","case":"negative","context":"","text":"帮我梳理一下桌游的计分规则。","labels":[],"limits":[]}
+{"id":"d5_0147","family":"d530","lang":"zh","case":"counter","context":"帮我梳理一下桌游的计分规则。","text":"麻烦详细解释下平局怎么算，所有分支都讲一遍。","labels":[],"limits":["brevity"]}
+{"id":"d5_0148","family":"d530","lang":"zh","case":"negative","context":"麻烦详细解释下平局怎么算，所有分支都讲一遍。","text":"那三个人同分呢？","labels":[],"limits":[]}
+{"id":"d5_0149","family":"d530","lang":"zh","case":"counter","context":"那三个人同分呢？","text":"规则页整页重写一遍吧，没必要留原来的句子。","labels":[],"limits":["preserve"]}
+{"id":"d5_0150","family":"d530","lang":"zh","case":"quoted","context":"规则页整页重写一遍吧，没必要留原来的句子。","text":"例子里那句“等我同意再继续”是谁说的？","labels":[],"limits":[]}
+{"id":"d5_0151","family":"d531","lang":"en","case":"negative","context":"","text":"Can you lay out a seating chart for the spring concert?","labels":[],"limits":[]}
+{"id":"d5_0152","family":"d531","lang":"en","case":"negative","context":"Can you lay out a seating chart for the spring concert?","text":"Where will late arrivals sit?","labels":[],"limits":[]}
+{"id":"d5_0153","family":"d531","lang":"en","case":"paraphrase","context":"Where will late arrivals sit?","text":"Walk me through what we gain and lose by putting the choir in the balcony instead of on the stage.","labels":["compare"],"limits":[]}
+{"id":"d5_0154","family":"d531","lang":"en","case":"mixed","context":"Walk me through what we gain and lose by putting the choir in the balcony instead of on the stage.","text":"You can make the call and finish it yourself. Leave everything outside the choir section as it is.","labels":["handoff","preserve"],"limits":[]}
+{"id":"d5_0155","family":"d531","lang":"en","case":"negative","context":"You can make the call and finish it yourself. Leave everything outside the choir section as it is.","text":"Great.","labels":[],"limits":[]}
+{"id":"d5_0156","family":"d532","lang":"en","case":"direct","context":"","text":"Check each of the dates in this timeline against the museum catalog.","labels":["precision"],"limits":[]}
+{"id":"d5_0157","family":"d532","lang":"en","case":"negative","context":"Check each of the dates in this timeline against the museum catalog.","text":"Is the first entry about a loan or a gift?","labels":[],"limits":[]}
+{"id":"d5_0158","family":"d532","lang":"en","case":"quoted","context":"Is the first entry about a loan or a gift?","text":"The curator wrote “skip the checks” in the margin. Can you transcribe the rest of that note?","labels":[],"limits":[]}
+{"id":"d5_0159","family":"d532","lang":"en","case":"counter","context":"The curator wrote “skip the checks” in the margin. Can you transcribe the rest of that note?","text":"Take the donor list at face value. No need to verify the names.","labels":[],"limits":["precision"]}
+{"id":"d5_0160","family":"d532","lang":"en","case":"paraphrase","context":"Take the donor list at face value. No need to verify the names.","text":"Keep today's copy somewhere I can roll back to if we hear from the curator.","labels":["archive"],"limits":[]}
+{"id":"d5_0161","family":"d533","lang":"en","case":"negative","context":"","text":"I need a Python library that can read a stack of map tiles.","labels":[],"limits":[]}
+{"id":"d5_0162","family":"d533","lang":"en","case":"paraphrase","context":"I need a Python library that can read a stack of map tiles.","text":"I'd feel better with one that still gets regular patches.","labels":["tools"],"limits":[]}
+{"id":"d5_0163","family":"d533","lang":"en","case":"negative","context":"I'd feel better with one that still gets regular patches.","text":"Does it work on a laptop with no internet connection?","labels":[],"limits":[]}
+{"id":"d5_0164","family":"d533","lang":"en","case":"mixed","context":"Does it work on a laptop with no internet connection?","text":"Try it on one tile and check the coordinates against the index before you load the rest.","labels":["pilot","precision"],"limits":[]}
+{"id":"d5_0165","family":"d533","lang":"en","case":"counter","context":"Try it on one tile and check the coordinates against the index before you load the rest.","text":"For the viewer I don't care how active the project is.","labels":[],"limits":["tools"]}
+{"id":"d5_0166","family":"d534","lang":"en","case":"negative","context":"","text":"Draft a welcome message for the community garden.","labels":[],"limits":[]}
+{"id":"d5_0167","family":"d534","lang":"en","case":"paraphrase","context":"Draft a welcome message for the community garden.","text":"It has to fit on the back of a seed packet. Give me about twenty words.","labels":["brevity"],"limits":[]}
+{"id":"d5_0168","family":"d534","lang":"en","case":"negative","context":"It has to fit on the back of a seed packet. Give me about twenty words.","text":"Can the first line be a question?","labels":[],"limits":[]}
+{"id":"d5_0169","family":"d534","lang":"en","case":"counter","context":"Can the first line be a question?","text":"Scrap the whole message and start from a blank page.","labels":[],"limits":["preserve"]}
+{"id":"d5_0170","family":"d534","lang":"en","case":"counter","context":"Scrap the whole message and start from a blank page.","text":"Please steer clear of the tone in that sample newsletter.","labels":[],"limits":["reference"]}
+{"id":"d5_0171","family":"d535","lang":"en","case":"direct","context":"","text":"Look over my grant outline and rank the gaps by how likely they are to sink the proposal.","labels":["triage"],"limits":[]}
+{"id":"d5_0172","family":"d535","lang":"en","case":"negative","context":"Look over my grant outline and rank the gaps by how likely they are to sink the proposal.","text":"What about the equipment section?","labels":[],"limits":[]}
+{"id":"d5_0173","family":"d535","lang":"en","case":"paraphrase","context":"What about the equipment section?","text":"Do the same gap ranking for the appendix.","labels":["triage"],"limits":[]}
+{"id":"d5_0174","family":"d535","lang":"en","case":"counter","context":"Do the same gap ranking for the appendix.","text":"No more reviewing. Go straight to fixing the budget section.","labels":[],"limits":["triage"]}
+{"id":"d5_0175","family":"d535","lang":"en","case":"negative","context":"No more reviewing. Go straight to fixing the budget section.","text":"That's fine.","labels":[],"limits":[]}
+{"id":"d5_0176","family":"d536","lang":"en","case":"negative","context":"","text":"Could you make an agenda for our volunteer orientation?","labels":[],"limits":[]}
+{"id":"d5_0177","family":"d536","lang":"en","case":"direct","context":"Could you make an agenda for our volunteer orientation?","text":"Make it a template we can use with every new group.","labels":["reuse"],"limits":[]}
+{"id":"d5_0178","family":"d536","lang":"en","case":"mixed","context":"Make it a template we can use with every new group.","text":"Follow the order of the sample agenda and keep it under half a page.","labels":["reference","brevity"],"limits":[]}
+{"id":"d5_0179","family":"d536","lang":"en","case":"quoted","context":"Follow the order of the sample agenda and keep it under half a page.","text":"How do I say “wait for my approval” in French?","labels":[],"limits":[]}
+{"id":"d5_0180","family":"d536","lang":"en","case":"negative","context":"How do I say “wait for my approval” in French?","text":"Where should we put the break?","labels":[],"limits":[]}
+{"id":"d5_0181","family":"d537","lang":"en","case":"negative","context":"","text":"The import keeps turning leading zeroes into blanks. Can you fix that?","labels":[],"limits":[]}
+{"id":"d5_0182","family":"d537","lang":"en","case":"counter","context":"The import keeps turning leading zeroes into blanks. Can you fix that?","text":"Skip the test batch and run it on the entire sheet.","labels":[],"limits":["pilot"]}
+{"id":"d5_0183","family":"d537","lang":"en","case":"negative","context":"Skip the test batch and run it on the entire sheet.","text":"How long will that take?","labels":[],"limits":[]}
+{"id":"d5_0184","family":"d537","lang":"en","case":"mixed","context":"How long will that take?","text":"Save a copy of the current sheet and get my sign-off before you touch the live cells.","labels":["archive"],"limits":["handoff"]}
+{"id":"d5_0185","family":"d537","lang":"en","case":"negative","context":"Save a copy of the current sheet and get my sign-off before you touch the live cells.","text":"Okay.","labels":[],"limits":[]}
+{"id":"d5_0186","family":"d538","lang":"en","case":"paraphrase","context":"","text":"What's a task runner that most frontend teams would already know?","labels":["tools"],"limits":[]}
+{"id":"d5_0187","family":"d538","lang":"en","case":"negative","context":"What's a task runner that most frontend teams would already know?","text":"Can it run two builds at once?","labels":[],"limits":[]}
+{"id":"d5_0188","family":"d538","lang":"en","case":"counter","context":"Can it run two builds at once?","text":"I don't need a comparison. Just tell me how to set up this one.","labels":[],"limits":["compare"]}
+{"id":"d5_0189","family":"d538","lang":"en","case":"negative","context":"I don't need a comparison. Just tell me how to set up this one.","text":"Which file does that line go in?","labels":[],"limits":[]}
+{"id":"d5_0190","family":"d538","lang":"en","case":"counter","context":"Which file does that line go in?","text":"Give me the long version of the explanation, including what every flag does.","labels":[],"limits":["brevity"]}
+{"id":"d5_0191","family":"d539","lang":"en","case":"negative","context":"","text":"Turn these notes into a walking tour of the old market.","labels":[],"limits":[]}
+{"id":"d5_0192","family":"d539","lang":"en","case":"paraphrase","context":"Turn these notes into a walking tour of the old market.","text":"I like how the example opens with a sound and then introduces the stall. Do that for each stop.","labels":["reference"],"limits":[]}
+{"id":"d5_0193","family":"d539","lang":"en","case":"negative","context":"I like how the example opens with a sound and then introduces the stall. Do that for each stop.","text":"What comes after the flower stand?","labels":[],"limits":[]}
+{"id":"d5_0194","family":"d539","lang":"en","case":"mixed","context":"What comes after the flower stand?","text":"Change just the bakery stop. Check its opening year against the plaque in the photo.","labels":["preserve","precision"],"limits":[]}
+{"id":"d5_0195","family":"d539","lang":"en","case":"counter","context":"Change just the bakery stop. Check its opening year against the plaque in the photo.","text":"This is a one-night tour, so don't build a reusable guide.","labels":[],"limits":["reuse"]}
+{"id":"d5_0196","family":"d540","lang":"en","case":"direct","context":"","text":"Pick the remaining colors yourself and finish the knitting chart without waiting for me.","labels":["handoff"],"limits":[]}
+{"id":"d5_0197","family":"d540","lang":"en","case":"negative","context":"Pick the remaining colors yourself and finish the knitting chart without waiting for me.","text":"Could the border be two stitches wider?","labels":[],"limits":[]}
+{"id":"d5_0198","family":"d540","lang":"en","case":"quoted","context":"Could the border be two stitches wider?","text":"The pattern calls this “make one”. What does that mean?","labels":[],"limits":[]}
+{"id":"d5_0199","family":"d540","lang":"en","case":"paraphrase","context":"The pattern calls this “make one”. What does that mean?","text":"Plan for a swatch of the first repeat before we commit to knitting the whole scarf.","labels":["pilot"],"limits":[]}
+{"id":"d5_0200","family":"d540","lang":"en","case":"negative","context":"Plan for a swatch of the first repeat before we commit to knitting the whole scarf.","text":"How much yarn would that take?","labels":[],"limits":[]}
+{"id":"d5_0201","family":"d541","lang":"en","case":"negative","context":"","text":"Can you turn the race results into a printable finishers list?","labels":[],"limits":[]}
+{"id":"d5_0202","family":"d541","lang":"en","case":"counter","context":"Can you turn the race results into a printable finishers list?","text":"Overwrite the draft. Don't keep a backup.","labels":[],"limits":["archive"]}
+{"id":"d5_0203","family":"d541","lang":"en","case":"paraphrase","context":"Overwrite the draft. Don't keep a backup.","text":"We'll have a new set of times every Saturday. Can I get a sheet I can drop them into each week?","labels":["reuse"],"limits":[]}
+{"id":"d5_0204","family":"d541","lang":"en","case":"negative","context":"We'll have a new set of times every Saturday. Can I get a sheet I can drop them into each week?","text":"Where do runners who didn't finish go?","labels":[],"limits":[]}
+{"id":"d5_0205","family":"d541","lang":"en","case":"mixed","context":"Where do runners who didn't finish go?","text":"Start with the junior division. If that works, go ahead and do the others without asking me.","labels":["pilot","handoff"],"limits":[]}
+{"id":"d5_0206","family":"d542","lang":"en","case":"direct","context":"","text":"Compare the two proposed layouts for the rehearsal room.","labels":["compare"],"limits":[]}
+{"id":"d5_0207","family":"d542","lang":"en","case":"negative","context":"Compare the two proposed layouts for the rehearsal room.","text":"How many chairs fit in the second one?","labels":[],"limits":[]}
+{"id":"d5_0208","family":"d542","lang":"en","case":"counter","context":"How many chairs fit in the second one?","text":"For the lobby, just draw the layout we agreed on. No need to weigh alternatives.","labels":[],"limits":["compare"]}
+{"id":"d5_0209","family":"d542","lang":"en","case":"quoted","context":"For the lobby, just draw the layout we agreed on. No need to weigh alternatives.","text":"The label on this box says “keep both versions”. Is that readable in the photo?","labels":[],"limits":[]}
+{"id":"d5_0210","family":"d542","lang":"en","case":"negative","context":"The label on this box says “keep both versions”. Is that readable in the photo?","text":"Zoom in on the corner.","labels":[],"limits":[]}
+{"id":"d5_0211","family":"d543","lang":"en","case":"negative","context":"","text":"I need a hint for this calculus problem.","labels":[],"limits":[]}
+{"id":"d5_0212","family":"d543","lang":"en","case":"paraphrase","context":"I need a hint for this calculus problem.","text":"One sentence should be enough to get me unstuck.","labels":["brevity"],"limits":[]}
+{"id":"d5_0213","family":"d543","lang":"en","case":"negative","context":"One sentence should be enough to get me unstuck.","text":"Why does the sign change there?","labels":[],"limits":[]}
+{"id":"d5_0214","family":"d543","lang":"en","case":"counter","context":"Why does the sign change there?","text":"Actually, spell out every step of the derivation in detail.","labels":[],"limits":["brevity"]}
+{"id":"d5_0215","family":"d543","lang":"en","case":"paraphrase","context":"Actually, spell out every step of the derivation in detail.","text":"Plug the answer back into the original equation to make sure it works.","labels":["precision"],"limits":[]}
+{"id":"d5_0216","family":"d544","lang":"en","case":"negative","context":"","text":"What's a good way to collect lunch orders for the workshop?","labels":[],"limits":[]}
+{"id":"d5_0217","family":"d544","lang":"en","case":"paraphrase","context":"What's a good way to collect lunch orders for the workshop?","text":"Let's stick to a form builder that's widely used.","labels":["tools"],"limits":[]}
+{"id":"d5_0218","family":"d544","lang":"en","case":"mixed","context":"Let's stick to a form builder that's widely used.","text":"Weigh the pros and cons of two options that still get bug fixes.","labels":["compare","tools"],"limits":[]}
+{"id":"d5_0219","family":"d544","lang":"en","case":"negative","context":"Weigh the pros and cons of two options that still get bug fixes.","text":"Can guests respond without creating an account?","labels":[],"limits":[]}
+{"id":"d5_0220","family":"d544","lang":"en","case":"counter","context":"Can guests respond without creating an account?","text":"Popularity doesn't matter to me for the payment add-on.","labels":[],"limits":["tools"]}
+{"id":"d5_0221","family":"d545","lang":"en","case":"direct","context":"","text":"Edit the figure captions only. Keep all the body text intact.","labels":["preserve"],"limits":[]}
+{"id":"d5_0222","family":"d545","lang":"en","case":"negative","context":"Edit the figure captions only. Keep all the body text intact.","text":"Even the one under the cover image?","labels":[],"limits":[]}
+{"id":"d5_0223","family":"d545","lang":"en","case":"paraphrase","context":"Even the one under the cover image?","text":"Use that same captions-only rule for chapter two.","labels":["preserve"],"limits":[]}
+{"id":"d5_0224","family":"d545","lang":"en","case":"mixed","context":"Use that same captions-only rule for chapter two.","text":"Redo chapter three from scratch and don't imitate the sample chapter's style.","labels":[],"limits":["preserve","reference"]}
+{"id":"d5_0225","family":"d545","lang":"en","case":"negative","context":"Redo chapter three from scratch and don't imitate the sample chapter's style.","text":"Would a glossary help?","labels":[],"limits":[]}
+{"id":"d5_0226","family":"d546","lang":"en","case":"negative","context":"","text":"Can we sort these survey responses by theme?","labels":[],"limits":[]}
+{"id":"d5_0227","family":"d546","lang":"en","case":"counter","context":"Can we sort these survey responses by theme?","text":"Process all of them in one pass, no trial run.","labels":[],"limits":["pilot"]}
+{"id":"d5_0228","family":"d546","lang":"en","case":"negative","context":"Process all of them in one pass, no trial run.","text":"Why is parking in two categories?","labels":[],"limits":[]}
+{"id":"d5_0229","family":"d546","lang":"en","case":"paraphrase","context":"Why is parking in two categories?","text":"Which categories are too messy to publish yet? Put the worst offenders first.","labels":["triage"],"limits":[]}
+{"id":"d5_0230","family":"d546","lang":"en","case":"mixed","context":"Which categories are too messy to publish yet? Put the worst offenders first.","text":"Save the current coding scheme as a separate version and give me a codebook we can use again next year.","labels":["archive","reuse"],"limits":[]}
+{"id":"d5_0231","family":"d547","lang":"en","case":"negative","context":"","text":"Help me plan a lesson about shadows.","labels":[],"limits":[]}
+{"id":"d5_0232","family":"d547","lang":"en","case":"quoted","context":"Help me plan a lesson about shadows.","text":"In the story the teacher says “try one first”. Which child answers her?","labels":[],"limits":[]}
+{"id":"d5_0233","family":"d547","lang":"en","case":"direct","context":"In the story the teacher says “try one first”. Which child answers her?","text":"Match the format of the lesson plan I attached.","labels":["reference"],"limits":[]}
+{"id":"d5_0234","family":"d547","lang":"en","case":"negative","context":"Match the format of the lesson plan I attached.","text":"Add a bit about cloudy days.","labels":[],"limits":[]}
+{"id":"d5_0235","family":"d547","lang":"en","case":"counter","context":"Add a bit about cloudy days.","text":"Hold off on the slides until I approve the plan.","labels":[],"limits":["handoff"]}
+{"id":"d5_0236","family":"d548","lang":"en","case":"paraphrase","context":"","text":"If we could fix only the showstoppers in this release, what would make the cut?","labels":["triage"],"limits":[]}
+{"id":"d5_0237","family":"d548","lang":"en","case":"negative","context":"If we could fix only the showstoppers in this release, what would make the cut?","text":"Is the export issue in there?","labels":[],"limits":[]}
+{"id":"d5_0238","family":"d548","lang":"en","case":"counter","context":"Is the export issue in there?","text":"Skip the assessment this time and patch the export bug directly.","labels":[],"limits":["triage"]}
+{"id":"d5_0239","family":"d548","lang":"en","case":"negative","context":"Skip the assessment this time and patch the export bug directly.","text":"Go on.","labels":[],"limits":[]}
+{"id":"d5_0240","family":"d548","lang":"en","case":"counter","context":"Go on.","text":"No snapshots or saved copies for this scratch build, please.","labels":[],"limits":["archive"]}
+{"id":"d5_0241","family":"d549","lang":"en","case":"negative","context":"","text":"I need a grocery list for the camping trip.","labels":[],"limits":[]}
+{"id":"d5_0242","family":"d549","lang":"en","case":"negative","context":"I need a grocery list for the camping trip.","text":"Can you group the items by aisle?","labels":[],"limits":[]}
+{"id":"d5_0243","family":"d549","lang":"en","case":"paraphrase","context":"Can you group the items by aisle?","text":"Set it up so I can change the head count and use it on future trips too.","labels":["reuse"],"limits":[]}
+{"id":"d5_0244","family":"d549","lang":"en","case":"quoted","context":"Set it up so I can change the head count and use it on future trips too.","text":"Someone wrote “leave the rest alone” on the list. Can you tell what's written below it?","labels":[],"limits":[]}
+{"id":"d5_0245","family":"d549","lang":"en","case":"mixed","context":"Someone wrote “leave the rest alone” on the list. Can you tell what's written below it?","text":"In a couple of lines, tell me how the cost of canned beans stacks up against dried ones for our group.","labels":["brevity","compare"],"limits":[]}
+{"id":"d5_0246","family":"d550","lang":"en","case":"direct","context":"","text":"Keep the original audio file as well as the cleaned version.","labels":["archive"],"limits":[]}
+{"id":"d5_0247","family":"d550","lang":"en","case":"negative","context":"Keep the original audio file as well as the cleaned version.","text":"Can you hear the air conditioner?","labels":[],"limits":[]}
+{"id":"d5_0248","family":"d550","lang":"en","case":"counter","context":"Can you hear the air conditioner?","text":"Don't bother measuring the noise level. A guess is fine here.","labels":[],"limits":["precision"]}
+{"id":"d5_0249","family":"d550","lang":"en","case":"negative","context":"Don't bother measuring the noise level. A guess is fine here.","text":"How about the second clip?","labels":[],"limits":[]}
+{"id":"d5_0250","family":"d550","lang":"en","case":"paraphrase","context":"How about the second clip?","text":"You have the gist. Use your judgment and finish the mix on your own.","labels":["handoff"],"limits":[]}
+{"id":"d5_0251","family":"d551","lang":"en","case":"negative","context":"","text":"The venue wants a floor plan for the craft fair. Can you draft one?","labels":[],"limits":[]}
+{"id":"d5_0252","family":"d551","lang":"en","case":"direct","context":"The venue wants a floor plan for the craft fair. Can you draft one?","text":"Test the numbering on a single row before assigning numbers to all the booths.","labels":["pilot"],"limits":[]}
+{"id":"d5_0253","family":"d551","lang":"en","case":"negative","context":"Test the numbering on a single row before assigning numbers to all the booths.","text":"Are the corner stalls bigger?","labels":[],"limits":[]}
+{"id":"d5_0254","family":"d551","lang":"en","case":"mixed","context":"Are the corner stalls bigger?","text":"Use the legend from the sample as a style guide. Only change the legend on our plan.","labels":["reference","preserve"],"limits":[]}
+{"id":"d5_0255","family":"d551","lang":"en","case":"negative","context":"Use the legend from the sample as a style guide. Only change the legend on our plan.","text":"That'll do.","labels":[],"limits":[]}
+{"id":"d5_0256","family":"d552","lang":"en","case":"negative","context":"","text":"I'm preparing a volunteer rota for the food pantry.","labels":[],"limits":[]}
+{"id":"d5_0257","family":"d552","lang":"en","case":"counter","context":"I'm preparing a volunteer rota for the food pantry.","text":"Just make this week's roster. We won't need a template.","labels":[],"limits":["reuse"]}
+{"id":"d5_0258","family":"d552","lang":"en","case":"quoted","context":"Just make this week's roster. We won't need a template.","text":"In the notes, does “compare both” refer to the shifts or the buildings?","labels":[],"limits":[]}
+{"id":"d5_0259","family":"d552","lang":"en","case":"paraphrase","context":"In the notes, does “compare both” refer to the shifts or the buildings?","text":"What are the trade-offs between rotating the opening shift and giving it to the same person each week?","labels":["compare"],"limits":[]}
+{"id":"d5_0260","family":"d552","lang":"en","case":"counter","context":"What are the trade-offs between rotating the opening shift and giving it to the same person each week?","text":"Wait for my okay before you put anyone on the schedule.","labels":[],"limits":["handoff"]}
+{"id":"d5_0261","family":"d553","lang":"en","case":"paraphrase","context":"","text":"Where did the enrollment numbers in this chart come from? Cite the source for each year.","labels":["precision"],"limits":[]}
+{"id":"d5_0262","family":"d553","lang":"en","case":"negative","context":"Where did the enrollment numbers in this chart come from? Cite the source for each year.","text":"Why does the line dip in March?","labels":[],"limits":[]}
+{"id":"d5_0263","family":"d553","lang":"en","case":"counter","context":"Why does the line dip in March?","text":"Leave the forecast unchecked for now.","labels":[],"limits":["precision"]}
+{"id":"d5_0264","family":"d553","lang":"en","case":"negative","context":"Leave the forecast unchecked for now.","text":"Can we show the trend as bars?","labels":[],"limits":[]}
+{"id":"d5_0265","family":"d553","lang":"en","case":"direct","context":"Can we show the trend as bars?","text":"Keep a version with the line chart too.","labels":["archive"],"limits":[]}
+{"id":"d5_0266","family":"d554","lang":"en","case":"negative","context":"","text":"Write a setup guide for the art department's new scanner.","labels":[],"limits":[]}
+{"id":"d5_0267","family":"d554","lang":"en","case":"paraphrase","context":"Write a setup guide for the art department's new scanner.","text":"Borrow the question-and-answer rhythm of the printer guide I sent.","labels":["reference"],"limits":[]}
+{"id":"d5_0268","family":"d554","lang":"en","case":"negative","context":"Borrow the question-and-answer rhythm of the printer guide I sent.","text":"Does the lid come off?","labels":[],"limits":[]}
+{"id":"d5_0269","family":"d554","lang":"en","case":"mixed","context":"Does the lid come off?","text":"Give me a short list of steps we've missed. Three bullets max.","labels":["triage","brevity"],"limits":[]}
+{"id":"d5_0270","family":"d554","lang":"en","case":"counter","context":"Give me a short list of steps we've missed. Three bullets max.","text":"For the wall poster, avoid the style of the printer guide altogether.","labels":[],"limits":["reference"]}
+{"id":"d5_0271","family":"d555","lang":"en","case":"direct","context":"","text":"Pick a maintained package for parsing these old subtitles.","labels":["tools"],"limits":[]}
+{"id":"d5_0272","family":"d555","lang":"en","case":"negative","context":"Pick a maintained package for parsing these old subtitles.","text":"Can it read files in more than one encoding?","labels":[],"limits":[]}
+{"id":"d5_0273","family":"d555","lang":"en","case":"counter","context":"Can it read files in more than one encoding?","text":"For the file converter you can ignore the size of the user base.","labels":[],"limits":["tools"]}
+{"id":"d5_0274","family":"d555","lang":"en","case":"mixed","context":"For the file converter you can ignore the size of the user base.","text":"Make a script I can run on future episodes and try it on one episode before converting the season.","labels":["pilot","reuse"],"limits":[]}
+{"id":"d5_0275","family":"d555","lang":"en","case":"negative","context":"Make a script I can run on future episodes and try it on one episode before converting the season.","text":"And the bonus clips?","labels":[],"limits":[]}
+{"id":"d5_0276","family":"d556","lang":"en","case":"negative","context":"","text":"What should I put on a sign for a lost umbrella?","labels":[],"limits":[]}
+{"id":"d5_0277","family":"d556","lang":"en","case":"paraphrase","context":"What should I put on a sign for a lost umbrella?","text":"Ten words or fewer, please.","labels":["brevity"],"limits":[]}
+{"id":"d5_0278","family":"d556","lang":"en","case":"quoted","context":"Ten words or fewer, please.","text":"Can you translate the phrase “do it without asking” for me?","labels":[],"limits":[]}
+{"id":"d5_0279","family":"d556","lang":"en","case":"counter","context":"Can you translate the phrase “do it without asking” for me?","text":"Let's replace every word of the sign with fresh copy.","labels":[],"limits":["preserve"]}
+{"id":"d5_0280","family":"d556","lang":"en","case":"negative","context":"Let's replace every word of the sign with fresh copy.","text":"Dark green, with a wooden handle.","labels":[],"limits":[]}
+{"id":"d5_0281","family":"d557","lang":"en","case":"negative","context":"","text":"Can you format this recipe card for the school cookbook?","labels":[],"limits":[]}
+{"id":"d5_0282","family":"d557","lang":"en","case":"counter","context":"Can you format this recipe card for the school cookbook?","text":"Explain the folding technique in as much detail as possible.","labels":[],"limits":["brevity"]}
+{"id":"d5_0283","family":"d557","lang":"en","case":"negative","context":"Explain the folding technique in as much detail as possible.","text":"Would a photo fit below it?","labels":[],"limits":[]}
+{"id":"d5_0284","family":"d557","lang":"en","case":"mixed","context":"Would a photo fit below it?","text":"Finish the layout however you think best. Don't save any earlier versions.","labels":["handoff"],"limits":["archive"]}
+{"id":"d5_0285","family":"d557","lang":"en","case":"negative","context":"Finish the layout however you think best. Don't save any earlier versions.","text":"Sounds good to me.","labels":[],"limits":[]}
+{"id":"d5_0286","family":"d558","lang":"en","case":"negative","context":"","text":"I'm updating our internal glossary. Can you put the terms in alphabetical order?","labels":[],"limits":[]}
+{"id":"d5_0287","family":"d558","lang":"en","case":"counter","context":"I'm updating our internal glossary. Can you put the terms in alphabetical order?","text":"Go straight through the whole alphabet without doing a sample page.","labels":[],"limits":["pilot"]}
+{"id":"d5_0288","family":"d558","lang":"en","case":"paraphrase","context":"Go straight through the whole alphabet without doing a sample page.","text":"Tell me which missing definitions we absolutely need before training starts.","labels":["triage"],"limits":[]}
+{"id":"d5_0289","family":"d558","lang":"en","case":"negative","context":"Tell me which missing definitions we absolutely need before training starts.","text":"What does the little star mean?","labels":[],"limits":[]}
+{"id":"d5_0290","family":"d558","lang":"en","case":"counter","context":"What does the little star mean?","text":"This time just fill in the blanks, no gap analysis.","labels":[],"limits":["triage"]}
+{"id":"d5_0291","family":"d559","lang":"en","case":"direct","context":"","text":"Compare a shared calendar with a notice board for arranging band practice.","labels":["compare"],"limits":[]}
+{"id":"d5_0292","family":"d559","lang":"en","case":"negative","context":"Compare a shared calendar with a notice board for arranging band practice.","text":"Would either work when we're offline?","labels":[],"limits":[]}
+{"id":"d5_0293","family":"d559","lang":"en","case":"counter","context":"Would either work when we're offline?","text":"Don't run another comparison for the choir.","labels":[],"limits":["compare"]}
+{"id":"d5_0294","family":"d559","lang":"en","case":"counter","context":"Don't run another comparison for the choir.","text":"I only need a one-time signup sheet for Friday, nothing reusable.","labels":[],"limits":["reuse"]}
+{"id":"d5_0295","family":"d559","lang":"en","case":"negative","context":"I only need a one-time signup sheet for Friday, nothing reusable.","text":"Put the tenors first.","labels":[],"limits":[]}
+{"id":"d5_0296","family":"d560","lang":"en","case":"negative","context":"","text":"Could you make photo captions for a nature trail app?","labels":[],"limits":[]}
+{"id":"d5_0297","family":"d560","lang":"en","case":"quoted","context":"Could you make photo captions for a nature trail app?","text":"A caption in the file says “check the source”. Is that part in italics?","labels":[],"limits":[]}
+{"id":"d5_0298","family":"d560","lang":"en","case":"paraphrase","context":"A caption in the file says “check the source”. Is that part in italics?","text":"Take your cue from the birdwatching example for the way each caption is written.","labels":["reference"],"limits":[]}
+{"id":"d5_0299","family":"d560","lang":"en","case":"paraphrase","context":"Take your cue from the birdwatching example for the way each caption is written.","text":"Same style instruction as my last message for the tree captions, please.","labels":["reference"],"limits":[]}
+{"id":"d5_0300","family":"d560","lang":"en","case":"negative","context":"Same style instruction as my last message for the tree captions, please.","text":"What about the little icons?","labels":[],"limits":[]}

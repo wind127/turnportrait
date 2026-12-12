@@ -6,15 +6,25 @@
 
 ![模拟社区果园用户的协作报告](examples/preview.png)
 
-## v0.4.0
+## v0.5.0
 
-新版可以区分「照旧」与「这次不用照旧」，并在报告里同时展示当前请求和上一条依据。程序仅在同会话的明确回指中沿用上文，归档和执行授权均不继承。对简短的间接表达，可以启用本地混合分类器。每条证据会注明直接匹配、联系上文或整句语义推断。
+报告支持采纳、改写、忽略和撤销。也可以直接标注某条请求被误读或遗漏，允许系统在后续相似表达中沿用这条纠正。所有反馈均由本人选择并保存在本机。默认只判断当前材料，不开启学习。
+
+[从果园示例开始](#先看一个例子) · [保存与复用反馈](#让下一份报告记住你的反馈) · [评测方法与结果](benchmark/v5/README.md) · [逐条预测](benchmark/v5/results.json)
+
+本轮新增 940 条多轮合成请求和 324 条反馈模拟记录。独立确认集有 240 条，正向 F1 在规则版从 0.405 到 0.430，混合版从 0.689 到 0.696。两个差值的 95% 区间均包含零。混合版误报率由 9.1% 降到 7.6%，规则版由 3.0% 升到 3.8%。不同批次的场景难度不同，请在同一批请求上比较版本。
+
+在专门构造的反馈模拟里，直接标注纠正了 62 项历史错误。开启复用后，56 次后续匹配中有 55 次改善，1 次没有变化。这组例子用于检查学习和撤销逻辑，不能代表真实用户的收益。
+
+## v0.4.0 历史评测
+
+v0.4.0 开始区分「照旧」与「这次不用照旧」，并在报告里同时展示当前请求和上一条依据。程序仅在同会话的明确回指中沿用上文，归档和执行授权均不继承。对简短的间接表达，可以启用本地混合分类器。每条证据会注明直接匹配、联系上文或整句语义推断。
 
 [中英文评测与模型对照](benchmark/v4/README.md)　[逐项得分](benchmark/v4/results.json)　[原始预测](benchmark/v4/predictions)
 
 新增 2,002 条合成请求，按 550 个场景分组。另用 200 条独立请求检验复核分流。默认模式使用规则，混合模式需要额外模型文件。安装主程序不会安装模型或访问会话。
 
-在独立编写的 528 条盲测中，正向 F1 从 v0.3.0 的 0.566 提升至新版规则的 0.710，混合分类器分流前为 0.854。混合方案精确率 88.9%、召回率 82.3%，间接表达 F1 为 0.858。最终档案把部分易误判结果放入待复核区，在同一批请求上计入档案的正向 F1 为 0.840。分流规则和追加独立测试见评测说明。这些是合成请求的分类指标，无法衡量人格或身份判断。
+在独立编写的 528 条盲测中，正向 F1 从 v0.3.0 的 0.566 提升至当时规则的 0.710，混合分类器分流前为 0.854。混合方案精确率 88.9%、召回率 82.3%，间接表达 F1 为 0.858。最终档案把部分易误判结果放入待复核区，在同一批请求上计入档案的正向 F1 为 0.840。分流规则和追加独立测试见评测说明。这些是合成请求的分类指标，无法衡量人格或身份判断。
 
 ## v0.3.0 历史评测
 
@@ -37,7 +47,24 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orch
 python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-private
 ```
 
-双击 `../orchard-private/report.html`。选一条建议，检查原句和不同情境，再点「保留这条建议」。顶部按钮会导出 Markdown，仅包含选中的建议和适用范围。选择只在当前页面有效。若不启用 JavaScript，可直接阅读 `profile.md`。
+双击 `../orchard-private/report.html`。选一条建议，检查原句和不同情境，再点「保留这条建议」。「导出已选建议」生成 Markdown，仅含选中的建议、适用范围和边界。若不启用 JavaScript，可直接阅读 `profile.md`。
+
+## 让下一份报告记住你的反馈
+
+1. 对一条建议选择「保留这条建议」「改写建议」或「忽略」。这决定个人 Markdown 的内容。改写文字只用于展示和导出，不参与推断。
+2. 在证据校对中找出错判或漏判的请求。每次只改一个维度，可标成支持、反向，或两者都不算。清除后恢复原判断。单独纠错和选择整条建议是两件事。
+3. 「保存反馈」会下载 `feedback.json`。页面不自动保存，刷新前请先下载。把下载文件放在项目外，使用相同来源重新构建到新目录。下面假设把下载文件放在仓库上一级。
+
+```sh
+python -m turnportrait build --source jsonl=examples/orchard.jsonl --feedback ../feedback.json --out ../orchard-updated
+python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-updated
+```
+
+建议会核对内容摘要，证据会核对请求编号、来源、会话、时间和原文摘要。失效记录保留供检查。可在「查看反馈记录」逐条撤销，下载更新后的文件再重建。省略 `--feedback` 即可重算无反馈版。`verify` 默认使用输出目录保存的反馈副本。
+
+**相似表达学习默认关闭。** 对单条标注明确开启后，才会影响同一来源中时间更晚的请求。复用时必须仍能读到原始标注对应的请求。匹配时保留数字和词边界，允许部分礼貌用语不同。两个会话给出一致标注且变化词不同，才可尝试替换短语中间的一个词。新词可能改变含义，系统会避开已有明确相反判断的换词匹配。重复原句允许沿用本人纠正。遇到标注矛盾则不迁移，手动标注始终优先。否定、问号、引文和遮盖标记等会限制复用，执行委托和归档要求绝不迁移。每次从输入和反馈重算，不改写模型权重。
+
+报告可以检索每条有效请求的前 500 个字符，包含未匹配的内容。长请求请用编号核对完整原文。反馈文件含请求标识和自定义文字。请将两者都当作私人文件保管。
 
 ## 用自己的记录
 
@@ -106,6 +133,7 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 |`portrait.json`|统计、证据位置、范围、反向线索及模型存疑的匹配|
 |`evidence.jsonl`|清理后的所有有效请求，可按 ref 查找|
 |`votes.json`|可选模型的复查意见，默认空对象|
+|`feedback.json`|本次构建使用的本机反馈副本，默认没有标注|
 |`manifest.json`|工具版本和各文件 SHA-256|
 
 用原版本、相同输入、时区及截止时间，改用 `verify` 子命令并指定已有目录。复核会重新读取源文件、使用已保存的模型判断重建输出并逐字节比较。复查模式不需要重传 `--review-port` 和 `--model`。混合模式仍需相同的 `--train`、`--encoder`、Python 和数值依赖环境。验证可以发现输入或文件变化，不能证明模型判断正确，也不能抵抗同时修改数据和清单的攻击。活动日志变化会影响计数，建议先留存只读副本。
@@ -115,6 +143,8 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 ## English quick start
 
 TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the two commands in the orchard example with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
+
+Use **保存反馈** to save private choices and evidence corrections. Pass the file to a fresh build with `--feedback path/to/feedback.json`. Sharing an example with later similar requests is opt-in. [Session evaluation](benchmark/v5/README.md) includes the initial trial, independent confirmation and a chronological feedback simulation. Use `python -m benchmark.v5 --check` for offline replay.
 
 The [v0.4.0 evaluation](benchmark/v4/README.md) compares bilingual rules, lexical and E5 vectors, hybrid inference and local instruction models. Run `python -m benchmark.v4 --check` to replay scores and both rule systems without model downloads. The [earlier protocol](benchmark/README.md) and `python -m benchmark --split all --check` cover 350 regression cases.
 

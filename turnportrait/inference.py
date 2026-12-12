@@ -61,7 +61,7 @@ def predict(rows, values=None, use_context=True):
         yield result
 
 
-def prepare(events, examples=None, encoder=None):
+def prepare(events, examples=None, encoder=None, *, with_scores=False):
     if (encoder is None) != (examples is None):
         raise ValueError("Use --train and --encoder together")
     previous, rows, last = [], [], {}
@@ -75,13 +75,15 @@ def prepare(events, examples=None, encoder=None):
         train, model_hash = training(examples)
         values = scores(train, [t for t, _ in rows], encoder)
     hits = {a: [] for a in AXES}
-    for e, prior, decision in zip(events, previous, predict(rows, values), strict=True):
+    for i, (e, prior, decision) in enumerate(zip(events, previous, predict(rows, values), strict=True)):
         for axis, (match, method) in decision.items():
             if method == "context":
                 item = window(e, _ECHO.search(e["text"]))
                 item["previous"] = window(prior, match)
             else:
                 item = window(e, match)
+            if with_scores and method == "vector":
+                item["strength"] = float(values[i][AXES.index(axis)])
             item["method"] = method
             hits[axis].append(item)
     return Decisions("hybrid" if encoder else "rules", model_hash, hits)

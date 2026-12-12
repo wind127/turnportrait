@@ -10,6 +10,7 @@ from .output import guard, verify, write
 from .readers import KINDS
 from .reviewer import review
 from .screen import profile
+from .feedback import load
 
 
 def source(spec):
@@ -32,6 +33,7 @@ def parser():
         cmd.add_argument("--until", help="Inclusive ISO time, UTC if no offset is given")
         cmd.add_argument("--encoder", type=Path, help="Local directory with pinned tokenizer and E5 ONNX files")
         cmd.add_argument("--train", type=Path, help="Labeled synthetic JSONL to use with --encoder")
+        cmd.add_argument("--feedback", type=Path, help="Explicit local feedback JSON exported by a report")
         if name == "build":
             cmd.add_argument("--review-port", type=int, help="Optional local model at 127.0.0.1")
             cmd.add_argument("--model", default="local")
@@ -44,12 +46,15 @@ def main(argv=None):
     args = parser().parse_args(argv)
     try:
         out = args.out.expanduser()
+        if (args.train is None) != (args.encoder is None):
+            raise ValueError("Use --train and --encoder together")
         if args.action == "build":
             guard(out)
         events, audit = collect(args.source, args.utc_offset, args.until)
         count = audit["records"]
         if args.action == "verify":
-            n = verify(out, events, audit, profile(events, args.train, args.encoder))
+            feedback = load(args.feedback or out / "feedback.json")
+            n = verify(out, events, audit, profile(events, args.train, args.encoder, feedback))
             print(f"Verified {n} requests and all report files.")
             return 0
         errors = {k: count[k] for k in ("file_errors", "archive_errors", "invalid_json",
@@ -59,7 +64,7 @@ def main(argv=None):
             print("Input warnings", errors, file=sys.stderr)
             if not args.allow_partial:
                 raise ValueError("Resolve input errors or explicitly use --allow-partial")
-        decisions = profile(events, args.train, args.encoder)
+        decisions = profile(events, args.train, args.encoder, load(args.feedback))
         votes = {}
         if args.review_port is not None:
             print("Sending candidate excerpts to your loopback server.", file=sys.stderr)

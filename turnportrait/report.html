@@ -10,8 +10,10 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--base);color:var(--ink);font:16px/1.7 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
 button{border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0}
-button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-button:hover{color:var(--blue)}
+button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button:not(:disabled):hover{color:var(--blue)}
+button:disabled{cursor:default;color:#67788c}
+input,textarea{font:inherit;color:inherit;accent-color:var(--blue)}
 .wrap{width:min(1190px,93%);margin:auto}
 header{background:white;border-bottom:1px solid var(--line)}
 header .wrap,nav,.tools,.row,.stamp,.switch{display:flex;align-items:center;gap:16px}
@@ -21,9 +23,9 @@ nav{gap:26px;font-size:15px}
 nav button{padding:23px 2px 20px;border-bottom:3px solid transparent;color:var(--soft)}
 nav [aria-current=true]{color:var(--blue);border-color:var(--blue);font-weight:600}
 .save{font-size:14px;background:var(--ink);border-radius:8px;padding:8px 15px;color:white}
-.save:disabled{background:#526784;cursor:default}
-.save:not(:disabled):hover,.primary:hover{color:white;background:#12348e}
-.intro{padding:38px 0 28px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.save:disabled{background:#526784;color:white}
+.save:not(:disabled):hover,.tools .primary:not(:disabled):hover{color:white;background:#12348e}
+.intro{padding:30px 0 18px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
 h1,h2,h3,p,blockquote{margin:0}
 h1{font-size:clamp(28px,3.4vw,44px);line-height:1.25;letter-spacing:-1.1px}
 h2{font-size:clamp(22px,2.2vw,29px);line-height:1.4}
@@ -38,7 +40,7 @@ h3{font-size:18px;line-height:1.5}
 select{appearance:auto;background:transparent;color:var(--ink);border:0;font:inherit;padding:5px}
 .item{padding:13px 15px 12px;display:block;width:100%;text-align:left;border-radius:10px;border:1px solid transparent;margin-bottom:3px}
 .item:not(.active):hover{background:#e6effc}
-.item.active{background:var(--blue);color:white}
+.item.active,.item.active:hover{background:var(--blue);color:white}
 .item .row{justify-content:space-between;gap:7px}
 .item strong{font-weight:600;font-size:16px}
 .item small{font-size:13px}
@@ -64,9 +66,10 @@ mark{background:#d6f3e9;color:#075f50;border-radius:3px;padding:1px 0;font-weigh
 .boundary .quote{border:0;margin:8px 0 0;padding:2px 0}
 details{margin:12px 0}
 summary{cursor:pointer;color:var(--blue);font-size:15px}
-.tools{flex-wrap:wrap;gap:8px;margin-top:24px}
+.tools{flex-wrap:wrap;gap:8px;margin-top:18px}
 .tools button{border:1px solid var(--line);font-size:14px;padding:8px 16px;border-radius:7px}
-.tools .primary,.tools [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.tools .primary,.tools [aria-pressed=true],.tools [aria-pressed=true]:hover{background:var(--blue);border-color:var(--blue);color:white}
+.tools .primary:disabled{background:var(--base);color:var(--soft);border-color:var(--line)}
 .note{font-size:13px;color:var(--soft);margin-top:10px}
 footer{padding:25px 0 40px}
 .deck{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -79,42 +82,158 @@ table{border-collapse:collapse;width:100%;margin:13px 0 23px;font-size:15px}
 td,th{border-bottom:1px solid var(--line);padding:7px 0;text-align:left}
 td:last-child{text-align:right}
 p+p{margin-top:10px}
+.exports,.review-row,.review-links,.quote-head,.pager,.record{display:flex;align-items:center;gap:12px}
+#feedback-save{background:var(--blue)}
+.review-row{padding:9px 0;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px;border-block:1px solid var(--line);font-size:14px;color:var(--soft)}
+.review-links{flex-wrap:wrap;gap:8px 18px}
+.link,.correct{font-size:14px;font-weight:600;color:var(--blue);min-height:32px}
+.link:not(:disabled):hover,.correct:hover{text-decoration:underline}
+.warn,#review.warn{color:var(--warm)}
+.quote-head,.pager,.record{justify-content:space-between}
+.quote-head{gap:5px;flex-wrap:wrap}
+.quote-head small{flex:1 1 145px}
+.correct{font-size:13px}
+.field{display:block;width:100%;background:white;border:1px solid #aebed2;border-radius:7px;padding:8px 11px;font-size:16px;line-height:1.55}
+.search{margin-bottom:9px}
+.pager{padding:5px 0 0;font-size:14px}
+#request-list{max-height:58vh;overflow-y:auto;overscroll-behavior:contain;padding:6px 6px 0;position:relative}
+.request{padding:10px 12px}
+.preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font-size:15px;line-height:1.6;margin-top:3px}
+.request .row{flex-wrap:wrap;font-size:13px;overflow-wrap:anywhere}
+.excerpt{white-space:pre-wrap;background:var(--base);border-left:3px solid var(--blue);padding:13px 16px;max-height:14em;overflow:auto;margin:14px 0 8px}
+.choices{display:flex;flex-wrap:wrap;gap:5px 10px;margin:5px 0}
+.choices .link{font-weight:400;text-align:left}
+.axis-label,legend{font-size:16px;font-weight:600;display:block;margin:18px 0 7px;padding:0}
+fieldset{margin:0;border:0;padding:0;min-width:0}
+.intent{display:flex;gap:8px;flex-wrap:wrap}
+.intent label,.learn{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer}
+.intent label{padding:8px 12px;border:1px solid var(--line);border-radius:7px}
+.intent label:has(:checked){background:#edf3ff;border-color:var(--blue);color:var(--blue)}
+.intent input,.learn input{width:17px;height:17px;margin:0;flex:none}
+.learn{margin-top:18px}
+.learn:has(:disabled){color:var(--soft);cursor:default}
+.source-note{font-size:14px;color:var(--teal);margin-top:10px}
+.original{margin-top:8px;font-size:15px}
+dialog{color:inherit;border:0;border-radius:14px;width:min(640px,94%);max-height:90vh;padding:clamp(20px,4vw,38px);overflow-wrap:anywhere}
+dialog::backdrop{background:rgba(12,34,68,.46)}
+textarea{resize:vertical;margin-top:8px}
+.record{padding:13px 0;border-top:1px solid var(--line);align-items:flex-start;flex-wrap:wrap;gap:7px 14px}
+.record>div{flex:1 1 215px;min-width:0}
+.record p{font-size:14px;margin-top:4px}
+.record .link{text-align:left}
+#records h3{margin:18px 0 7px}
+code{overflow-wrap:anywhere;font-size:14px;color:var(--ink)}
 [hidden]{display:none!important}
-@media(max-width:820px){
+@media(max-width:1000px){
 header .wrap{flex-wrap:wrap;padding:12px 0 0;gap:0}
-nav{order:3;width:100%;justify-content:center;gap:30px}
+nav{order:3;width:100%;justify-content:center;gap:24px}
 nav button{padding:13px 3px 10px}
+}
+@media(max-width:820px){
 .grid,.deck{grid-template-columns:1fr;gap:18px}
 .intro{padding:24px 0 17px;display:block}.date{text-align:left;margin-top:5px;font-size:13px}
 .switch{margin:0 0 6px}
-#list{display:flex;overflow-x:auto;gap:5px;padding:4px;scroll-snap-type:x mandatory}
-.item{min-width:260px;scroll-snap-align:start;padding:11px}
+#list,#request-list{display:flex;overflow-x:auto;gap:5px;padding:5px;scroll-snap-type:x mandatory}
+.item{min-width:min(270px,88%);scroll-snap-align:start;padding:11px}
 .item:not(.active){border-color:var(--line)}
 .paper{border-radius:10px}.timeline{padding:12px}.advice{font-size:17px}
 .tools button{padding:8px 12px}
+.review-row{gap:0;padding:6px 0 10px;margin-bottom:12px;font-size:13px}
+.review-links{width:100%;justify-content:space-between}
+.review-row .link{min-height:36px}
 }
-@media print{nav,.column,.save,.tools,.note{display:none}.grid,.deck{display:block}.paper{border:0}body{background:white}.quote{break-inside:avoid}}
+@media(max-width:510px){
+.brand{font-size:17px;gap:5px}.brand svg{width:27px;height:27px}
+header .wrap{gap:4px}
+nav{justify-content:space-between;gap:0;font-size:14px}
+.exports{gap:6px}.exports button{padding:8px;font-size:13px}
+.intent label{flex:1 0 100%}
+}
+@media(max-width:375px){
+header .wrap{justify-content:center;gap:8px}
+nav button{padding-inline:0}
+}
+@media print{nav,.column,.save,.tools,.note,.correct,.review-row{display:none}.grid,.deck{display:block}.paper{border:0}body{background:white}.quote{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#2446bc"/><path d="M8 12h15m-12 6h17m-17 6h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="27" cy="24" r="2.5" fill="#6ffad2"/></svg>TurnPortrait</div>
-<nav aria-label="报告章节"><button data-page="profile" aria-current="true">协作档案</button><button data-page="themes">对话脉络</button><button data-page="input">数据说明</button></nav>
-<button class="save" id="save">导出已选建议</button>
+<nav aria-label="报告章节"><button data-page="profile" aria-current="true">协作档案</button><button data-page="evidence">证据校对</button><button data-page="themes">对话脉络</button><button data-page="input">数据说明</button></nav>
+<div class="exports"><button class="save" id="save">导出已选建议</button><button class="save" id="feedback-save" title="下载含建议选择和证据标注的 feedback.json">保存反馈</button></div>
 </div></header>
 <main class="wrap">
 <div class="intro"><div><h1>我如何与 AI 协作</h1><p class="sub" id="summary"></p></div><div class="date" id="period"></div></div>
+<div class="review-row">
+  <div class="review-links"><button class="link" id="review" aria-haspopup="dialog">查看反馈记录</button><button class="link" id="undo" disabled>撤销上一步</button></div>
+  <span role="status" id="status">本页不会自动保存。刷新前请保存反馈。</span>
+</div>
 <section id="profile" class="grid">
 <div class="column">
-<div class="switch"><span id="count"></span><select id="filter" aria-label="筛选建议"><option value="all">全部建议</option><option value="flag">模型存疑</option><option value="multi">跨日复现</option><option value="once">局部线索</option><option value="open">待判断</option><option value="keep">已选中</option><option value="skip">已忽略</option></select></div>
+<div class="switch"><span id="count"></span><select id="filter" aria-label="筛选建议"><option value="all">全部建议</option><option value="flag">模型存疑</option><option value="multi">跨日复现</option><option value="once">局部线索</option><option value="open">待判断</option><option value="keep">已选中</option><option value="edit">已改写</option><option value="skip">已忽略</option></select></div>
 <div id="list"></div></div>
 <article class="paper" id="detail" aria-live="polite"></article>
 </section>
+<section id="evidence" class="grid" hidden>
+<div class="column">
+  <input id="request-search" type="search" class="field search" autocomplete="off" placeholder="查找请求片段、编号或日期" aria-label="查找请求片段、编号、来源或日期">
+  <div class="switch"><span id="result-count" role="status"></span>
+    <select id="request-filter" aria-label="筛选请求"><option value="all">全部请求</option><option value="empty">未命中建议</option><option value="pending">待复核</option><option value="marked">已标注</option></select>
+  </div>
+  <div id="request-list"></div>
+  <div class="pager"><button class="link" id="prev-page">上一页</button><span id="page-number"></span><button class="link" id="next-page">下一页</button></div>
+</div>
+<article id="annotation" class="paper">
+  <div id="request-summary"></div>
+  <div id="annotation-form">
+    <label for="axis" class="axis-label">要校对哪条建议？</label>
+    <select id="axis" class="field"></select>
+    <p id="axis-advice" class="sub"></p>
+    <p id="axis-state" class="source-note"></p>
+    <fieldset>
+      <legend>这条请求表达了什么意图？</legend>
+      <div class="intent">
+        <label><input type="radio" name="intent" value="labels">支持这条建议</label>
+        <label><input type="radio" name="intent" value="limits">要求相反</label>
+        <label><input type="radio" name="intent" value="neither">与建议无关</label>
+      </div>
+    </fieldset>
+    <label class="learn"><input type="checkbox" id="learn" aria-describedby="learn-note">将标注用于同一来源的后续相似请求</label>
+    <p id="learn-note" class="note"></p>
+    <div class="tools">
+      <button class="primary" id="apply-mark">保存标注</button>
+      <button id="clear-mark">清除此标注</button>
+      <button id="back-to-profile">回到协作档案</button>
+    </div>
+    <p class="note" id="mark-state" role="status"></p>
+    <details><summary>标注如何生效？</summary>
+      <p class="quiet">默认只校对此请求。勾选后可匹配同一来源中后续的相同句子和礼貌措辞变化。两个不同会话的同向标注还可匹配仅中间短词变化的模板。数字、否定和问句的差异会保留。</p>
+      <p class="quiet">证据判断不会自动选中建议，也不构成对未来操作的授权。保存反馈后，在原构建命令中加入 <code>--feedback feedback.json</code>，重新生成报告才会更新统计。</p>
+    </details>
+  </div>
+</article>
+</section>
 <section id="themes" class="deck" hidden></section>
 <section id="input" class="deck" hidden></section>
-<footer>本地档案含私人引文，请妥善保存。选择只在当前页面有效，刷新前请导出。不会修改任何助手的记忆。</footer>
+<footer>报告含私人引文。反馈文件含请求标识和你改写的文字，请妥善保存。本页离线运行，不会修改助手记忆或授权任何操作。</footer>
 <noscript>请开启本地脚本，或使用同目录下的 profile.md 阅读。</noscript>
 </main>
+<dialog id="editor" aria-labelledby="editor-title">
+  <h2 id="editor-title">改写建议</h2>
+  <p class="sub" id="edit-title"></p>
+  <label for="advice-text" class="axis-label">希望 AI 怎么做？</label>
+  <textarea id="advice-text" class="field" rows="4" aria-describedby="edit-count" autocomplete="off" spellcheck="false"></textarea>
+  <p id="edit-count" class="note" role="status"></p>
+  <p class="note">保存后会选中这条建议。导出的 Markdown 仍包含适用范围和边界，请勿填入私人引文。</p>
+  <div class="tools"><button id="apply-edit" class="primary">保存并选中</button><button id="cancel-edit">取消</button></div>
+</dialog>
+<dialog id="ledger" aria-labelledby="ledger-title">
+  <div class="quote-head"><h2 id="ledger-title">反馈记录</h2><button id="close-ledger" class="link" autofocus>关闭</button></div>
+  <p id="feedback-info" class="sub"></p>
+  <p class="quiet">保存反馈会下载全部记录，包括未生效的记录。下次在原命令 <code>turnportrait build</code> 后追加 <code>--feedback feedback.json</code>。清空后也可以保存空文件。</p>
+  <div class="tools"><button class="primary" id="ledger-save">下载 feedback.json</button><button id="ledger-undo">撤销上一步</button></div>
+  <div id="records"></div>
+</dialog>
 <script id="portrait" type="application/json">__PORTRAIT_DATA__</script>
 <script>
 "use strict";
@@ -130,7 +249,55 @@ const add=(n,...args)=>{const child=el(...args);n.append(child);return child};
 const btn=(n,label,fn,cls)=>{const b=add(n,"button",label,cls);b.onclick=fn;return b};
 const fmt=d=>d.replaceAll("-","/");
 const stamp=d=>Date.parse(d+"T00:00:00Z");
-const a=p.audit, decisions=new Map();
+const a=p.audit, feedback=p.feedback, historyStack=[];
+const axes=new Map(p.axes.map(axis=>[axis.key,axis]));
+const cardsByKey=new Map(p.cards.map(c=>[c.key,c]));
+const requests=new Map(p.requests.map(r=>[r.ref,r]));
+const pendingRefs=new Set(p.pending.map(item=>item.evidence.ref));
+const decisions=new Map(), marksByRef=new Map(), stale=new Set();
+const decisionNames={keep:"已选",skip:"已忽略",edit:"已改写"};
+const intentNames={labels:"支持",limits:"要求相反",neither:"无关"};
+const info=p.feedback_info;
+get("feedback-info").textContent="本次构建应用了 "+info.applied+" 条反馈，相似匹配 "+info.learned+" 条，失效 "+info.stale+" 条，冲突 "+info.conflicts+" 条。";
+function indexFeedback(){
+  decisions.clear();marksByRef.clear();stale.clear();
+  for(const card of feedback.cards){
+    if(axes.get(card.key)?.basis===card.basis&&cardsByKey.has(card.key))decisions.set(card.key,card);
+    else stale.add(card);
+  }
+  for(const m of feedback.marks){
+    if(requests.get(m.ref)?.digest!==m.digest||!axes.has(m.key)){stale.add(m);continue}
+    if(!marksByRef.has(m.ref))marksByRef.set(m.ref,new Map());
+    marksByRef.get(m.ref).set(m.key,m);
+  }
+  const review=get("review");
+  review.textContent="反馈记录（"+(feedback.cards.length+feedback.marks.length)+"）"+(stale.size?" · "+stale.size+" 条失效":"");
+  review.classList.toggle("warn",stale.size>0);
+  get("undo").disabled=get("ledger-undo").disabled=!historyStack.length;
+}
+function updateFeedback(group,before,after,message){
+  const rows=feedback[group], index=before?rows.indexOf(before):rows.length;
+  historyStack.push({group,index,before,after});
+  rows.splice(index,before?1:0,...(after?[after]:[]));
+  refresh(message);
+}
+function undo(){
+  const action=historyStack.pop();
+  if(!action)return;
+  const {group,index,before,after}=action;
+  feedback[group].splice(index,after?1:0,...(before?[before]:[]));
+  refresh("已撤销上一步");
+}
+function refresh(message){
+  indexFeedback();
+  if(!get("profile").hidden)repaint();
+  else updateExport();
+  if(!get("evidence").hidden)renderRequests();
+  if(get("ledger").open)renderLedger();
+  get("status").textContent=message+"。刷新前请保存反馈。";
+}
+get("undo").onclick=get("ledger-undo").onclick=undo;
+const picked=()=>p.cards.filter(c=>["keep","edit"].includes(decisions.get(c.key)?.decision));
 let active=p.cards[0]?.key;
 get("summary").textContent=a.accepted+" 条请求，来自 "+p.sessions+" 个会话，覆盖 "+p.days+" 个活跃日";
 get("period").textContent=fmt(p.first)+" 至 "+fmt(p.last);
@@ -156,10 +323,15 @@ function chart(root,c,mini){
     draw("title",{},line).textContent=d+"  "+n+" 条";
   }
 }
-function quote(parent,r){
+function quote(parent,r,key){
   const line=add(parent,"div",undefined,"quote");
-  add(line,"small",fmt(r.time)+"　"+r.source+"　#"+r.ref);
-  if(r.method)add(line,"small",({rule:"直接匹配",vector:"整句语义推断 · 请复核",context:"联系同一会话的上一条请求"})[r.method]);
+  const head=add(line,"div",undefined,"quote-head");
+  add(head,"small",fmt(r.time)+"　"+r.source+"　#"+r.ref);
+  if(requests.has(r.ref)){
+    const marked=marksByRef.get(r.ref)?.get(key);
+    btn(head,marked?"已标注 · "+intentNames[marked.value]:"校对这条请求",()=>openRequest(r.ref,key),"correct");
+  }
+  if(r.method)add(line,"small",({rule:"直接匹配",vector:"整句语义推断 · 请复核",context:"联系同一会话的上一条请求",feedback:"依据你的标注",learned:"根据相似请求的标注匹配",cue:"措辞线索"})[r.method]);
   if(r.previous)add(line,"small","上文 #"+r.previous.ref+"　"+r.previous.quote);
   if(r.review){
     const label={unclear:"依据不足",unrelated:"可能无关",supports:"支持该建议"};
@@ -172,21 +344,33 @@ function quote(parent,r){
   add(q,"mark",r.match);
   q.append(r.quote.slice(pos+r.match.length)+(r.trailing?"…":""));
 }
+function moreQuotes(parent,rows,visible,key,title){
+  if(rows.length<=visible)return;
+  const more=add(parent,"details");add(more,"summary",title);
+  more.ontoggle=()=>{
+    if(!more.open)return;
+    more.ontoggle=null;
+    for(const r of rows.slice(visible))quote(more,r,key);
+  };
+}
 function options(){
   const mode=get("filter").value;
   return p.cards.filter(c=>{
-    const state=decisions.get(c.key)||"open";
-    return mode==="all"||(mode==="flag"&&p.flagged.some(f=>f.key===c.key))||mode===state||mode==="multi"&&c.level!=="局部线索"||mode==="once"&&c.level==="局部线索";
+    const state=decisions.get(c.key)?.decision||"open";
+    return mode==="all"||(mode==="flag"&&p.flagged.some(f=>f.key===c.key))||mode===state||mode==="keep"&&state==="edit"||mode==="multi"&&c.level!=="局部线索"||mode==="once"&&c.level==="局部线索";
   });
+}
+function updateExport(){
+  const chosen=picked().length;
+  get("save").textContent="导出已选建议 ("+chosen+")";
+  get("save").disabled=chosen===0;
+  get("save").title=chosen?"仅导出已选建议和范围":"请在建议下方选择保留";
+  return chosen;
 }
 function repaint(){
   const list=get("list"),d=get("detail"),cards=options();
   list.replaceChildren();d.replaceChildren();
-  const chosen=p.cards.filter(c=>decisions.get(c.key)==="keep").length;
-  get("count").textContent=cards.length+" 项可查看，已选 "+chosen+" 项";
-  get("save").textContent="导出已选建议 ("+chosen+")";
-  get("save").disabled=chosen===0;
-  get("save").title=chosen?"仅导出已选建议和范围":"请在建议下方选择保留";
+  get("count").textContent=cards.length+" 项可查看，已选 "+updateExport()+" 项";
   const c=cards.find(e=>e.key===active)||cards[0];
   if(!c){
     add(d,"h2",p.cards.length?"这个筛选条件下暂无建议":"暂时没有可支持的建议");
@@ -201,7 +385,7 @@ function repaint(){
     b.setAttribute("aria-pressed",selected);
     const row=add(b,"div",undefined,"row");
     add(row,"strong",r.title);
-    add(row,"span",({keep:"已选",skip:"忽略"})[decisions.get(r.key)]||"","check");
+    add(row,"span",decisionNames[decisions.get(r.key)?.decision]||"","check");
     const sub=add(b,"div",undefined,"row");
     add(sub,"small",r.sessions+" 个会话，"+r.days+" 天");
     chart(sub,r,true);
@@ -210,7 +394,27 @@ function repaint(){
   if(list.scrollWidth>list.clientWidth)list.scrollLeft=current.offsetLeft-list.offsetLeft;
   const tag=add(d,"div",undefined,"stamp");
   add(tag,"b",c.scope);add(tag,"span",c.level);
-  add(d,"h2",c.title);add(d,"p",c.advice,"advice");
+  const decision=decisions.get(c.key);
+  add(d,"h2",c.title);add(d,"p",decision?.advice||c.advice,"advice");
+  if(decision?.decision==="edit"){
+    const original=add(d,"details",undefined,"original");
+    add(original,"summary","已改写，查看原建议");add(original,"p",c.advice);
+  }
+  const actions=add(d,"div",undefined,"tools");
+  for(const [id,label] of [["keep",decision?.decision==="edit"?"恢复原建议":"保留这条建议"],["edit","改写建议"],["skip","忽略"]]){
+    const selected=decision?.decision===id;
+    const b=btn(actions,label,()=>{
+      if(id==="edit"){openEditor(c);return}
+      choose(c,selected?null:id);
+      get("detail").querySelector("#card-"+id)?.focus({preventScroll:true});
+    });
+    b.id="card-"+id;
+    if(id==="edit")b.setAttribute("aria-haspopup","dialog");
+    else b.setAttribute("aria-pressed",selected);
+  }
+  if(decision?.decision==="edit")btn(actions,"取消选择",()=>choose(c,null));
+  if(cards.length>1)btn(actions,"下一条",()=>{active=cards[(cards.indexOf(c)+1)%cards.length].key;repaint();get("detail").scrollIntoView({block:"start"})});
+  add(d,"div","导出的 Markdown 只含已选建议、适用范围和边界。","note");
   const plot=add(d,"div",undefined,"timeline");
   add(plot,"div",c.support.length+" 条提及，合并相似模板后有 "+c.shapes+" 种表述","quiet");
   chart(plot,c,false);
@@ -219,49 +423,224 @@ function repaint(){
   const context=Object.entries(c.contexts).filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).slice(0,2);
   if(context.length)add(d,"p","共同出现的话题　"+context.map(([k,n])=>k+" "+n+" 条").join("，"),"quiet");
   add(d,"h3","依据来自哪些请求");
-  for(const r of c.support.slice(0,2))quote(d,r);
-  if(c.support.length>2){
-    const more=add(d,"details");
-    add(more,"summary","查看其余 "+(c.support.length-2)+" 条引文");
-    for(const r of c.support.slice(2))quote(more,r);
-  }
+  for(const r of c.support.slice(0,2))quote(d,r,c.key);
+  moreQuotes(d,c.support,2,c.key,"查看其余 "+(c.support.length-2)+" 条引文");
   const aside=add(d,"div",undefined,"boundary");
   add(aside,"b",c.limits.length?"换个情境，要求可能不同":"适用边界");
   add(aside,"p",c.boundary);
-  for(const r of c.limits.slice(0,1))quote(aside,r);
-  if(c.limits.length>1){
-    const more=add(aside,"details");add(more,"summary","还有 "+(c.limits.length-1)+" 条不同要求");
-    for(const r of c.limits.slice(1))quote(more,r);
-  }
-  const actions=add(d,"div",undefined,"tools");
-  for(const [id,label] of [["keep","保留这条建议"],["skip","忽略"]]){
-    const b=btn(actions,label,()=>{
-      if(decisions.get(c.key)===id)decisions.delete(c.key);
-      else decisions.set(c.key,id);
-      repaint();
-    });
-    b.setAttribute("aria-pressed",decisions.get(c.key)===id);
-  }
-  if(cards.length>1)btn(actions,"下一条",()=>{active=cards[(cards.indexOf(c)+1)%cards.length].key;repaint();get("detail").scrollIntoView({block:"start"})});
-  add(d,"div","再次点击可取消选择。导出的 Markdown 只含建议与适用范围。","note");
+  for(const r of c.limits.slice(0,1))quote(aside,r,c.key);
+  moreQuotes(aside,c.limits,1,c.key,"还有 "+(c.limits.length-1)+" 条不同要求");
 }
 if(!a.reviewed)get("filter").querySelector('[value="flag"]').remove();
 get("filter").onchange=repaint;
-get("save").onclick=()=>{
-  const picked=p.cards.filter(c=>decisions.get(c.key)==="keep");
-  if(!picked.length)return;
-  const text="# 我选中的协作建议\n\n"+picked.map(c=>"## "+c.title+"\n\n"+c.scope+"。"+c.advice+c.boundary+"\n").join("\n");
+function choose(c,decision,advice=""){
+  const key=c.key, before=feedback.cards.find(row=>row.key===key);
+  const after=decision?{key,basis:axes.get(key).basis,decision,advice}:null;
+  updateFeedback("cards",before,after,decisionNames[decision]||"已取消选择");
+}
+const draft=get("advice-text");
+function validateAdvice(){
+  const value=draft.value, size=Array.from(value).length;
+  const invalid=/[\p{Cc}\p{Cs}\u2028-\u202e\u2066-\u2069]/u.test(value);
+  const error=invalid?"请移除换行和控制字符":!value.trim()?"请填写建议":size>240?"请缩短至 240 字以内":"限单行";
+  const ok=!invalid&&!!value.trim()&&size<=240;
+  get("edit-count").textContent=error+"　"+size+" / 240";
+  get("edit-count").classList.toggle("warn",!ok);
+  get("apply-edit").disabled=!ok;
+  return ok;
+}
+function openEditor(c){
+  get("edit-title").textContent=c.title;
+  draft.value=decisions.get(c.key)?.advice||c.advice;
+  validateAdvice();
+  get("editor").showModal();draft.focus();draft.select();
+  get("apply-edit").onclick=()=>{
+    if(!validateAdvice())return;
+    get("editor").close();
+    choose(c,"edit",draft.value.trim());
+    get("card-edit")?.focus({preventScroll:true});
+  };
+}
+draft.oninput=validateAdvice;
+get("cancel-edit").onclick=()=>get("editor").close();
+function download(filename,text,type){
   const link=el("a");
-  link.href=URL.createObjectURL(new Blob([text],{type:"text/markdown;charset=utf-8"}));
-  link.download="my-choices.md";link.click();
+  link.href=URL.createObjectURL(new Blob([text],{type:type+";charset=utf-8"}));
+  link.download=filename;link.click();
   setTimeout(()=>URL.revokeObjectURL(link.href),8000);
+}
+// Escape Markdown metacharacters in free text, especially links and inline HTML.
+const plain=text=>text.replace(/[\\\u0060*_\[\]{}<>!&~|]/g,"\\$&");
+get("save").onclick=()=>{
+  const selected=picked();
+  if(!selected.length)return;
+  const text=selected.map(c=>{
+    const advice=decisions.get(c.key).advice||c.advice;
+    return "## "+plain(c.title)+"\n\n"+plain(c.scope)+"。"+plain(advice)+"\n\n"+plain(c.boundary)+"\n";
+  }).join("\n");
+  download("my-choices.md","# 我选中的协作建议\n\n"+text,"text/markdown");
 };
-for(const b of document.querySelectorAll("nav button"))b.onclick=()=>{
+get("feedback-save").onclick=get("ledger-save").onclick=()=>{
+  const {schema,cards,marks}=feedback;
+  download("feedback.json",JSON.stringify({schema,cards,marks},null,2)+"\n","application/json");
+  get("status").textContent="已请求下载。下次构建时加上 --feedback feedback.json。";
+};
+function showPage(id){
   for(const tab of document.querySelectorAll("nav button")){
-    get(tab.dataset.page).hidden=tab!==b;
-    tab.setAttribute("aria-current",tab===b);
+    const selected=tab.dataset.page===id;
+    get(tab.dataset.page).hidden=!selected;
+    tab.setAttribute("aria-current",selected);
   }
+  if(id==="evidence")renderRequests();
+  if(id==="profile")repaint();
+}
+for(const b of document.querySelectorAll("nav button"))b.onclick=()=>showPage(b.dataset.page);
+get("back-to-profile").onclick=()=>{
+  showPage("profile");
+  get("list").querySelector(".active")?.focus({preventScroll:true});
+  get("profile").scrollIntoView({block:"start"});
 };
+
+function renderLedger(){
+  const root=get("records");
+  root.replaceChildren();
+  if(!feedback.cards.length&&!feedback.marks.length)add(root,"p","还没有反馈。可以先选择一条建议，或到「证据校对」标注请求。","sub");
+  for(const [group,title] of [["cards","建议选择"],["marks","证据标注"]]){
+    if(!feedback[group].length)continue;
+    add(root,"h3",title+"（"+feedback[group].length+"）");
+    for(const entry of feedback[group]){
+      const row=add(root,"div",undefined,"record");
+      const body=add(row,"div"), card=group==="cards", {key,ref}=entry;
+      const name=(card?"":"#"+ref+"　")+(axes.get(key)?.title||key);
+      if(stale.has(entry)){
+        add(body,"b",name,"warn");
+        add(body,"p","已失效。"+(card?"当前报告缺少这条建议，或建议依据已变化。":"请求缺失或内容已变化。"),"warn");
+      }else{
+        btn(body,name,()=>{
+          get("ledger").close();
+          if(!card){openRequest(ref,key);return}
+          active=key;get("filter").value="all";showPage("profile");
+          get("list").querySelector(".active")?.focus();
+        },"link");
+      }
+      add(body,"p",card?decisionNames[entry.decision]+(entry.advice?"　"+entry.advice:""):intentNames[entry.value]+(entry.learn?"，用于相似请求":"，仅此请求"));
+      const clear=btn(row,"清除",()=>{
+        updateFeedback(group,entry,null,"已清除记录");
+        get("ledger-undo").focus({preventScroll:true});
+      },"link");
+      clear.setAttribute("aria-label","清除 "+name);
+    }
+  }
+}
+get("review").onclick=()=>{renderLedger();get("ledger").showModal()};
+get("close-ledger").onclick=()=>get("ledger").close();
+
+// The index reflects the last build. New marks are kept separately until a rebuild.
+const search=get("request-search"), filter=get("request-filter"), axis=get("axis");
+const intents=[...document.querySelectorAll('input[name="intent"]')], learn=get("learn");
+for(const {key,title} of p.axes)add(axis,"option",title).value=key;
+const pageSize=12;
+let currentRequest, currentAxis;
+function openRequest(ref,key){
+  currentRequest=requests.get(ref);currentAxis=key;
+  search.value="";filter.value="all";
+  showPage("evidence");
+  axis.focus({preventScroll:true});
+  get("annotation").scrollIntoView({block:"start"});
+}
+function renderRequests(){
+  const query=search.value.trim().toLowerCase(), mode=filter.value;
+  const rows=p.requests.filter(r=>{
+    if(mode==="empty"&&(r.labels.length||r.limits.length))return false;
+    if(mode==="pending"&&!pendingRefs.has(r.ref))return false;
+    if(mode==="marked"&&!marksByRef.has(r.ref))return false;
+    return !query||("#"+r.ref+" "+r.time+" "+r.source+" "+r.text).toLowerCase().includes(query);
+  });
+  if(!rows.includes(currentRequest)){currentRequest=rows[0];currentAxis=undefined}
+  const start=Math.floor(Math.max(0,rows.indexOf(currentRequest))/pageSize)*pageSize;
+  const list=get("request-list");
+  list.replaceChildren();
+  get("result-count").textContent=rows.length+" 条请求";
+  get("page-number").textContent=rows.length?(start/pageSize+1)+" / "+Math.ceil(rows.length/pageSize):"无结果";
+  function selectRequest(r){currentRequest=r;currentAxis=undefined;renderRequests()}
+  get("prev-page").disabled=!start;
+  get("next-page").disabled=start+pageSize>=rows.length;
+  get("prev-page").onclick=()=>selectRequest(rows[start-pageSize]);
+  get("next-page").onclick=()=>selectRequest(rows[start+pageSize]);
+  for(const r of rows.slice(start,start+pageSize)){
+    const selected=r===currentRequest;
+    const button=btn(list,"",()=>{
+      selectRequest(r);
+      list.querySelector(".active").focus({preventScroll:true});
+    },"item request"+(selected?" active":""));
+    button.setAttribute("aria-pressed",selected);
+    const top=add(button,"span",undefined,"row");
+    add(top,"small",fmt(r.time)+"　#"+r.ref);
+    const n=marksByRef.get(r.ref)?.size;
+    add(top,"span",n?"已标注 "+n+" 项":pendingRefs.has(r.ref)?"待复核":!r.labels.length&&!r.limits.length?"未命中":"","check");
+    add(button,"span",r.text,"preview");
+  }
+  const activeRow=list.querySelector(".active");
+  if(activeRow){
+    if(activeRow.offsetTop<list.scrollTop||activeRow.offsetTop+activeRow.offsetHeight>list.scrollTop+list.clientHeight)
+      list.scrollTop=activeRow.offsetTop-5;
+    if(list.scrollWidth>list.clientWidth)list.scrollLeft=activeRow.offsetLeft-5;
+  }
+  const summary=get("request-summary"), r=currentRequest;
+  summary.replaceChildren();
+  get("annotation-form").hidden=!r;
+  if(!r){
+    add(summary,"h2","没有符合条件的请求");
+    btn(summary,"重置搜索和筛选",()=>{search.value="";filter.value="all";renderRequests();search.focus()},"link");
+    return;
+  }
+  const stamp=add(summary,"div",undefined,"stamp");
+  add(stamp,"b",r.source);add(stamp,"span",fmt(r.time));
+  add(summary,"h3","请求 #"+r.ref);
+  add(summary,"blockquote",r.text,"excerpt").tabIndex=0;
+  const marks=marksByRef.get(r.ref)||new Map();
+  const keys=new Set([...marks.keys(),...r.labels,...r.limits]);
+  if(!keys.size)add(summary,"p","报告未收录这条请求作为依据。可在下方补标。","quiet");
+  else{
+    const choices=add(summary,"div",undefined,"choices");
+    for(const key of keys){
+      const value=marks.get(key)?.value||(r.labels.includes(key)?"labels":"limits");
+      btn(choices,(marks.has(key)?"已标注":"报告")+" · "+intentNames[value]+"「"+axes.get(key).title+"」",()=>{
+        axis.value=key;renderAxis();axis.focus();
+      },"link");
+    }
+  }
+  axis.value=currentAxis||keys.values().next().value||p.axes[0].key;
+  renderAxis();
+}
+function renderAxis(){
+  currentAxis=axis.value;
+  const r=currentRequest, key=currentAxis, mark=marksByRef.get(r.ref)?.get(key);
+  const value=r.labels.includes(key)?"labels":r.limits.includes(key)?"limits":null;
+  const restricted=key==="handoff"||key==="archive";
+  get("axis-advice").textContent=axes.get(key).advice;
+  get("axis-state").textContent="本次报告判断为"+(intentNames[value]||"未计入")+"。";
+  for(const input of intents)input.checked=input.value===mark?.value;
+  learn.disabled=restricted;
+  learn.checked=!restricted&&!!mark?.learn;
+  get("learn-note").textContent=restricted?"此类请求只允许逐条校对，不能沿用授权。":"默认只校对这一条。标注不会授权任何操作。";
+  get("clear-mark").hidden=!mark;
+  get("mark-state").textContent=mark?"已标注为「"+intentNames[mark.value]+"」"+(mark.learn?"，用于相似请求。":"，仅此请求。")+"保存反馈并重新构建后更新统计。":"选择意图并保存标注，再下载反馈用于下次构建。";
+  function syncApply(){
+    const selected=intents.find(input=>input.checked)?.value;
+    get("apply-mark").disabled=!selected||(selected===mark?.value&&learn.checked===mark.learn);
+  }
+  for(const input of [...intents,learn])input.onchange=syncApply;
+  syncApply();
+  get("apply-mark").onclick=()=>{
+    const {ref,digest}=r, value=intents.find(input=>input.checked).value;
+    const previous=feedback.marks.find(m=>m.ref===ref&&m.key===key);
+    updateFeedback("marks",previous,{ref,digest,key,value,learn:learn.checked&&!restricted},"已在本页标注");
+  };
+  get("clear-mark").onclick=()=>updateFeedback("marks",mark,null,"已清除标注");
+}
+axis.onchange=renderAxis;
+search.oninput=filter.onchange=()=>{currentRequest=undefined;renderRequests()};
 function section(id,title,intro){
   const box=add(get(id),"div",undefined,"paper");
   add(box,"h2",title);add(box,"p",intro,"sub");return box;
@@ -307,7 +686,7 @@ if(p.pending.length){
   for(const item of p.pending){
     const more=add(box,"details");
     add(more,"summary",item.title+"（"+(item.side==="labels"?"正向":"反向")+"）　"+item.why);
-    quote(more,item.evidence);
+    quote(more,item.evidence,item.key);
   }
 }
 const origin=section("input","纳入范围","下表列出清理后可用的用户请求数，时间按 UTC"+(a.offset>=0?"+":"")+a.offset+" 统计。");
@@ -324,6 +703,7 @@ for(const text of [
   p.indirect+" 条可能在改写指令的请求只参与话题与活动统计。引用经过遮盖和截取，完整清理文本可按编号查阅 evidence.jsonl。",
   a.reviewed?"本机模型对 "+p.flagged.length+" 组匹配有疑问。筛选「模型存疑」可以查看对应建议。所有匹配都保留在原处。":"此报告未使用模型复查。"])add(method,"p",text);
 add(method,"p","语料 SHA-256　"+a.fingerprint,"quiet");
+indexFeedback();
 repaint();
 </script>
 </body>

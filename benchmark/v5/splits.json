@@ -1,0 +1,134 @@
+{
+  "blind": {
+    "cases": {
+      "counter": 66,
+      "direct": 55,
+      "mixed": 28,
+      "negative": 165,
+      "paraphrase": 62,
+      "quoted": 24
+    },
+    "labels": {
+      "archive": 15,
+      "brevity": 16,
+      "compare": 15,
+      "handoff": 14,
+      "pilot": 14,
+      "precision": 15,
+      "preserve": 15,
+      "reference": 15,
+      "reuse": 14,
+      "tools": 13,
+      "triage": 15
+    },
+    "language": {
+      "en": 200,
+      "zh": 200
+    },
+    "limits": {
+      "archive": 6,
+      "brevity": 8,
+      "compare": 6,
+      "handoff": 8,
+      "pilot": 7,
+      "precision": 8,
+      "preserve": 7,
+      "reference": 8,
+      "reuse": 7,
+      "tools": 6,
+      "triage": 7
+    },
+    "n": 400,
+    "neutral": 189,
+    "sessions": 80,
+    "sha256": "5972c3c802901d927a8bb6a9c6efd2621fe86cd19f5fa7bb4262b287fd114df4"
+  },
+  "confirm": {
+    "cases": {
+      "counter": 58,
+      "direct": 74,
+      "mixed": 18,
+      "negative": 66,
+      "paraphrase": 18,
+      "quoted": 6
+    },
+    "labels": {
+      "archive": 10,
+      "brevity": 12,
+      "compare": 11,
+      "handoff": 11,
+      "pilot": 9,
+      "precision": 14,
+      "preserve": 11,
+      "reference": 9,
+      "reuse": 9,
+      "tools": 9,
+      "triage": 10
+    },
+    "language": {
+      "en": 120,
+      "zh": 120
+    },
+    "limits": {
+      "archive": 7,
+      "brevity": 7,
+      "compare": 5,
+      "handoff": 8,
+      "pilot": 6,
+      "precision": 6,
+      "preserve": 5,
+      "reference": 8,
+      "reuse": 6,
+      "tools": 7,
+      "triage": 6
+    },
+    "n": 240,
+    "neutral": 72,
+    "sessions": 48,
+    "sha256": "1278899f2b812c79c077cd1d171ef47d23d7c25910b716f11fffd4fbad35a838"
+  },
+  "dev": {
+    "cases": {
+      "counter": 55,
+      "direct": 26,
+      "mixed": 29,
+      "negative": 124,
+      "paraphrase": 47,
+      "quoted": 19
+    },
+    "labels": {
+      "archive": 10,
+      "brevity": 12,
+      "compare": 11,
+      "handoff": 10,
+      "pilot": 11,
+      "precision": 11,
+      "preserve": 10,
+      "reference": 13,
+      "reuse": 10,
+      "tools": 9,
+      "triage": 12
+    },
+    "language": {
+      "en": 150,
+      "zh": 150
+    },
+    "limits": {
+      "archive": 6,
+      "brevity": 6,
+      "compare": 6,
+      "handoff": 7,
+      "pilot": 6,
+      "precision": 6,
+      "preserve": 6,
+      "reference": 6,
+      "reuse": 6,
+      "tools": 6,
+      "triage": 6
+    },
+    "n": 300,
+    "neutral": 143,
+    "sessions": 60,
+    "sha256": "0edad4e0235f7112c04709153613e1f9ab5d2943e43b9fc11fe84c4612422a7d"
+  }
+}

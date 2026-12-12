@@ -114,8 +114,9 @@ def window(row, match):
 
 def candidates(events, decisions=None):
     """Match one excerpt per side per turn. Never combine two sessions in a quote."""
-    from .inference import cards, prepare
-    yield from cards(decisions or prepare(events))
+    from .inference import cards
+    from .screen import profile
+    yield from cards(decisions or profile(events))
 
 
 def legacy(events):
@@ -182,8 +183,8 @@ def variety(entries):
 
 
 def analyze(events, audit, votes=None, decisions=None):
-    from .inference import prepare
-    decisions = decisions or prepare(events)
+    from .screen import profile
+    decisions = decisions or profile(events)
     votes = votes or {}
     cards = []
     flagged = []

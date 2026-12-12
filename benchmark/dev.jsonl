@@ -1,0 +1,132 @@
+{"id":"d001","lang":"en","case":"quoted","text":"In a sample prompt I found the line “keep it under fifty words.” Classify the sentence by grammatical mood.","labels":[],"limits":[]}
+{"id":"d002","lang":"zh","case":"counter","text":"这次挑录屏软件不用管热门不热门，下载量和社区规模都别计入得分。","labels":[],"limits":["tools"]}
+{"id":"d003","lang":"en","case":"direct","text":"Build a quick prototype of the seating picker before rolling it out to all the venues.","labels":["pilot"],"limits":[]}
+{"id":"d004","lang":"zh","case":"negative","text":"旧戏票边缘有几个缺口，过去检票的时候为什么要这样打孔？","labels":[],"limits":[]}
+{"id":"d005","lang":"en","case":"counter","text":"This is a one-off seating plan. Just draw it for tonight and skip building a reusable planner.","labels":[],"limits":["reuse"]}
+{"id":"d006","lang":"zh","case":"mixed","text":"保留原文件的副本，再只改其中三个错误的地名，其他地方都别碰。","labels":["archive","preserve"],"limits":[]}
+{"id":"d007","lang":"en","case":"counter","text":"Leave out the pros and cons of other recipes. I only want the method for this loaf.","labels":[],"limits":["compare"]}
+{"id":"d008","lang":"zh","case":"direct","text":"介绍一下这条徒步路线，控制在一百字以内。","labels":["brevity"],"limits":[]}
+{"id":"d009","lang":"zh","case":"direct","text":"帮我选个开源图表库，优先考虑社区活跃、维护更新勤的项目。","labels":["tools"],"limits":[]}
+{"id":"d010","lang":"en","case":"negative","text":"If a designer were to ask for a full rewrite halfway through production, how might that affect the schedule?","labels":[],"limits":[]}
+{"id":"d011","lang":"en","case":"paraphrase","text":"If the exhibition opened this afternoon, what would still be standing in our way? Rank those blockers by urgency.","labels":["triage"],"limits":[]}
+{"id":"d012","lang":"en","case":"direct","text":"Create a reusable template for our monthly reading circle agenda with fields for the book and host.","labels":["reuse"],"limits":[]}
+{"id":"d013","lang":"zh","case":"counter","text":"临时排练表不需要留档，生成新的时候别另存旧表。","labels":[],"limits":["archive"]}
+{"id":"d014","lang":"en","case":"paraphrase","text":"Walk me through what I gain and give up with a night train versus a morning bus.","labels":["compare"],"limits":[]}
+{"id":"d015","lang":"zh","case":"quoted","text":"老师在作业旁边写了“请补上来源并核验数字”。这句评语听起来会不会太生硬？","labels":[],"limits":[]}
+{"id":"d016","lang":"zh","case":"counter","text":"改菜单之前先问过我，收到我明确同意再动手。","labels":[],"limits":["handoff"]}
+{"id":"d017","lang":"zh","case":"mixed","text":"只给这场演出做一次专用设计，不用留模板。风格也要全新，别照着随附的样张做。","labels":[],"limits":["reuse","reference"]}
+{"id":"d018","lang":"en","case":"negative","text":"Which fruits work well in a preserve that will be served alongside sharp cheese?","labels":[],"limits":[]}
+{"id":"d019","lang":"en","case":"counter","text":"Give this poster an original visual style. Don’t borrow the layout from the example I attached.","labels":[],"limits":["reference"]}
+{"id":"d020","lang":"zh","case":"paraphrase","text":"这次调色给我留条退路，把没调过的底片文件单独存着。","labels":["archive"],"limits":[]}
+{"id":"d021","lang":"zh","case":"counter","text":"这回别分小批试了，第一次就跑完名册里的所有记录。","labels":[],"limits":["pilot"]}
+{"id":"d022","lang":"zh","case":"direct","text":"再用原始计时记录验算一次接力赛总成绩，告诉我公布的数字是否准确。","labels":["precision"],"limits":[]}
+{"id":"d023","lang":"en","case":"direct","text":"Work through the entire migration on your own and keep going until it’s done without checking in at each stage.","labels":["handoff"],"limits":[]}
+{"id":"d024","lang":"zh","case":"mixed","text":"选个转换器，把三个候选的导出效果逐一对比。别把下载量和社区热度算进去。","labels":["compare"],"limits":["tools"]}
+{"id":"d025","lang":"en","case":"paraphrase","text":"The band likes this flyer as it stands. Could you swap out just the date and leave everything else alone?","labels":["preserve"],"limits":[]}
+{"id":"d026","lang":"zh","case":"direct","text":"照着我附的那张春季海报的版式来排这次夏日音乐会的节目单。","labels":["reference"],"limits":[]}
+{"id":"d027","lang":"en","case":"counter","text":"Please leave community size and maintenance activity out of the criteria for choosing a static site generator.","labels":[],"limits":["tools"]}
+{"id":"d028","lang":"zh","case":"paraphrase","text":"这场市集的摊位图先做个能点的雏形，摸清手感再把其他街区补上。","labels":["pilot"],"limits":[]}
+{"id":"d029","lang":"en","case":"quoted","text":"Our facilitator asked, “What still needs fixing before launch?” Turn that question into indirect speech.","labels":[],"limits":[]}
+{"id":"d030","lang":"zh","case":"counter","text":"就这一次要给文件改名，直接处理这批就好，不用做通用工具。","labels":[],"limits":["reuse"]}
+{"id":"d031","lang":"en","case":"mixed","text":"Turn the attached newsletter into a reusable layout that follows the sample’s typography and spacing.","labels":["reference","reuse"],"limits":[]}
+{"id":"d032","lang":"zh","case":"negative","text":"这几天比较潮，晒在阳台上的被子一直不干，可能是什么原因？","labels":[],"limits":[]}
+{"id":"d033","lang":"zh","case":"counter","text":"请详细讲解这一段和声的变化，每个和弦都展开说说，别只给概要。","labels":[],"limits":["brevity"]}
+{"id":"d034","lang":"en","case":"paraphrase","text":"Find a Markdown editor that lots of people actually use and whose maintainers still respond to issues.","labels":["tools"],"limits":[]}
+{"id":"d035","lang":"zh","case":"negative","text":"我刚才已经自己把旧版存好，也核对过报名人数了。现在帮我想个活动名称吧。","labels":[],"limits":[]}
+{"id":"d036","lang":"zh","case":"direct","text":"看一下课程大纲，找出还没覆盖的学习目标，优先标出影响结课考核的部分。","labels":["triage"],"limits":[]}
+{"id":"d037","lang":"zh","case":"direct","text":"写个能反复用的小工具，以后每次换个文件夹就能给照片按日期归类。","labels":["reuse"],"limits":[]}
+{"id":"d038","lang":"en","case":"negative","text":"How did the city archive become a venue for weekend poetry readings?","labels":[],"limits":[]}
+{"id":"d039","lang":"zh","case":"paraphrase","text":"要在院子里搭棚，竹架和木架各有什么长处和短板？","labels":["compare"],"limits":[]}
+{"id":"d040","lang":"en","case":"direct","text":"Summarize the book club discussion in no more than sixty words for the newsletter.","labels":["brevity"],"limits":[]}
+{"id":"d041","lang":"zh","case":"counter","text":"每完成一个章节都停下来等我确认，我没点头就先别往下写。","labels":[],"limits":["handoff"]}
+{"id":"d042","lang":"en","case":"quoted","text":"The client wrote “keep it brief” in the transcript. What might a polite reply to that comment sound like?","labels":[],"limits":[]}
+{"id":"d043","lang":"zh","case":"quoted","text":"校对手册写着“只动标点，原文别改”。这条规定在处理重复字时会有什么问题？","labels":[],"limits":[]}
+{"id":"d044","lang":"zh","case":"counter","text":"例稿只提供活动信息，文风请自己另起炉灶，别模仿它的语气。","labels":[],"limits":["reference"]}
+{"id":"d045","lang":"en","case":"paraphrase","text":"I’d like to be able to roll back to yesterday’s draft. Keep that version around when you save today’s edits.","labels":["archive"],"limits":[]}
+{"id":"d046","lang":"en","case":"negative","text":"What does a pilot actually do between flights on a short regional route?","labels":[],"limits":[]}
+{"id":"d047","lang":"en","case":"counter","text":"Use the dates on the invitation as given. Skip independent verification for this draft.","labels":[],"limits":["precision"]}
+{"id":"d048","lang":"zh","case":"paraphrase","text":"我下午不在线，排版遇到小岔子你就看着办，等我回来希望能看到成品。","labels":["handoff"],"limits":[]}
+{"id":"d049","lang":"en","case":"mixed","text":"Build a reusable worksheet for future classes, and explain in detail how every formula works.","labels":["reuse"],"limits":["brevity"]}
+{"id":"d050","lang":"zh","case":"direct","text":"这个页面只做最小改动，把失效的报名链接换掉，别动排版。","labels":["preserve"],"limits":[]}
+{"id":"d051","lang":"en","case":"direct","text":"Match the tone and sentence rhythm of the sample introduction when writing the next gallery label.","labels":["reference"],"limits":[]}
+{"id":"d052","lang":"zh","case":"negative","text":"社区活动中心新添了几件木工工具，值班人员该怎么安排日常维护？","labels":[],"limits":[]}
+{"id":"d053","lang":"en","case":"paraphrase","text":"Can we dip a toe in with just the April entries? If the import behaves, bring in the rest of the year.","labels":["pilot"],"limits":[]}
+{"id":"d054","lang":"zh","case":"direct","text":"请逐条核实这段展签里的年份，每个年份都附上能查到原文的出处。","labels":["precision"],"limits":[]}
+{"id":"d055","lang":"en","case":"counter","text":"Write the invitation for this particular picnic only. I don’t want a template for future events.","labels":[],"limits":["reuse"]}
+{"id":"d056","lang":"zh","case":"mixed","text":"先找出哪些遗漏会耽误开幕，把清单交给我，等我同意再做调整。","labels":["triage"],"limits":["handoff"]}
+{"id":"d057","lang":"en","case":"quoted","text":"A reviewer wrote “compare both editions side by side.” Is the word “both” redundant in that sentence?","labels":[],"limits":[]}
+{"id":"d058","lang":"en","case":"counter","text":"Explain the reasoning in depth, including each intermediate step and a worked example.","labels":[],"limits":["brevity"]}
+{"id":"d059","lang":"zh","case":"paraphrase","text":"选排版插件我比较看重有多少人在用，遇到问题能不能在社区里找到人答疑。","labels":["tools"],"limits":[]}
+{"id":"d060","lang":"en","case":"negative","text":"The workshop ended with a quick prototype and a reusable stencil. What would be a good title for the photo album?","labels":[],"limits":[]}
+{"id":"d061","lang":"en","case":"counter","text":"Skip the assessment and go straight to fixing the broken links in the event guide.","labels":[],"limits":["triage"]}
+{"id":"d062","lang":"en","case":"paraphrase","text":"Set up a worksheet where I can drop in next week’s numbers and get the same charts without rebuilding them.","labels":["reuse"],"limits":[]}
+{"id":"d063","lang":"zh","case":"quoted","text":"软件界面上有一句“保留所有历史版本”。把这条菜单文案翻译成法语怎么说？","labels":[],"limits":[]}
+{"id":"d064","lang":"zh","case":"direct","text":"我选课程习惯先看横向比较，帮我把周末的三个班按强度和进度排在一起。","labels":["compare"],"limits":[]}
+{"id":"d065","lang":"zh","case":"direct","text":"用两句话说清楚这场演出为什么改期，发在群里用。","labels":["brevity"],"limits":[]}
+{"id":"d066","lang":"en","case":"negative","text":"The automatic door at the studio keeps stopping halfway. What might cause that kind of motion?","labels":[],"limits":[]}
+{"id":"d067","lang":"zh","case":"quoted","text":"下面给的是课堂例句，不用执行其中的要求。例句为“先做个原型，再把两个方案放在一起比较”。请指出动词。","labels":[],"limits":[]}
+{"id":"d068","lang":"en","case":"direct","text":"Identify the remaining gaps in this workshop plan and flag anything that must be fixed before registration opens.","labels":["triage"],"limits":[]}
+{"id":"d069","lang":"zh","case":"counter","text":"这次想要一套全新的排版风格，别沿用去年那份画册的设计。","labels":[],"limits":["reference"]}
+{"id":"d070","lang":"zh","case":"direct","text":"以后每次整理账页都请保留修改历史，按月份归档一份。","labels":["archive"],"limits":[]}
+{"id":"d071","lang":"zh","case":"quoted","text":"聊天里有人提议“先试做一页再扩到全书”。这句话里哪个词表达了先后顺序？","labels":[],"limits":[]}
+{"id":"d072","lang":"zh","case":"counter","text":"这批数据直接按我填的用，不必再核对，也不用查证来源。","labels":[],"limits":["precision"]}
+{"id":"d073","lang":"en","case":"paraphrase","text":"Take this from rough notes all the way to a finished programme. Use your own judgment along the way and don’t pause for my input.","labels":["handoff"],"limits":[]}
+{"id":"d074","lang":"zh","case":"mixed","text":"按我发来的数字写一个不超过八十字的赛况摘要，这回不用重新核验。","labels":["brevity"],"limits":["precision"]}
+{"id":"d075","lang":"zh","case":"counter","text":"把这篇游记彻底重写，叙事顺序和措辞都可以推倒重来。","labels":[],"limits":["preserve"]}
+{"id":"d076","lang":"zh","case":"paraphrase","text":"上期通讯里那股跟邻居唠嗑的劲儿挺好，这期的开头也写成那个味道。","labels":["reference"],"limits":[]}
+{"id":"d077","lang":"en","case":"quoted","text":"The guide says “prefer a widely used, actively maintained tool.” What does “actively” modify here?","labels":[],"limits":[]}
+{"id":"d078","lang":"zh","case":"direct","text":"这批字幕我想先小范围试做一段，确认节奏合适再铺到全片。","labels":["pilot"],"limits":[]}
+{"id":"d079","lang":"en","case":"direct","text":"Verify the claim about the first public performance and cite the concert programme or another primary source.","labels":["precision"],"limits":[]}
+{"id":"d080","lang":"zh","case":"negative","text":"旧玻璃瓶拿来重复利用做花器，瓶口挂绳可以用哪些颜色？","labels":[],"limits":[]}
+{"id":"d081","lang":"en","case":"mixed","text":"Choose a widely adopted tool with active maintainers. Give your recommendation without a side-by-side comparison.","labels":["tools"],"limits":["compare"]}
+{"id":"d082","lang":"zh","case":"direct","text":"只改通知里的错别字和标点，其余文字原样保留。","labels":["preserve"],"limits":[]}
+{"id":"d083","lang":"en","case":"counter","text":"I want the long version of the theatre’s history. Give each period a thorough treatment.","labels":[],"limits":["brevity"]}
+{"id":"d084","lang":"zh","case":"direct","text":"推荐一款本地笔记工具，用户基数大、最近还有稳定更新的排前面。","labels":["tools"],"limits":[]}
+{"id":"d085","lang":"zh","case":"negative","text":"社团负责人喜欢看详细对比表，主持人偏爱一句话结论。两个人在会上容易产生什么分歧？","labels":[],"limits":[]}
+{"id":"d086","lang":"zh","case":"counter","text":"不用先盘点有哪些问题，直接把排班表里冲突的时段调开。","labels":[],"limits":["triage"]}
+{"id":"d087","lang":"zh","case":"paraphrase","text":"帮我把这些讲义整理成一份带关键词的索引，以后备课时好随时翻找。","labels":["reuse"],"limits":[]}
+{"id":"d088","lang":"zh","case":"mixed","text":"先用头两页试一下两种扫描设置，把清晰度和文件大小放在一起比较，之后再处理整本。","labels":["pilot","compare"],"limits":[]}
+{"id":"d089","lang":"zh","case":"counter","text":"不要比较其他路线，只告诉我从北门去展厅该怎么走。","labels":[],"limits":["compare"]}
+{"id":"d090","lang":"en","case":"paraphrase","text":"I’m about to walk into the meeting. Give me the gist of the proposal in a single breath.","labels":["brevity"],"limits":[]}
+{"id":"d091","lang":"zh","case":"quoted","text":"剧本里有句台词“你自己拿主意，不用问我”。你觉得说话人此时是生气还是无奈？","labels":[],"limits":[]}
+{"id":"d092","lang":"en","case":"quoted","text":"Here is a sample task from a worksheet.\n“Back up all your drafts. Check every citation.”\nWhat reading level would suit this exercise?","labels":[],"limits":[]}
+{"id":"d093","lang":"zh","case":"direct","text":"帮我排查一下这份参展清单还漏了什么，按必须补齐的先后顺序列出来。","labels":["triage"],"limits":[]}
+{"id":"d094","lang":"en","case":"negative","text":"What responsibilities does a reference librarian usually have in a small public library?","labels":[],"limits":[]}
+{"id":"d095","lang":"zh","case":"counter","text":"这次导出只留最终版就好，不要保存中间版本或备份。","labels":[],"limits":["archive"]}
+{"id":"d096","lang":"en","case":"direct","text":"Compare the two rehearsal schedules side by side for travel time and room availability.","labels":["compare"],"limits":[]}
+{"id":"d097","lang":"zh","case":"counter","text":"写这份内部练习稿时跳过事实核查，沿用题目设定就行。","labels":[],"limits":["precision"]}
+{"id":"d098","lang":"zh","case":"direct","text":"从整理素材到生成相册都交给你自主完成，不需要逐步向我请示。","labels":["handoff"],"limits":[]}
+{"id":"d099","lang":"en","case":"mixed","text":"Make a quick working demo before doing the full build. Do not save any versions of the demo once the build is complete.","labels":["pilot"],"limits":["archive"]}
+{"id":"d100","lang":"en","case":"counter","text":"Please rewrite the entire introduction from scratch, including its structure and the opening anecdote.","labels":[],"limits":["preserve"]}
+{"id":"d101","lang":"en","case":"paraphrase","text":"Make the new spread look like it belongs in the same book as the attached page, right down to the margins and headings.","labels":["reference"],"limits":[]}
+{"id":"d102","lang":"zh","case":"direct","text":"更新课程表之前先留一份原件副本，旧版也要能随时找回来。","labels":["archive"],"limits":[]}
+{"id":"d103","lang":"en","case":"counter","text":"Skip the pilot and process the entire photo collection in the first run.","labels":[],"limits":["pilot"]}
+{"id":"d104","lang":"zh","case":"paraphrase","text":"你说这种染料当时很稀罕，能把支持这个说法的文献页码给我吗？","labels":["precision"],"limits":[]}
+{"id":"d105","lang":"en","case":"quoted","text":"A tutorial says “build a reusable template for the next session.” Which noun does the adjective modify?","labels":[],"limits":[]}
+{"id":"d106","lang":"zh","case":"mixed","text":"不做小规模试跑，直接处理整批照片，过程中的细节你自己定，一口气做到完。","labels":["handoff"],"limits":["pilot"]}
+{"id":"d107","lang":"en","case":"direct","text":"Keep my paragraph order and wording intact. Only fix the inconsistent verb tenses in this draft.","labels":["preserve"],"limits":[]}
+{"id":"d108","lang":"zh","case":"negative","text":"这篇短篇小说的标题里为什么会用“简短的告别”这样一个说法？","labels":[],"limits":[]}
+{"id":"d109","lang":"en","case":"counter","text":"When picking the charting library, ignore popularity and star counts. Base the choice on export formats.","labels":[],"limits":["tools"]}
+{"id":"d110","lang":"zh","case":"direct","text":"先拿三张菜单试跑一下识别流程，效果过关了再处理整箱扫描件。","labels":["pilot"],"limits":[]}
+{"id":"d111","lang":"en","case":"counter","text":"Just correct the misnumbered chapters directly. Do not spend time on a gap analysis or priority list.","labels":[],"limits":["triage"]}
+{"id":"d112","lang":"zh","case":"direct","text":"把这套签到流程做成通用模板，下一场活动换个名称就能直接套用。","labels":["reuse"],"limits":[]}
+{"id":"d113","lang":"en","case":"mixed","text":"Please verify the opening date against the venue’s calendar and answer in one short sentence.","labels":["precision","brevity"],"limits":[]}
+{"id":"d114","lang":"en","case":"counter","text":"Recommend a lens for indoor portraits without comparing it to other models.","labels":[],"limits":["compare"]}
+{"id":"d115","lang":"zh","case":"paraphrase","text":"这段工艺说明太绕了，给我一个三十秒就能读完的版本。","labels":["brevity"],"limits":[]}
+{"id":"d116","lang":"en","case":"direct","text":"For the audio editor, prioritize a large user community and a consistent history of maintenance.","labels":["tools"],"limits":[]}
+{"id":"d117","lang":"zh","case":"quoted","text":"有人留言说“等我批准再改，只改标点”。我想知道留言里有没有省略主语。","labels":[],"limits":[]}
+{"id":"d118","lang":"zh","case":"paraphrase","text":"明天就要彩排了，这版流程里有哪些坑今天非填不可？","labels":["triage"],"limits":[]}
+{"id":"d119","lang":"zh","case":"quoted","text":"需求单上写着“仿照样张的风格”。请把这句话翻成自然的英文，方便我向同事解释。","labels":[],"limits":[]}
+{"id":"d120","lang":"en","case":"counter","text":"For this disposable mock-up, overwrite the working copy without keeping a backup or revision history.","labels":[],"limits":["archive"]}
+{"id":"d121","lang":"zh","case":"direct","text":"把这三款便携录音机放在一起对比，重点看续航和底噪。","labels":["compare"],"limits":[]}
+{"id":"d122","lang":"en","case":"negative","text":"My notes contain a section called Sources and Evidence. How do I get that heading into the table of contents?","labels":[],"limits":[]}
+{"id":"d123","lang":"en","case":"counter","text":"Wait for my approval of the outline before you begin writing any of the lessons.","labels":[],"limits":["handoff"]}
+{"id":"d124","lang":"en","case":"mixed","text":"Before changing the document, keep a copy of the current file. Then fix the broken cross-references directly without doing a review first.","labels":["archive"],"limits":["triage"]}
+{"id":"d125","lang":"zh","case":"counter","text":"别拘泥于现稿，整封邀请函从头到尾换个写法，段落也重新安排。","labels":[],"limits":["preserve"]}
+{"id":"d126","lang":"zh","case":"direct","text":"请模仿例文的叙事风格，写一段关于雨后菜市场的开场白。","labels":["reference"],"limits":[]}
+{"id":"d127","lang":"en","case":"direct","text":"Archive a dated copy of every brochure revision so I can go back to an earlier one later.","labels":["archive"],"limits":[]}
+{"id":"d128","lang":"zh","case":"counter","text":"不用做样片，直接把十二集的片头全部合成出来。","labels":[],"limits":["pilot"]}
+{"id":"d129","lang":"en","case":"paraphrase","text":"I need a paper trail for the attendance figures. Show me exactly where each number came from.","labels":["precision"],"limits":[]}
+{"id":"d130","lang":"zh","case":"direct","text":"你自己决定图册的处理顺序，一路做到导出完成，中间不用等我回复。","labels":["handoff"],"limits":[]}
+{"id":"d131","lang":"en","case":"mixed","text":"Rewrite the whole chapter from the ground up while matching the voice of the sample chapter I attached.","labels":["reference"],"limits":["preserve"]}
+{"id":"d132","lang":"zh","case":"paraphrase","text":"这段独白的口气我挺喜欢的，帮忙顺一顺最拗口的两句就收手。","labels":["preserve"],"limits":[]}

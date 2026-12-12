@@ -45,8 +45,8 @@ _MASKS = (
     (r"(?:[a-z]:[\\/]|~[/\\]|\\\\[^\\\s]+\\|/(?:home|users|mnt|tmp|var|opt|private)/)[^\r\n\t<>\"|，。？！、“”]*", "[PATH]"),
     (r"(?<![\w.+-])[\w.+-]{1,254}@[\w.-]{1,254}\.\w+|(?:sk[-_]|gh[pousr]_|github_pat_|eyJ)[\w.=-]{8,}"
      r"|[a-z0-9_=/+-]{28,}|(?<![0-9])\+?\d[\d -]{6,}\d", "[PRIVATE]"),
-    (r"(?<![a-z])(?:password|secret|token|api.?key|access.?key|bearer|密码|密钥|验证码|授权码|账号)"
-     r"""["']?[ \t=:：]+(?:is\s+)?(?:"[^"]*"|'[^']*'|[^\s，。]+)""", "[PRIVATE]"),
+    (r"(?<![a-z])(?:pass(?:word|phrase)|secret|token|api.?key|access.?key|bearer|密码|密钥|验证码|授权码|账号)"
+     r"""["']?(?:[ \t=:：]+(?:is\s+)?|(?:为|是)\s*)(?:"[^"]*"|'[^']*'|[^\s，。]+)""", "[PRIVATE]"),
 )
 
 

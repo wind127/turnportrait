@@ -1,0 +1,108 @@
+{"id":"t001","lang":"zh","case":"mixed","text":"索引乱序的原因已经找到了，直接修，省掉问题评估。修完你接着把剩余各卷都处理掉，中途不用回来问。","labels":["handoff"],"limits":["triage"]}
+{"id":"t002","lang":"en","case":"paraphrase","text":"Can you straighten out the quotation marks without touching a word of the prose?","labels":["preserve"],"limits":[]}
+{"id":"t003","lang":"en","case":"quoted","text":"The recording starts with “Rank the urgent fixes and get my approval.” Who is speaking?","labels":[],"limits":[]}
+{"id":"t004","lang":"zh","case":"negative","text":"手工坊的预约表已经备份好了。","labels":[],"limits":[]}
+{"id":"t005","lang":"zh","case":"mixed","text":"图书车下个月要进山，帮我算算走河谷和走北坡各要花多少钱。把两条路的利弊压缩成一段短评。","labels":["compare","brevity"],"limits":[]}
+{"id":"t006","lang":"zh","case":"quoted","text":"把这句访谈原话译成英文：“旧照片要留底，别急着全洗出来，先试两张。”","labels":[],"limits":[]}
+{"id":"t007","lang":"en","case":"quoted","text":"A reviewer wrote “No need to check the figures.” Please verify the figures against the ledger anyway.","labels":["precision"],"limits":[]}
+{"id":"t008","lang":"zh","case":"counter","text":"跳过问题盘点，直接修好表格里错位的列。","labels":[],"limits":["triage"]}
+{"id":"t009","lang":"zh","case":"mixed","text":"社区集市就办这一次，标签不用做成能反复套用的模板。先试排一页给小瓶子贴贴看，尺寸合适再排完这几百张。","labels":["pilot"],"limits":["reuse"]}
+{"id":"t010","lang":"zh","case":"mixed","text":"给小剧场做个每月都能更新的场次表模板。隔壁剧院发来的那份样张别照着画，咱们自己想个新样式。","labels":["reuse"],"limits":["reference"]}
+{"id":"t011","lang":"en","case":"mixed","text":"Put together a quick mockup of one specimen card before laying out the rest. Hold off on the full deck until I sign off on that card.","labels":["pilot"],"limits":["handoff"]}
+{"id":"t012","lang":"en","case":"direct","text":"For the charting library, favor projects with an active community and regular releases.","labels":["tools"],"limits":[]}
+{"id":"t013","lang":"zh","case":"mixed","text":"手册又改了一轮，麻烦先把现在这份单独存着，再找找里面还有哪些会让新手做错的步骤，挑最要紧的列出来。","labels":["triage","archive"],"limits":[]}
+{"id":"t014","lang":"en","case":"mixed","text":"Our book goes to press tomorrow. Sum up the outstanding publication blockers in at most four lines, then wait for my say-so before making changes.","labels":["triage","brevity"],"limits":["handoff"]}
+{"id":"t015","lang":"zh","case":"paraphrase","text":"两家装订厂都能接急单，各自划算在哪儿，又会在哪儿吃亏？","labels":["compare"],"limits":[]}
+{"id":"t016","lang":"zh","case":"direct","text":"后面的章节你自己接着做完，中间不用等我回复。","labels":["handoff"],"limits":[]}
+{"id":"t017","lang":"zh","case":"counter","text":"挑日志库的时候不用管星数和社区人气。","labels":[],"limits":["tools"]}
+{"id":"t018","lang":"en","case":"counter","text":"Take the donor count as given and skip the fact check.","labels":[],"limits":["precision"]}
+{"id":"t019","lang":"en","case":"paraphrase","text":"Leave me a way to get back to each earlier cut of the podcast.","labels":["archive"],"limits":[]}
+{"id":"t020","lang":"en","case":"mixed","text":"The astronomy club is about to print its guide. Check the observing times against the observatory calendar and flag the remaining errors that would make us miss an event.","labels":["triage","precision"],"limits":[]}
+{"id":"t021","lang":"en","case":"mixed","text":"The museum wants a label for the new quilt. Follow the voice of the sample label in my notes and keep yours under sixty words.","labels":["reference","brevity"],"limits":[]}
+{"id":"t022","lang":"en","case":"quoted","text":"Translate “Choose the most popular plug-in and make a backup” into Italian.","labels":[],"limits":[]}
+{"id":"t023","lang":"en","case":"mixed","text":"The old newsletter is there for its dates. Verify those dates against the minutes, and give the new issue an original design unrelated to the old one.","labels":["precision"],"limits":["reference"]}
+{"id":"t024","lang":"en","case":"mixed","text":"Choose a data parser on memory use alone, regardless of community size or release activity. Build a conversion tool around it that we can run every month.","labels":["reuse"],"limits":["tools"]}
+{"id":"t025","lang":"zh","case":"mixed","text":"报名网站周五要开放，先找出会让人报不上名的那些问题，等我确认清单后你再动代码。","labels":["triage"],"limits":["handoff"]}
+{"id":"t026","lang":"zh","case":"counter","text":"别跟别的场馆比，我只想知道东馆能坐多少人。","labels":[],"limits":["compare"]}
+{"id":"t027","lang":"zh","case":"negative","text":"气压计上的两根指针分别表示什么？","labels":[],"limits":[]}
+{"id":"t028","lang":"zh","case":"negative","text":"请把“社区科学周”这几个字放到日历的周六那格里。","labels":[],"limits":[]}
+{"id":"t029","lang":"zh","case":"direct","text":"上线前还有哪些缺口？帮我按严重程度排个顺序。","labels":["triage"],"limits":[]}
+{"id":"t030","lang":"en","case":"mixed","text":"People keep asking whether our creek has warmed. Contrast this July’s readings with last July’s and link to the original station logs for both months.","labels":["compare","precision"],"limits":[]}
+{"id":"t031","lang":"zh","case":"mixed","text":"地方志里夹着不少折页，先拿第二卷做一遍扫描试验，效果好再做全套。每卷都得留下未经裁边的原图。","labels":["pilot","archive"],"limits":[]}
+{"id":"t032","lang":"en","case":"mixed","text":"Keep an untouched copy of the map for the curator. On the display copy, change only the arrow by the east entrance.","labels":["preserve","archive"],"limits":[]}
+{"id":"t033","lang":"en","case":"mixed","text":"Test the audio cleanup on a minute of tape first. If the hiss is gone, carry on through all the interviews without waiting for me.","labels":["pilot","handoff"],"limits":[]}
+{"id":"t034","lang":"zh","case":"negative","text":"今晚的读书会几点散场？","labels":[],"limits":[]}
+{"id":"t035","lang":"en","case":"direct","text":"Fix the spacing around the footnotes and leave everything else alone.","labels":["preserve"],"limits":[]}
+{"id":"t036","lang":"zh","case":"mixed","text":"新展厅换了参观路线，原来的导览词存个副本给我查阅。新版可以完全打散重写，按新的动线来组织。","labels":["archive"],"limits":["preserve"]}
+{"id":"t037","lang":"en","case":"mixed","text":"File a separate copy of each completed seed inventory, then turn the empty sheet into a template our garden leads can use every spring.","labels":["archive","reuse"],"limits":[]}
+{"id":"t038","lang":"zh","case":"counter","text":"封面别仿我传的样本，重新设计一套自己的视觉风格。","labels":[],"limits":["reference"]}
+{"id":"t039","lang":"zh","case":"mixed","text":"这段口述史已经征得老人同意了。请对照村志核实地名，只改写错的地名，连语气词也照旧。","labels":["preserve","precision"],"limits":[]}
+{"id":"t040","lang":"en","case":"counter","text":"Overwrite the working file without keeping any earlier versions.","labels":[],"limits":["archive"]}
+{"id":"t041","lang":"zh","case":"mixed","text":"只用现成的读卡器，不用跟别的型号比。写个以后每次盘点都能跑的工具，先在儿童阅览室试用，顺利了再铺到全馆。","labels":["pilot","reuse"],"limits":["compare"]}
+{"id":"t042","lang":"en","case":"mixed","text":"The rough exports are taking up space. Make the final files without retaining older copies, and keep going through the last episode without pausing for approval.","labels":["handoff"],"limits":["archive"]}
+{"id":"t043","lang":"zh","case":"mixed","text":"作者说书里的树名用的是方言，咱们就按来稿算，不必查证。校对时只调整标点，别改他的用词。","labels":["preserve"],"limits":["precision"]}
+{"id":"t044","lang":"zh","case":"counter","text":"临时给这次展览用一次就行，别做成通用组件。","labels":[],"limits":["reuse"]}
+{"id":"t045","lang":"en","case":"mixed","text":"The first draft of the welcome letter feels stiff. Rewrite the whole thing freely, taking your tone and rhythm from the attached postcard.","labels":["reference"],"limits":["preserve"]}
+{"id":"t046","lang":"en","case":"mixed","text":"We have two bids for printing the anthology. Walk me through their differences in detail, including every shipping charge and how each discount works.","labels":["compare"],"limits":["brevity"]}
+{"id":"t047","lang":"en","case":"negative","text":"Where does this tide gauge get its power?","labels":[],"limits":[]}
+{"id":"t048","lang":"en","case":"negative","text":"Please alphabetize the list of guest illustrators by surname.","labels":[],"limits":[]}
+{"id":"t049","lang":"zh","case":"mixed","text":"这次班会只介绍纸浆画，别再拿它跟版画做对比了。帮我把介绍词收在两句话以内，留点时间让孩子们动手。","labels":["brevity"],"limits":["compare"]}
+{"id":"t050","lang":"zh","case":"quoted","text":"编辑在群里说“请压到一百字以内”。这条消息是什么时候发的？","labels":[],"limits":[]}
+{"id":"t051","lang":"zh","case":"paraphrase","text":"读者得能顺着脚注找到每句引文在原书里的位置，麻烦补齐。","labels":["precision"],"limits":[]}
+{"id":"t052","lang":"zh","case":"mixed","text":"社里有几台旧电脑要装排谱工具，挑个社区里用的人多、还在维护的。选好先等我同意，再安排下一步。","labels":["tools"],"limits":["handoff"]}
+{"id":"t053","lang":"en","case":"counter","text":"Invent a new look for this booklet instead of following the attached design.","labels":[],"limits":["reference"]}
+{"id":"t054","lang":"en","case":"counter","text":"Please wait for my approval before you start the next illustration.","labels":[],"limits":["handoff"]}
+{"id":"t055","lang":"zh","case":"direct","text":"这封给志愿者的回信只改错别字，其他地方一个字也别动。","labels":["preserve"],"limits":[]}
+{"id":"t056","lang":"zh","case":"direct","text":"记得把调色前的扫描件另存一份。","labels":["archive"],"limits":[]}
+{"id":"t057","lang":"en","case":"paraphrase","text":"Use last spring’s field notes as your model so the new entries sound like the same person wrote them.","labels":["reference"],"limits":[]}
+{"id":"t058","lang":"en","case":"mixed","text":"Pick one well-maintained, widely used package for rendering music scores. Just give me your choice without comparing it to any of the others.","labels":["tools"],"limits":["compare"]}
+{"id":"t059","lang":"zh","case":"counter","text":"讲座里提到的年代就按口述填，不用再核实。","labels":[],"limits":["precision"]}
+{"id":"t060","lang":"en","case":"counter","text":"Ignore download counts and popularity when picking a text editor.","labels":[],"limits":["tools"]}
+{"id":"t061","lang":"en","case":"direct","text":"Sum up the trail survey in three sentences or fewer.","labels":["brevity"],"limits":[]}
+{"id":"t062","lang":"en","case":"mixed","text":"We can skip the small rehearsal and go straight to the full dress run. Afterwards, tell me which remaining lighting issues absolutely must be resolved before opening night.","labels":["triage"],"limits":["pilot"]}
+{"id":"t063","lang":"en","case":"direct","text":"Match the lettering and margins in the sample recipe card I attached.","labels":["reference"],"limits":[]}
+{"id":"t064","lang":"zh","case":"paraphrase","text":"给社团找个画乐谱的软件，最好是论坛有人答疑、最近几个月还在出新版的那种。","labels":["tools"],"limits":[]}
+{"id":"t065","lang":"en","case":"counter","text":"Explain every step of setting up the loom in full detail, however long it takes.","labels":[],"limits":["brevity"]}
+{"id":"t066","lang":"en","case":"direct","text":"Save a copy of the original recording before you cut the interview.","labels":["archive"],"limits":[]}
+{"id":"t067","lang":"en","case":"mixed","text":"The numbers came from the festival chair, so skip verification for this draft. Condense the attendance report into two lines for the agenda.","labels":["brevity"],"limits":["precision"]}
+{"id":"t068","lang":"zh","case":"mixed","text":"有人对去年观鸟报告里的迁徙日期有疑问。帮我查证每个日期，详细写清楚你是怎么判断的，别省略推算过程。","labels":["precision"],"limits":["brevity"]}
+{"id":"t069","lang":"en","case":"mixed","text":"Find me a subtitle editor that still gets frequent updates and has a busy user forum. Try it on one short scene before committing the whole film to it.","labels":["tools","pilot"],"limits":[]}
+{"id":"t070","lang":"zh","case":"direct","text":"选开源字幕工具时优先考虑社区活跃、维护稳定的项目。","labels":["tools"],"limits":[]}
+{"id":"t071","lang":"en","case":"negative","text":"Yesterday’s prototype ran fine on the older tablet.","labels":[],"limits":[]}
+{"id":"t072","lang":"en","case":"direct","text":"Which outstanding bugs should we treat as release blockers?","labels":["triage"],"limits":[]}
+{"id":"t073","lang":"en","case":"negative","text":"When does the archive reading room close on Fridays?","labels":[],"limits":[]}
+{"id":"t074","lang":"en","case":"direct","text":"Go ahead and finish the entire set on your own without checking in.","labels":["handoff"],"limits":[]}
+{"id":"t075","lang":"zh","case":"mixed","text":"想给志愿者配个离线地图工具，先挑两款用户群大、还有人持续更新的，再把两款在旧手机上的表现放在一起比。","labels":["tools","compare"],"limits":[]}
+{"id":"t076","lang":"zh","case":"counter","text":"这篇陶艺课讲义从头重写，原来的结构和措辞都可以推倒。","labels":[],"limits":["preserve"]}
+{"id":"t077","lang":"en","case":"mixed","text":"Set aside a copy of the current catalog, then go right ahead and fix the duplicate accession numbers. You can skip the preliminary assessment.","labels":["archive"],"limits":["triage"]}
+{"id":"t078","lang":"zh","case":"mixed","text":"这些是已经分好类的馆藏条目，跳过抽几条试做的环节，直接全部处理。每条简介最多五十字，并注明资料来源。","labels":["precision","brevity"],"limits":["pilot"]}
+{"id":"t079","lang":"zh","case":"direct","text":"把活字排印和胶版印刷的起印量、成本、交期摆在一起比一比。","labels":["compare"],"limits":[]}
+{"id":"t080","lang":"en","case":"counter","text":"Scrap the existing organization of the chapter and rewrite it from scratch.","labels":[],"limits":["preserve"]}
+{"id":"t081","lang":"en","case":"direct","text":"Check the eclipse dates against a published almanac and cite the pages.","labels":["precision"],"limits":[]}
+{"id":"t082","lang":"en","case":"counter","text":"Make this a one-off script for tonight, with no reusable framework.","labels":[],"limits":["reuse"]}
+{"id":"t083","lang":"zh","case":"counter","text":"先停在构图这一步，等我点头才能上色。","labels":[],"limits":["handoff"]}
+{"id":"t084","lang":"en","case":"paraphrase","text":"I want a blank score sheet the judges can fill in afresh at every fair.","labels":["reuse"],"limits":[]}
+{"id":"t085","lang":"en","case":"paraphrase","text":"The entire exhibit description has to fit in a single tweet of at most 200 characters.","labels":["brevity"],"limits":[]}
+{"id":"t086","lang":"zh","case":"direct","text":"帮我做一套以后每期书讯都能套用的模板。","labels":["reuse"],"limits":[]}
+{"id":"t087","lang":"zh","case":"mixed","text":"把这两款录音软件在降噪和剪辑方面的差别讲清楚，我们在地库录节目，网上人气高低就别算进去了。","labels":["compare"],"limits":["tools"]}
+{"id":"t088","lang":"zh","case":"direct","text":"请给这组历年水位数据逐条标上出处和页码。","labels":["precision"],"limits":[]}
+{"id":"t089","lang":"zh","case":"counter","text":"把拼布的每一道工序都展开讲细，篇幅长点没关系。","labels":[],"limits":["brevity"]}
+{"id":"t090","lang":"en","case":"direct","text":"Build a reusable sign-up form for our monthly repair cafés.","labels":["reuse"],"limits":[]}
+{"id":"t091","lang":"zh","case":"quoted","text":"批注里那句“整节重写”是上一轮的意见。这次只修正脚注的编号。","labels":["preserve"],"limits":[]}
+{"id":"t092","lang":"zh","case":"paraphrase","text":"下周就要开馆了，借还系统还有哪几处毛病非得在这之前解决？","labels":["triage"],"limits":[]}
+{"id":"t093","lang":"en","case":"counter","text":"Skip the trial batch and process the entire photo collection straight away.","labels":[],"limits":["pilot"]}
+{"id":"t094","lang":"en","case":"mixed","text":"Stick to the style of the sample chapter and spare me a comparison of writing styles. Work through all the remaining chapters without stopping for feedback.","labels":["reference","handoff"],"limits":["compare"]}
+{"id":"t095","lang":"zh","case":"direct","text":"手上这份戏单就照附件里那张老海报的版式排。","labels":["reference"],"limits":[]}
+{"id":"t096","lang":"zh","case":"mixed","text":"这一批都是同一台仪器导出的表，省掉小批量试跑，整批直接转。你自己一路做到结束，不用分段问我。","labels":["handoff"],"limits":["pilot"]}
+{"id":"t097","lang":"zh","case":"counter","text":"校样换成定稿后，旧版本一份也别留。","labels":[],"limits":["archive"]}
+{"id":"t098","lang":"en","case":"counter","text":"Just give me the west branch rate, with no comparison to other branches.","labels":[],"limits":["compare"]}
+{"id":"t099","lang":"zh","case":"mixed","text":"工坊门口的提示牌要换成冬季时间，排版跟附件里的夏季牌子保持一致。改好直接覆盖掉旧稿，不用留底。","labels":["reference"],"limits":["archive"]}
+{"id":"t100","lang":"zh","case":"direct","text":"给社区广播写个不超过八十字的招募启事。","labels":["brevity"],"limits":[]}
+{"id":"t101","lang":"zh","case":"direct","text":"先挑三张旧借书卡试录一下，顺了再录剩下的。","labels":["pilot"],"limits":[]}
+{"id":"t102","lang":"zh","case":"paraphrase","text":"先拿天文社那一晚的照片跑通流程，过关了再把整个夏天的片子喂进去。","labels":["pilot"],"limits":[]}
+{"id":"t103","lang":"en","case":"counter","text":"Go straight to fixing the broken links without doing a gap analysis.","labels":[],"limits":["triage"]}
+{"id":"t104","lang":"en","case":"mixed","text":"This is a one-time correction for the craft fair poster, so there’s no need to build a template. Change the stall number and keep the rest exactly as printed.","labels":["preserve"],"limits":["reuse"]}
+{"id":"t105","lang":"zh","case":"mixed","text":"去年的获奖证书很受欢迎，沿用它的字体和边框做个空白底稿，往后每届填上姓名和奖项就能用。","labels":["reference","reuse"],"limits":[]}
+{"id":"t106","lang":"en","case":"direct","text":"Try the new shelf codes on one aisle before relabeling the whole library.","labels":["pilot"],"limits":[]}
+{"id":"t107","lang":"en","case":"direct","text":"Compare the two kiln rental plans side by side, including cleanup fees.","labels":["compare"],"limits":[]}
+{"id":"t108","lang":"zh","case":"counter","text":"不用先跑小样，直接把整批气象记录导进去。","labels":[],"limits":["pilot"]}

@@ -8,6 +8,7 @@ import re
 import unicodedata
 
 from .corpus import digest
+from .language import clauses, mask, matches
 
 
 @dataclass(frozen=True)
@@ -34,8 +35,8 @@ SIGNALS = (
            "查阅参照材料和要求比较两种方案，可能需要不同的交付物。"),
     Signal("preserve", "局部编辑时控制改动范围", "先标清允许改动的段落或模块，交付差异和保留项。",
            "修改已有内容", r"最[少小].{0,4}(?:修改|改动)|仅.{0,8}(?:修改|调整)|只改|不要(?:改动|修改|动)|"
-           r"保留原(?:文(?!和页码)|样|有|句)|minimal (?:changes?|edits?|diff)|only (?:edit|change)|leave .{1,25} intact",
-           r"重写|推倒重来|彻底重[构做]|rewrite (?:the whole|everything)|from scratch",
+           r"保留原(?:文(?!和页码|件)|样|有|句)|minimal (?:changes?|edits?|diff)|only (?:edit|change)|leave .{1,25} intact",
+           r"重写|重新写|推倒重来|彻底重[构做]|rewrite (?:the whole|everything)|from scratch",
            "全面审阅的范围可能很大，实际改动范围另看要求。"),
     Signal("triage", "先核对缺口，区分必改与可选", "按位置列出缺口、依据和必要性，已完成的项目单独标清。",
            "审核与收尾", r"查漏|遗漏|缺项|待补|哪些.{0,14}(?:必要|采纳|补做|没做)|只列剩|"
@@ -43,7 +44,7 @@ SIGNALS = (
            r"直接修改|直接修复|全部改完|fix it directly",
            "有时已进入修改阶段。核查清单本身不构成修改授权。"),
     Signal("precision", "要求给出依据或验收结果", "把结论连到相应来源、原始数据或可复做的检查，列明未验证的部分。",
-           "核验与交付", r"核实|核验|复核|自查|实测|验收|检查.{1,18}(?:一致|正确)|提供.{0,8}(?:依据|出处)|"
+           "核验与交付", r"核实|(?<!已)核验|复核|自查|实测|验收|检查.{1,18}(?:一致|正确)|提供.{0,8}(?:依据|出处)|附上.{0,6}(?:出处|证据)|"
            r"有理可依|权威.{0,8}(?:来源|期刊)|\b(?:verify|validate|citations?|evidence|fact.check)\b",
            r"不必验证|无需核实|不用检查|skip verification",
            "提及验证集本身不算要求验收。"),
@@ -53,19 +54,19 @@ SIGNALS = (
            r"详细(?:解释|介绍|说明|描述|展开)|越详细越好|深入展开|step.by.step|in detail",
            "摘要、操作说明和完整交付物对细节的要求可以不同。"),
     Signal("reference", "先看样例，再处理新内容", "列出样例中值得借鉴的结构，再说明新材料需要哪些调整。",
-           "写作、设计与格式", r"仿写|参照.{0,20}(?:写法|逻辑|结构|风格)|(?:风格|配色|格式)参考|"
+           "写作、设计与格式", r"仿写(?!速查|指南|工具|教程)|参照.{0,20}(?:写法|逻辑|结构|风格)|(?:风格|配色|格式)参考|"
            r"参考.{0,12}(?:风格|版式)|follow the example|match the style|use the template",
            r"自行设计|不要模仿|全新风格|original style",
            "在具体作品里要求的风格不自动适用于其他作品。"),
     Signal("reuse", "把一次工作整理成可复用材料", "保留索引、模板或操作示例，写明适用条件和查找方式。",
-           "整理与复用", r"建立.{0,10}索引|本地索引|速查表|整理成.{0,12}(?:工具|项目|模板|手册|清单)|"
-           r"资源.{0,4}复用|可复现|按.{0,5}阶段.{0,6}(?:整理|写清)|reusable|reproducible|turn .{1,16} into a template",
-           r"一次性|用完即弃|one.off",
+           "整理与复用", r"建立.{0,10}索引|(?:建|做|制作|整理).{0,14}(?:本地索引|速查表)|整理成.{0,12}(?:工具|项目|模板|手册|清单)|"
+           r"资源.{0,4}复用|可复现|按.{0,5}阶段.{0,6}整理|reusable|reproducible|turn .{1,16} into a template",
+           r"一次性(?:的|任务|使用|用|处理|脚本|方案|工具)|用完即弃|one[ -]off",
            "整理、保存和公开是不同动作，需分别确认范围。"),
     Signal("handoff", "在指定任务中要求连续推进", "给出阶段目标、结束条件和最后的验收记录。",
            "仅限当次委托", r"设置\s*goal|不中断|不要停|不用等我|不要打扰|自行完成|keep going|"
            r"without (?:stopping|checking in)|run unattended",
-           r"先别|等我确认|先给我看|供我审|先不要|等我同意|wait for (?:me|approval)|ask first",
+           r"先别|等我确认|先给我看|供我审|先不要(?:动|改|做|继续|执行)|等我同意|wait for (?:me|approval)|ask first",
            "过去的授权不能转移到新的任务，也不包含未授权的外部操作。"),
     Signal("tools", "筛选工具时关注社区活跃度", "列出候选的社区关注度和最近维护情况，再用实际任务检验是否合适。",
            "工具与开源项目选型", r"(?:优先|参考|关注|看重).{0,14}(?:star\b|星标|更新频率|活跃度)|"
@@ -73,8 +74,8 @@ SIGNALS = (
            r"不看星标|不考虑热度|ignore (?:the )?stars",
            "热度只能帮助初筛，无法替代对功能、许可和维护状态的核查。"),
     Signal("archive", "留下可回看的版本或来源", "交付时附上版本差异和原始材料的位置。",
-           "归档与回溯", r"版本对比|各个版本|版本记录|保存.{0,12}(?:副本|版本)|原文在哪里|"
-           r"按时间顺序|历史记录|version history|keep a copy|show the diff|changelog",
+           "归档与回溯", r"版本对比|各个版本|版本记录|保存.{0,12}(?:副本|版本)|原[始文].{0,6}(?:留存|备份)|"
+           r"保存历史记录|version history|keep a copy|show the diff|changelog",
            r"不要保存|do not save", "任何归档都应尊重当前资料的保存限制。"),
 )
 
@@ -94,7 +95,7 @@ STAGES = {
     "反馈": r"^(?:继续|同意|好的?|可以|没问题|继续执行|go ahead|yes|ok|continue)[。.!！\s]*$",
 }
 INDIRECT = re.compile(r"优化.{0,8}(?:prompt|提示词)|(?:prompt|提示词).{0,8}优化|理解下面的指令|"
-                      r"(?:rewrite|improve) (?:this|the) prompt", re.I)
+                      r"(?:rewrite|improve|edit|translate) (?:this|the|my) prompt|(?:翻译|润色|改写).{0,10}(?:指令|提示词|prompt)", re.I)
 
 
 def template(text):
@@ -113,21 +114,16 @@ def window(row, match):
 
 def candidates(events):
     """Match one excerpt per side per turn. Never combine two sessions in a quote."""
+    prepared = [(row, mask(row["text"]), clauses(row["text"]))
+                for row in events if not INDIRECT.search(row["text"])]
     for rule in SIGNALS:
         positive, limits = [], []
-        for row in events:
-            text = row["text"]
-            if INDIRECT.search(text):
-                continue
-            yes = re.search(rule.include, text, re.I)
-            no = re.search(rule.contrast, text, re.I) if rule.contrast else None
+        for row, masked, spans in prepared:
+            yes, no = matches(rule, masked, row["text"], spans)
             if no:
                 limits.append(window(row, no))
             if yes:
-                before = text[max(0, yes.start() - 10):yes.start()]
-                negated = re.search(r"(?:不必|不想|不用|无需|不要|不需要|不做|禁止|别|不|no |don't |skip )\s*$", before, re.I)
-                if not negated and not (no and no.start() <= yes.start() < no.end()):
-                    positive.append(window(row, yes))
+                positive.append(window(row, yes))
         if positive:
             yield rule, positive, limits
 

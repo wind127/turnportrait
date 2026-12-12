@@ -6,6 +6,16 @@
 
 ![模拟社区果园用户的协作报告](examples/preview.png)
 
+## v0.3.0 评测
+
+[完整结果](benchmark/RESULTS.md)　[评测方法与复跑命令](benchmark/README.md)　[机器可读数据](benchmark/results.json)
+
+350 条中英文合成请求分为开发、首轮留出和追加盲测三组。在最后的 108 条盲测中，正向要求的微平均 F1 由 0.241 提高到 0.676，反向要求由 0.276 提高到 0.818。正向精确率为 90.7%，召回率为 53.8%。间接表达还有较多漏检。
+
+```sh
+python -m benchmark --split all --check
+```
+
 ## 先看一个例子
 
 果园志愿者在几次筹备活动时都要求比较方案，也有一次急着开会，只想听结论。报告会把两类请求放在一起。这样你可以决定，下一次是想看不同方案的成本，还是只要一句建议。
@@ -53,7 +63,7 @@ python -m turnportrait build --source chatgpt=chatgpt.zip --source claude=claude
 - **复现条件**要求跨两个会话、两个日期且至少两种表述。数字、章节序号及标点会被归一化。至少三个会话且首尾相隔七天才标为跨周复现。反向线索单独列出，可能只是不同情境。
 - **边界**内置十一类中英文规则，界面为中文。无法保证识别讽刺、代写、混合语言、所有转述或自动注入内容。频繁讨论某主题不代表职业或身份。请求不证明任务已完成，过去的委托也不能授权下一次操作。
 
-想扩展一个场景，可在 [analysis.py](turnportrait/analysis.py) 的 `SIGNALS` 中加一条 `Signal`，同时给出适用范围、正向表达和反向线索。在合成数据中覆盖正例、否定和同模板复现。
+想扩展一个场景，请在 [analysis.py](turnportrait/analysis.py) 的 `SIGNALS` 和 [language.py](turnportrait/language.py) 的 `CUES` 中登记相同的键，给出适用范围、正向表达和反向线索。扩展评测时同步更新 `benchmark/metrics.py` 的类别表。在合成数据中覆盖正例、否定和同模板复现。
 
 ## 可选的本机模型复查
 
@@ -83,5 +93,7 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 ## English quick start
 
 TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the two commands in the orchard example with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
+
+See the [evaluation protocol](benchmark/README.md) and [results](benchmark/RESULTS.md). Run `python -m benchmark --split all --check` from a checkout to evaluate all synthetic cases offline.
 
 Run `python -m unittest discover -s tests -v` to test the parsers, evidence rules, privacy safeguards and reproducibility. To install the command in a virtual environment, run `python -m pip install .`.

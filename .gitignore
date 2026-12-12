@@ -11,3 +11,15 @@
 !examples/
 !examples/orchard.jsonl
 !examples/preview.png
+!benchmark/
+!benchmark/*.py
+!benchmark/dev.jsonl
+!benchmark/holdout.jsonl
+!benchmark/transfer.jsonl
+!benchmark/splits.json
+!benchmark/README.md
+!benchmark/RESULTS.md
+!benchmark/results.json
+!.github/
+!.github/workflows/
+!.github/workflows/evaluation.yml

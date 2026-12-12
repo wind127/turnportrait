@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>我的 AI 协作档案 · TurnPortrait</title>
+<style>
+:root{--ink:#192e4b;--soft:#506681;--blue:#2446bc;--teal:#087962;--base:#f3f7fc;--line:#d3deeb;--warm:#925010}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:16px/1.7 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+button{border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+button:hover{color:var(--blue)}
+.wrap{width:min(1190px,93%);margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+header .wrap,nav,.tools,.row,.stamp,.switch{display:flex;align-items:center;gap:16px}
+header .wrap{min-height:74px;justify-content:space-between}
+.brand{display:flex;gap:9px;align-items:center;font-size:21px;font-weight:700;letter-spacing:-.6px}
+nav{gap:26px;font-size:15px}
+nav button{padding:23px 2px 20px;border-bottom:3px solid transparent;color:var(--soft)}
+nav [aria-current=true]{color:var(--blue);border-color:var(--blue);font-weight:600}
+.save{font-size:14px;background:var(--ink);border-radius:8px;padding:8px 15px;color:white}
+.save:disabled{background:#526784;cursor:default}
+.save:not(:disabled):hover,.primary:hover{color:white;background:#12348e}
+.intro{padding:38px 0 28px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font-size:clamp(28px,3.4vw,44px);line-height:1.25;letter-spacing:-1.1px}
+h2{font-size:clamp(22px,2.2vw,29px);line-height:1.4}
+h3{font-size:18px;line-height:1.5}
+.sub,.quiet,footer,small{color:var(--soft);font-size:14px}
+.sub{margin-top:9px;font-size:15px}
+.date{color:var(--soft);font-variant-numeric:tabular-nums;text-align:right;font-size:14px}
+.grid{display:grid;grid-template-columns: minmax(315px,36%) minmax(0,1fr);gap:26px;align-items:start}
+.paper{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(19px,3.4vw,44px);min-width:0;overflow-wrap:anywhere}
+.column{min-width:0}
+.switch{justify-content:space-between;font-size:14px;color:var(--soft);margin:0 0 11px 12px}
+select{appearance:auto;background:transparent;color:var(--ink);border:0;font:inherit;padding:5px}
+.item{padding:13px 15px 12px;display:block;width:100%;text-align:left;border-radius:10px;border:1px solid transparent;margin-bottom:3px}
+.item:not(.active):hover{background:#e6effc}
+.item.active{background:var(--blue);color:white}
+.item .row{justify-content:space-between;gap:7px}
+.item strong{font-weight:600;font-size:16px}
+.item small{font-size:13px}
+.active small{color:#f1f6ff}
+.check{color:var(--teal);font-size:14px;white-space:nowrap}
+.active .check{color:white}
+.spark{height:14px;width:36%;display:block}
+.stamp{justify-content:space-between;flex-wrap:wrap;color:var(--teal);font-size:14px;margin-bottom:10px;gap:5px}
+.stamp b{font-weight:600}
+.advice{font-size:18px;margin-top:12px;line-height:1.75}
+.timeline{margin:21px 0 24px;padding:15px 19px 11px;border-radius:10px;background:var(--base)}
+.timeline svg{display:block;width:100%;margin:8px 0 0;height:40px}
+.timeline .row{justify-content:space-between;gap:5px}
+.timeline small{font-size:13px}
+.timeline+.quiet{margin-bottom:12px}
+.boundary{margin:22px 0 0;font-size:15px;color:var(--warm);background:#fff7eb;border-left:3px solid #cf9036;padding:12px 17px}
+.boundary p{margin:4px 0}
+.quote{margin-top:13px;padding-bottom:13px;border-bottom:1px solid #e0e8f2}
+.quote small{font-size:13px;display:block;overflow-wrap:anywhere}
+blockquote{margin-top:4px;line-height:1.8;font-size:16px}
+mark{background:#d6f3e9;color:#075f50;border-radius:3px;padding:1px 0;font-weight:600}
+.boundary mark{background:#ffe0a9;color:#693606}
+.boundary .quote{border:0;margin:8px 0 0;padding:2px 0}
+details{margin:12px 0}
+summary{cursor:pointer;color:var(--blue);font-size:15px}
+.tools{flex-wrap:wrap;gap:8px;margin-top:24px}
+.tools button{border:1px solid var(--line);font-size:14px;padding:8px 16px;border-radius:7px}
+.tools .primary,.tools [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+footer{padding:25px 0 40px}
+.deck{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.deck h2{margin-bottom:9px}
+.metric{margin-top:20px;font-size:15px}
+.metric .row{justify-content:space-between}
+.bar{height:8px;background:#e0eafa;border-radius:2px;margin-top:6px}
+.bar i{display:block;background:var(--teal);height:100%;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:13px 0 23px;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:7px 0;text-align:left}
+td:last-child{text-align:right}
+p+p{margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:820px){
+header .wrap{flex-wrap:wrap;padding:12px 0 0;gap:0}
+nav{order:3;width:100%;justify-content:center;gap:30px}
+nav button{padding:13px 3px 10px}
+.grid,.deck{grid-template-columns:1fr;gap:18px}
+.intro{padding:24px 0 17px;display:block}.date{text-align:left;margin-top:5px;font-size:13px}
+.switch{margin:0 0 6px}
+#list{display:flex;overflow-x:auto;gap:5px;padding:4px;scroll-snap-type:x mandatory}
+.item{min-width:260px;scroll-snap-align:start;padding:11px}
+.item:not(.active){border-color:var(--line)}
+.paper{border-radius:10px}.timeline{padding:12px}.advice{font-size:17px}
+.tools button{padding:8px 12px}
+}
+@media print{nav,.column,.save,.tools,.note{display:none}.grid,.deck{display:block}.paper{border:0}body{background:white}.quote{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#2446bc"/><path d="M8 12h15m-12 6h17m-17 6h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="27" cy="24" r="2.5" fill="#6ffad2"/></svg>TurnPortrait</div>
+<nav aria-label="报告章节"><button data-page="profile" aria-current="true">协作档案</button><button data-page="themes">对话脉络</button><button data-page="input">数据说明</button></nav>
+<button class="save" id="save">导出已选建议</button>
+</div></header>
+<main class="wrap">
+<div class="intro"><div><h1>我如何与 AI 协作</h1><p class="sub" id="summary"></p></div><div class="date" id="period"></div></div>
+<section id="profile" class="grid">
+<div class="column">
+<div class="switch"><span id="count"></span><select id="filter" aria-label="筛选建议"><option value="all">全部建议</option><option value="multi">跨日复现</option><option value="once">局部线索</option><option value="open">待判断</option><option value="keep">已选中</option><option value="skip">已忽略</option></select></div>
+<div id="list"></div></div>
+<article class="paper" id="detail" aria-live="polite"></article>
+</section>
+<section id="themes" class="deck" hidden></section>
+<section id="input" class="deck" hidden></section>
+<footer>本地档案含私人引文，请妥善保存。选择只在当前页面有效，刷新前请导出。不会修改任何助手的记忆。</footer>
+<noscript>请开启本地脚本，或使用同目录下的 profile.md 阅读。</noscript>
+</main>
+<script id="portrait" type="application/json">__PORTRAIT_DATA__</script>
+<script>
+"use strict";
+const p=JSON.parse(document.getElementById("portrait").textContent);
+const get=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{
+  const n=document.createElement(tag);
+  if(text!==undefined)n.textContent=text;
+  if(cls)n.className=cls;
+  return n;
+};
+const add=(n,...args)=>{const child=el(...args);n.append(child);return child};
+const btn=(n,label,fn,cls)=>{const b=add(n,"button",label,cls);b.onclick=fn;return b};
+const fmt=d=>d.replaceAll("-","/");
+const stamp=d=>Date.parse(d+"T00:00:00Z");
+const a=p.audit, decisions=new Map();
+let active=p.cards[0]?.key;
+get("summary").textContent=a.accepted+" 条请求，来自 "+p.sessions+" 个会话，覆盖 "+p.days+" 个活跃日";
+get("period").textContent=fmt(p.first)+" 至 "+fmt(p.last);
+function chart(root,c,mini){
+  const ns="http://www.w3.org/2000/svg";
+  const draw=(tag,props,parent)=>{
+    const shape=document.createElementNS(ns,tag);
+    for(const [k,v] of Object.entries(props))shape.setAttribute(k,v);
+    parent.append(shape);return shape;
+  };
+  const width=mini?140:540, height=mini?14:40;
+  const svg=draw("svg",{viewBox:"0 0 "+width+" "+height,preserveAspectRatio:"none","aria-hidden":"true"},root);
+  if(mini)svg.classList.add("spark");
+  const start=stamp(p.first),span=stamp(p.last)-start;
+  const x=day=>span===0?width/2:5+(width-10)*(stamp(day)-start)/span;
+  const y=height-5,col=mini?"currentColor":"#2446bc";
+  draw("line",{x1:1,x2:width-1,y1:y,y2:y,stroke:col,opacity:.3},svg);
+  const days=new Map();
+  for(const r of c.support)days.set(r.time,(days.get(r.time)||0)+1);
+  for(const [d,n] of days){
+    const h=mini?6:Math.min(32,6+Math.sqrt(n)*7);
+    const line=draw("line",{x1:x(d),x2:x(d),y1:y,y2:y-h,stroke:col,"stroke-width":mini?2:5,"stroke-linecap":"round"},svg);
+    draw("title",{},line).textContent=d+"  "+n+" 条";
+  }
+}
+function quote(parent,r){
+  const line=add(parent,"div",undefined,"quote");
+  add(line,"small",fmt(r.time)+"　"+r.source+"　#"+r.ref);
+  const q=add(line,"blockquote");
+  q.append((r.start?"…":"")+r.quote.slice(0,r.index));
+  add(q,"mark",r.match);
+  q.append(r.quote.slice(r.index+r.match.length)+(r.trailing?"…":""));
+}
+function options(){
+  const mode=get("filter").value;
+  return p.cards.filter(c=>{
+    const state=decisions.get(c.key)||"open";
+    return mode==="all"||mode===state||mode==="multi"&&c.level!=="局部线索"||mode==="once"&&c.level==="局部线索";
+  });
+}
+function repaint(){
+  const list=get("list"),d=get("detail"),cards=options();
+  list.replaceChildren();d.replaceChildren();
+  const chosen=p.cards.filter(c=>decisions.get(c.key)==="keep").length;
+  get("count").textContent=cards.length+" 项可查看，已选 "+chosen+" 项";
+  get("save").textContent="导出已选建议 ("+chosen+")";
+  get("save").disabled=chosen===0;
+  get("save").title=chosen?"仅导出已选建议和范围":"请在建议下方选择保留";
+  const c=cards.find(e=>e.key===active)||cards[0];
+  if(!c){
+    add(d,"h2",p.cards.length?"这个筛选条件下暂无建议":"暂时没有可支持的建议");
+    add(d,"p",p.cards.length?"切换筛选条件查看其他内容。":"可以到数据说明里核对来源，或查看对话脉络。","sub");
+    if(p.cards.length)btn(d,"显示全部建议",()=>{get("filter").value="all";repaint()},"save");
+    return;
+  }
+  active=c.key;
+  for(const r of cards){
+    const selected=r===c;
+    const b=btn(list,"",()=>{active=r.key;repaint();list.querySelector(".active")?.focus({preventScroll:true})},"item"+(selected?" active":""));
+    b.setAttribute("aria-pressed",selected);
+    const row=add(b,"div",undefined,"row");
+    add(row,"strong",r.title);
+    add(row,"span",({keep:"已选",skip:"忽略"})[decisions.get(r.key)]||"","check");
+    const sub=add(b,"div",undefined,"row");
+    add(sub,"small",r.sessions+" 个会话，"+r.days+" 天");
+    chart(sub,r,true);
+  }
+  const current=list.querySelector(".active");
+  if(list.scrollWidth>list.clientWidth)list.scrollLeft=current.offsetLeft-list.offsetLeft;
+  const tag=add(d,"div",undefined,"stamp");
+  add(tag,"b",c.scope);add(tag,"span",c.level);
+  add(d,"h2",c.title);add(d,"p",c.advice,"advice");
+  const plot=add(d,"div",undefined,"timeline");
+  add(plot,"div",c.support.length+" 条提及，合并相似模板后有 "+c.shapes+" 种表述","quiet");
+  chart(plot,c,false);
+  const dates=add(plot,"div",undefined,"row");
+  add(dates,"small",fmt(p.first));add(dates,"small","按日显示提及次数");add(dates,"small",fmt(p.last));
+  const context=Object.entries(c.contexts).filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).slice(0,2);
+  if(context.length)add(d,"p","共同出现的话题　"+context.map(([k,n])=>k+" "+n+" 条").join("，"),"quiet");
+  add(d,"h3","依据来自哪些请求");
+  for(const r of c.support.slice(0,2))quote(d,r);
+  if(c.support.length>2){
+    const more=add(d,"details");
+    add(more,"summary","查看其余 "+(c.support.length-2)+" 条引文");
+    for(const r of c.support.slice(2))quote(more,r);
+  }
+  const aside=add(d,"div",undefined,"boundary");
+  add(aside,"b",c.limits.length?"换个情境，要求可能不同":"适用边界");
+  add(aside,"p",c.boundary);
+  for(const r of c.limits.slice(0,1))quote(aside,r);
+  if(c.limits.length>1){
+    const more=add(aside,"details");add(more,"summary","还有 "+(c.limits.length-1)+" 条不同要求");
+    for(const r of c.limits.slice(1))quote(more,r);
+  }
+  const actions=add(d,"div",undefined,"tools");
+  for(const [id,label] of [["keep","保留这条建议"],["skip","忽略"]]){
+    const b=btn(actions,label,()=>{
+      if(decisions.get(c.key)===id)decisions.delete(c.key);
+      else decisions.set(c.key,id);
+      repaint();
+    });
+    b.setAttribute("aria-pressed",decisions.get(c.key)===id);
+  }
+  if(cards.length>1)btn(actions,"下一条",()=>{active=cards[(cards.indexOf(c)+1)%cards.length].key;repaint();get("detail").scrollIntoView({block:"start"})});
+  add(d,"div","再次点击可取消选择。导出的 Markdown 只含建议与适用范围。","note");
+}
+get("filter").onchange=repaint;
+get("save").onclick=()=>{
+  const picked=p.cards.filter(c=>decisions.get(c.key)==="keep");
+  if(!picked.length)return;
+  const text="# 我选中的协作建议\n\n"+picked.map(c=>"## "+c.title+"\n\n"+c.scope+"。"+c.advice+c.boundary+"\n").join("\n");
+  const link=el("a");
+  link.href=URL.createObjectURL(new Blob([text],{type:"text/markdown;charset=utf-8"}));
+  link.download="my-choices.md";link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),8000);
+};
+for(const b of document.querySelectorAll("nav button"))b.onclick=()=>{
+  for(const tab of document.querySelectorAll("nav button")){
+    get(tab.dataset.page).hidden=tab!==b;
+    tab.setAttribute("aria-current",tab===b);
+  }
+};
+function section(id,title,intro){
+  const box=add(get(id),"div",undefined,"paper");
+  add(box,"h2",title);add(box,"p",intro,"sub");return box;
+}
+function metric(box,name,value,label,total){
+  const group=add(box,"div",undefined,"metric");
+  const line=add(group,"div",undefined,"row");
+  add(line,"span",name);add(line,"small",label);
+  add(add(group,"div",undefined,"bar"),"i").style.width=(100*value/total)+"%";
+}
+function table(box,rows){
+  const t=add(box,"table");
+  for(const [k,v] of Object.entries(rows)){
+    const row=add(t,"tr");add(row,"td",k);add(row,"td",v);
+  }
+}
+const topics=section("themes","谈论过哪些任务","按命中关键词的会话数排序。主题可以重叠，只描述对话内容。");
+for(const t of p.topics)metric(topics,t.name,t.sessions,t.sessions+" 个会话，"+t.count+" 条",p.sessions);
+if(!p.topics.length)add(topics,"p","暂无主题命中。");
+const paths=section("themes","同一会话里的下一步","统计同一会话中相邻两次请求的类型变化。不含助手回复，不能证明某一步已经完成。");
+for(const t of p.paths)metric(paths,t.name,t.count,t.count+" 次",p.paths[0].count);
+if(!p.paths.length)add(paths,"p","没有可分类的相邻请求。");
+const early=Math.floor(a.accepted/2);
+if(early&&p.topics.length){
+  const shift=section("themes","前后两段记录的变化","按时间分成前 "+early+" 条和后 "+(a.accepted-early)+" 条，比较各自的提及占比。对话多少不等于重视程度。");
+  const cells={};
+  const pct=(n,t)=>Math.round(100*n/t)+"%";
+  for(const t of p.topics)cells[t.name]=pct(t.count-t.recent,early)+" → "+pct(t.recent,a.accepted-early);
+  table(shift,cells);
+}
+if(p.phrases.length){
+  const phrases=section("themes","跨会话出现的词语","从每条请求开头的 1200 字里寻找相同片段。中文按连续字匹配，可能包含残词。展开可查阅两个会话的原句。");
+  for(const t of p.phrases){
+    const more=add(phrases,"details");
+    add(more,"summary",t.name+"　"+t.sessions+" 个会话");
+    for(const r of t.examples)quote(more,r);
+  }
+}
+const volume=section("themes","记录分布","按记录中的日期归类。没有记录的月份不显示。");
+for(const [month,n] of Object.entries(p.months))metric(volume,month,n,n+" 条",Math.max(...Object.values(p.months)));
+const origin=section("input","纳入范围","下表列出清理后可用的用户请求数，时间按 UTC"+(a.offset>=0?"+":"")+a.offset+" 统计。");
+table(origin,a.sources);
+add(origin,"h3","读取和筛选");
+const names={files:"文件",input:"读取到的请求",bad_time:"无有效时间",duplicate_id:"重复编号",no_request:"无可用文字",generated_or_meta:"计划或系统模板",context_blocks:"清除的上下文块",after_cutoff:"晚于截止时间",subagent_files:"跳过的子代理文件",attachment_wrappers:"附件包装",excluded_messages:"忽略的非用户内容",invalid_json:"无效 JSON",nontext_messages:"非文本消息",file_errors:"文件读取失败",linked_paths:"跳过的链接",invalid_records:"无效记录"};
+table(origin,Object.fromEntries(Object.entries(a.records).map(([k,v])=>[names[k]||k,v])));
+add(origin,"p","不同计数可能重叠。来源文件名不会显示，基础遮盖可能遗漏隐私。","quiet");
+const method=section("input","如何阅读这份档案","这些候选是按中英文表达规则提取的协作建议。每一项都可以点开核对。");
+for(const text of [
+  "复现需要至少两个会话、两个不同日期和两种归一化表述。跨周复现还需至少三个会话，首尾相隔七天。其余归入局部线索。",
+  "同一请求在同一建议中最多计一次。数字、章节序号和标点的差异会被弱化。反向线索来自另一组表达，可能对应不同阶段。",
+  p.indirect+" 条可能在改写指令的请求只参与话题与活动统计。引用经过遮盖和截取，完整清理文本可按编号查阅 evidence.jsonl。",
+  a.reviewed?"本地模型做了第二轮筛选，暂缓 "+p.excluded.length+" 组匹配。模型只提供筛选意见，不能新增建议。":"此报告没有使用模型筛选。"])add(method,"p",text);
+add(method,"p","语料 SHA-256　"+a.fingerprint,"quiet");
+repaint();
+</script>
+</body>
+</html>

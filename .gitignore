@@ -1,0 +1,13 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!pyproject.toml
+!turnportrait/
+!turnportrait/*.py
+!turnportrait/report.html
+!tests/
+!tests/test_*.py
+!examples/
+!examples/orchard.jsonl
+!examples/preview.png

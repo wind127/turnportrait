@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turnportrait"
+version = "0.1.0"
+description = "Reviewable, offline collaboration profiles from your own AI conversations"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+turnportrait = "turnportrait.__main__:main"
+
+[tool.setuptools]
+packages = ["turnportrait"]
+
+[tool.setuptools.package-data]
+turnportrait = ["report.html"]

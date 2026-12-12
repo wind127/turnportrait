@@ -1,0 +1,1012 @@
+{"id":"tr0001","family":"tr159","lang":"en","case":"counter","text":"Each site needs a planting plan. Draw up this site only, no generic worksheet.","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0002","family":"tr184","lang":"zh","case":"counter","text":"排名和热度都不考虑。","context":"找个记账应用。先看用户口碑和社区人气。","labels":[],"limits":["tools"]}
+{"id":"tr0003","family":"tr008","lang":"zh","case":"negative","text":"要做个供读者借乐谱的小程序。借阅到期那天想显示一个钟的图标。","context":"","labels":[],"limits":[]}
+{"id":"tr0004","family":"tr140","lang":"en","case":"direct","text":"Build a gallery page. Use the spacing of that portfolio I showed you.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0005","family":"tr131","lang":"en","case":"negative","text":"Write the next trail bulletin. Mention the new footbridge.","context":"","labels":[],"limits":[]}
+{"id":"tr0006","family":"tr198","lang":"en","case":"quoted","text":"Pick a charting package. One suggestion was, “Start with the most widely adopted libraries.” I need polar plots.","context":"","labels":[],"limits":[]}
+{"id":"tr0007","family":"tr207","lang":"zh","case":"mixed","text":"重排毕业作品集。先把原来的排版存成副本。抓重点，别写长了。","context":"","labels":["archive","brevity"],"limits":[]}
+{"id":"tr0008","family":"tr213","lang":"en","case":"counter","text":"Revise the lesson plan. Keep no revision history.","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0009","family":"tr103","lang":"zh","case":"counter","text":"解释一下递归。从头细讲，调用过程逐层展开。","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0010","family":"tr085","lang":"zh","case":"paraphrase","text":"模型声称省了三成内存。帮我核准了再答。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0011","family":"tr075","lang":"en","case":"direct","text":"I'm packing up a community pottery studio. Find anything we've forgotten that could hold up the move.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0012","family":"tr043","lang":"zh","case":"paraphrase","text":"这个排序函数跑得有点慢。只修有问题的那一点，其他照旧。","context":"这个排序函数跑得有点慢。整体重构吧，参数和返回值也随你重新设计。","labels":["preserve"],"limits":[]}
+{"id":"tr0013","family":"tr175","lang":"en","case":"mixed","text":"Organize my sheet music. Pick a system and see the job through without consulting me. Keep it short enough for a sticky note.","context":"","labels":["handoff","brevity"],"limits":[]}
+{"id":"tr0014","family":"tr033","lang":"en","case":"mixed","text":"We're choosing how to cache the map tiles. Walk me through the trade-offs between local files and an embedded database. Can you verify that independently?","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"tr0015","family":"tr063","lang":"zh","case":"quoted","text":"离散数学讲义写到第五章了。之前有人留言说“别做缺项分析，直接把定义补进正文。”空集符号怎么打？","context":"","labels":[],"limits":[]}
+{"id":"tr0016","family":"tr086","lang":"zh","case":"negative","text":"想知道这句诗的作者。适合用在秋天吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0017","family":"tr101","lang":"zh","case":"negative","text":"说说这本游记。作者去过哪些岛？","context":"","labels":[],"limits":[]}
+{"id":"tr0018","family":"tr209","lang":"zh","case":"counter","text":"重录开场白。旧录音不留了。","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0019","family":"tr074","lang":"en","case":"paraphrase","text":"We're almost done editing the oral history. Where are the gaps that could trip us up?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0020","family":"tr087","lang":"zh","case":"quoted","text":"这款相机支持慢动作吗？讨论里有人提过“不用翻说明书核实。”录音孔在哪儿？","context":"","labels":[],"limits":[]}
+{"id":"tr0021","family":"tr206","lang":"zh","case":"paraphrase","text":"修订社团章程。动手之前先留个底。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0022","family":"tr193","lang":"en","case":"mixed","text":"Which app should I use to plan hikes? I'd prefer one with a big community of walkers. Can I get the gist in a few lines?","context":"","labels":["tools","brevity"],"limits":[]}
+{"id":"tr0023","family":"tr136","lang":"en","case":"counter","text":"Set your own style from scratch, disregard the tutorial.","context":"Write a getting-started page. Use the sample tutorial as a model for tone and headings.","labels":[],"limits":["reference"]}
+{"id":"tr0024","family":"tr132","lang":"en","case":"paraphrase","text":"Lay out our brunch menu. Take the style of my sample as your starting point.","context":"Lay out our brunch menu. Invent a new look independent of the dinner card.","labels":["reference"],"limits":[]}
+{"id":"tr0025","family":"tr201","lang":"zh","case":"mixed","text":"更新一下春季价目表。旧价目表单独存一份。中间不用回来问，接着干到结束。","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0026","family":"tr174","lang":"en","case":"mixed","text":"Edit the dance footage. Carry on all the way through export without stopping for approval. Make sure there’s a backup to go back to.","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"tr0027","family":"tr160","lang":"en","case":"negative","text":"Treat blank cells as missing.","context":"I process a lot of survey exports. Clean this export just once, don't build a tool.","labels":[],"limits":[]}
+{"id":"tr0028","family":"tr055","lang":"en","case":"counter","text":"This is the intro to my podcast. Completely reinvent the intro, including the music and opening lines.","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0029","family":"tr167","lang":"zh","case":"counter","text":"修复报表里的公式。改之前先问过我。","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0030","family":"tr006","lang":"zh","case":"quoted","text":"这批亚麻线要染成茶褐色。之前有人留言说“截一小绺试色，等它干透咱再染整卷。”绕成团染会有浅色的圈吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0031","family":"tr068","lang":"zh","case":"direct","text":"面包课的讲稿写完了。对第一次做的人来说，还有哪步没讲清楚？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0032","family":"tr089","lang":"zh","case":"mixed","text":"这里有个积分结果。跳过验算，继续下一题。抓重点，别写长了。","context":"","labels":["brevity"],"limits":["precision"]}
+{"id":"tr0033","family":"tr162","lang":"zh","case":"direct","text":"整理旧磁带录音。自己决定分轨点，一直做到导出，不用问。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0034","family":"tr179","lang":"en","case":"counter","text":"Prepare the data for plotting. Get my go-ahead before processing it.","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0035","family":"tr126","lang":"zh","case":"counter","text":"别套旧卡片，重新定样式。","context":"要给展品编卡片。参照左边那张卡的层次。","labels":[],"limits":["reference"]}
+{"id":"tr0036","family":"tr001","lang":"zh","case":"negative","text":"图案离口袋多远好看？","context":"围裙上要印银杏叶。先拿一件试印，洗过不掉色再印余下的。","labels":[],"limits":[]}
+{"id":"tr0037","family":"tr130","lang":"zh","case":"counter","text":"抛开示例，独立设计新布局。","context":"画一下设置界面。控件排列照着示例图来。","labels":[],"limits":["reference"]}
+{"id":"tr0038","family":"tr118","lang":"en","case":"counter","text":"Make it a substantial talk with detailed plant stories.","context":"Draft a welcome for our garden walk. Keep it under a minute out loud.","labels":[],"limits":["brevity"]}
+{"id":"tr0039","family":"tr205","lang":"zh","case":"paraphrase","text":"帮我压缩视频。留份高清母带。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0040","family":"tr119","lang":"en","case":"direct","text":"How do clouds get their shapes? As briefly as you can.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0041","family":"tr084","lang":"zh","case":"paraphrase","text":"这是去年的客流。麻烦独立验证一下。","context":"这是去年的客流。跳过核对，直接出图。","labels":["precision"],"limits":[]}
+{"id":"tr0042","family":"tr010","lang":"zh","case":"paraphrase","text":"瑜伽馆要统一换软木地垫。想走一步看看再推广，试点放在前面。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0043","family":"tr114","lang":"en","case":"mixed","text":"Help me pitch a neighborhood swap. Make it a ten-second pitch. What evidence can you offer for that?","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"tr0044","family":"tr044","lang":"zh","case":"mixed","text":"文集扉页的字有点挤。扉页请整个重新设计，排版和题字都能改。小事你来定，做完前不用等我。","context":"","labels":["handoff"],"limits":["preserve"]}
+{"id":"tr0045","family":"tr028","lang":"zh","case":"counter","text":"你选一种格式就好，省去横向测试。","context":"考虑把图片转成新格式。同一张夜景用 AVIF 和 WebP，体积和暗部细节谁占优？","labels":[],"limits":["compare"]}
+{"id":"tr0046","family":"tr162","lang":"zh","case":"counter","text":"分轨前先征求我的意见。","context":"整理旧磁带录音。自己决定分轨点，一直做到导出，不用问。","labels":[],"limits":["handoff"]}
+{"id":"tr0047","family":"tr204","lang":"zh","case":"quoted","text":"替换仪表盘配置。同事的原话是“换之前备份旧配置。”刷新间隔调到五分钟。","context":"","labels":[],"limits":[]}
+{"id":"tr0048","family":"tr041","lang":"zh","case":"paraphrase","text":"这是奶奶口述的赶集故事。只在必要的地方轻轻改几笔。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0049","family":"tr170","lang":"zh","case":"negative","text":"把英文字幕翻成中文。标点用全角。","context":"","labels":[],"limits":[]}
+{"id":"tr0050","family":"tr209","lang":"zh","case":"mixed","text":"重录开场白。旧录音不留了。压成一小段吧。","context":"","labels":["brevity"],"limits":["archive"]}
+{"id":"tr0051","family":"tr023","lang":"zh","case":"mixed","text":"我想用小说开头做朗读练习。挑一段就行，省掉比较过程。你就自己往下推进，完成了再告诉我。","context":"","labels":["handoff"],"limits":["compare"]}
+{"id":"tr0052","family":"tr056","lang":"en","case":"paraphrase","text":"Take a look at the sign outside the bakery. Keep the changes as local as possible.","context":"Take a look at the sign outside the bakery. Redesign the sign outright with fresh lettering and copy.","labels":["preserve"],"limits":[]}
+{"id":"tr0053","family":"tr202","lang":"zh","case":"direct","text":"把这批照片调亮。记得把原片另放一个目录。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0054","family":"tr109","lang":"zh","case":"mixed","text":"介绍一下咱们的新插件。压到一条推送能放下。帮我核准了再答。","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"tr0055","family":"tr162","lang":"zh","case":"quoted","text":"整理旧磁带录音。同事的原话是“自己决定分轨点，一直做到导出，不用问。”我要无损格式。","context":"","labels":[],"limits":[]}
+{"id":"tr0056","family":"tr132","lang":"en","case":"counter","text":"Invent a new look independent of the dinner card.","context":"Lay out our brunch menu. Borrow the column widths and type treatment from the dinner card.","labels":[],"limits":["reference"]}
+{"id":"tr0057","family":"tr205","lang":"zh","case":"counter","text":"帮我压缩视频。不必保留压缩前的文件。","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0058","family":"tr072","lang":"en","case":"direct","text":"The poster session is tomorrow. Flag only the issues we'd be embarrassed to leave on the boards.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0059","family":"tr195","lang":"en","case":"quoted","text":"Recommend a tool for cataloging books. One suggestion was, “Don't worry about update frequency.” Can I scan a barcode?","context":"","labels":[],"limits":[]}
+{"id":"tr0060","family":"tr175","lang":"en","case":"counter","text":"Organize my sheet music. Clear the filing scheme with me first.","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0061","family":"tr007","lang":"zh","case":"negative","text":"背景里的蝉声要算一类吗？","context":"想给全校的鸟鸣录音做物种标注。先挑十分钟有风声的打个样，过得去再做全集。","labels":[],"limits":[]}
+{"id":"tr0062","family":"tr108","lang":"zh","case":"counter","text":"逐手详解中盘怎么崩的。","context":"这场棋怎么输的？用大白话简述。","labels":[],"limits":["brevity"]}
+{"id":"tr0063","family":"tr195","lang":"en","case":"counter","text":"Recommend a tool for cataloging books. Don't worry about update frequency.","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0064","family":"tr007","lang":"zh","case":"counter","text":"想给全校的鸟鸣录音做物种标注。不分试标轮次，直接把整学期的音频标完。","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0065","family":"tr195","lang":"en","case":"paraphrase","text":"Recommend a tool for cataloging books. Popularity among regular users matters most to me.","context":"Recommend a tool for cataloging books. Don't worry about update frequency.","labels":["tools"],"limits":[]}
+{"id":"tr0066","family":"tr153","lang":"en","case":"counter","text":"These telescope logs are piling up. Find tonight's entry only and skip building an index.","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0067","family":"tr139","lang":"en","case":"mixed","text":"Draft an invitation for the picnic. Channel the breezy wording in last year's card. I’d like the older version filed away as well.","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"tr0068","family":"tr011","lang":"en","case":"negative","text":"We need captions for the whole lecture series. How do we mark a long silence?","context":"","labels":[],"limits":[]}
+{"id":"tr0069","family":"tr149","lang":"zh","case":"counter","text":"我们老要把曲谱转调。就转这一首，不必封装。","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0070","family":"tr045","lang":"zh","case":"counter","text":"小剧场的海报在这里。从头设计整张海报，旧构图随时可以扔掉。","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0071","family":"tr132","lang":"en","case":"direct","text":"Lay out our brunch menu. Borrow the column widths and type treatment from the dinner card.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0072","family":"tr061","lang":"zh","case":"negative","text":"帐篷杆一般装哪儿？","context":"看看这套露营清单。周末就出发，帮我挑出非补不可的缺项。","labels":[],"limits":[]}
+{"id":"tr0073","family":"tr187","lang":"zh","case":"direct","text":"想装一个日历插件。先筛掉没人维护的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0074","family":"tr205","lang":"zh","case":"negative","text":"横屏播放。","context":"帮我压缩视频。留份高清母带。","labels":[],"limits":[]}
+{"id":"tr0075","family":"tr180","lang":"en","case":"direct","text":"Make a crossword for our club. Choose the theme and finish it without waiting on me.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0076","family":"tr051","lang":"en","case":"counter","text":"Here's the toast I wrote for the reunion. Give it a complete rewrite, feel free to replace every line.","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0077","family":"tr006","lang":"zh","case":"counter","text":"别分小样了，整卷直接下染缸。","context":"这批亚麻线要染成茶褐色。截一小绺试色，等它干透咱再染整卷。","labels":[],"limits":["pilot"]}
+{"id":"tr0078","family":"tr102","lang":"zh","case":"direct","text":"帮我写停水通知。控制在六十字内。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0079","family":"tr192","lang":"en","case":"paraphrase","text":"Suggest a speech library. I’d lean toward something that gets frequent updates.","context":"Suggest a speech library. Leave maintenance history out of the decision.","labels":["tools"],"limits":[]}
+{"id":"tr0080","family":"tr077","lang":"en","case":"negative","text":"Here's our summer camp handbook. Add a line about lost socks.","context":"","labels":[],"limits":[]}
+{"id":"tr0081","family":"tr077","lang":"en","case":"counter","text":"Here's our summer camp handbook. No need to diagnose it first, just fix the handbook.","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0082","family":"tr218","lang":"en","case":"paraphrase","text":"Update the piano score. Please save the current state before you start.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0083","family":"tr184","lang":"zh","case":"mixed","text":"找个记账应用。先看用户口碑和社区人气。我想知道该去哪里核实，附上出处。","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"tr0084","family":"tr208","lang":"zh","case":"paraphrase","text":"更新气象数据集。之前的版本也收好，我怕还得回头找。","context":"更新气象数据集。省掉快照，直接写入。","labels":["archive"],"limits":[]}
+{"id":"tr0085","family":"tr087","lang":"zh","case":"counter","text":"这款相机支持慢动作吗？不用翻说明书核实。","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0086","family":"tr100","lang":"en","case":"paraphrase","text":"I need the dimensions of that loom. Show me how you established that it’s correct.","context":"I need the dimensions of that loom. Estimate by eye, no checking required.","labels":["precision"],"limits":[]}
+{"id":"tr0087","family":"tr166","lang":"zh","case":"counter","text":"先问我想要哪种门板再出图。","context":"厨房准备换橱柜。尺寸齐了，剩下你自己定，出完图再说。","labels":[],"limits":["handoff"]}
+{"id":"tr0088","family":"tr188","lang":"zh","case":"counter","text":"下载量不用看。","context":"帮我找一款录屏工具。下载量大的优先。","labels":[],"limits":["tools"]}
+{"id":"tr0089","family":"tr058","lang":"en","case":"direct","text":"The sleeves on this jacket bunch up. Could you shorten the cuffs without touching the lining or shoulders?","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0090","family":"tr064","lang":"zh","case":"paraphrase","text":"新版本今天封包。收尾前有哪些地方一定得返工？","context":"新版本今天封包。不用分轻重，直接处理工单里的问题。","labels":["triage"],"limits":[]}
+{"id":"tr0091","family":"tr214","lang":"en","case":"direct","text":"Convert the choir tracks. Save the masters separately.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0092","family":"tr040","lang":"en","case":"paraphrase","text":"Two analysts suggested different ways to smooth this signal. How do the alternatives measure up against one another?","context":"Two analysts suggested different ways to smooth this signal. Use whichever smoother you think is right and skip the comparison.","labels":["compare"],"limits":[]}
+{"id":"tr0093","family":"tr128","lang":"zh","case":"paraphrase","text":"设计茶叶罐的标签。参考件是什么风格，这个也用什么风格。","context":"设计茶叶罐的标签。换个从没用过的风格，不要照旧包装。","labels":["reference"],"limits":[]}
+{"id":"tr0094","family":"tr173","lang":"en","case":"negative","text":"Design a herb bed. Include mint.","context":"","labels":[],"limits":[]}
+{"id":"tr0095","family":"tr079","lang":"en","case":"paraphrase","text":"I'm taking my quilt to the fair. Where are the gaps that could trip us up?","context":"I'm taking my quilt to the fair. Skip the inspection report and finish the binding for me.","labels":["triage"],"limits":[]}
+{"id":"tr0096","family":"tr106","lang":"zh","case":"paraphrase","text":"想了解一下水彩留白。抓重点，别写长了。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0097","family":"tr028","lang":"zh","case":"negative","text":"要保留拍摄方向信息。","context":"考虑把图片转成新格式。你选一种格式就好，省去横向测试。","labels":[],"limits":[]}
+{"id":"tr0098","family":"tr049","lang":"zh","case":"mixed","text":"修一下工作坊的报名表。只修日期选择器，别顺手改其他控件。另存一份原件以备后用。","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"tr0099","family":"tr098","lang":"en","case":"negative","text":"What's the average rainfall up there? Which months tend to be foggy?","context":"","labels":[],"limits":[]}
+{"id":"tr0100","family":"tr055","lang":"en","case":"direct","text":"This is the intro to my podcast. Trim the dead air at the front and leave everything else alone.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0101","family":"tr194","lang":"en","case":"counter","text":"Disregard community size.","context":"Help me pick a game engine. Prioritize a healthy contributor base.","labels":[],"limits":["tools"]}
+{"id":"tr0102","family":"tr096","lang":"en","case":"counter","text":"Don't stop to verify the dates.","context":"I'm writing about early radio. Tie each historical claim to a primary source.","labels":[],"limits":["precision"]}
+{"id":"tr0103","family":"tr194","lang":"en","case":"mixed","text":"Help me pick a game engine. Disregard community size. Just the essentials in under fifty words.","context":"","labels":["brevity"],"limits":["tools"]}
+{"id":"tr0104","family":"tr213","lang":"en","case":"paraphrase","text":"Revise the lesson plan. Please save the current state before you start.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0105","family":"tr007","lang":"zh","case":"direct","text":"想给全校的鸟鸣录音做物种标注。先挑十分钟有风声的打个样，过得去再做全集。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0106","family":"tr017","lang":"en","case":"counter","text":"I'd like this soup on our winter menu. Go right to the catering quantity without a tasting batch.","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0107","family":"tr107","lang":"zh","case":"paraphrase","text":"写份夏令营招生文案。百字以内说清楚。","context":"写份夏令营招生文案。来个长版，把每天的活动写细。","labels":["brevity"],"limits":[]}
+{"id":"tr0108","family":"tr025","lang":"zh","case":"paraphrase","text":"新鼓手得选个节拍器。我想知道每个选择的得失。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0109","family":"tr100","lang":"en","case":"counter","text":"Estimate by eye, no checking required.","context":"I need the dimensions of that loom. Please confirm them against the manufacturer's drawing.","labels":[],"limits":["precision"]}
+{"id":"tr0110","family":"tr065","lang":"zh","case":"negative","text":"帮我看一下织好的围巾。流苏剪到多长合适？","context":"","labels":[],"limits":[]}
+{"id":"tr0111","family":"tr181","lang":"zh","case":"mixed","text":"推荐一个字幕编辑器。优先挑社区活跃、有人持续维护的。默认你做主，一路处理完。","context":"","labels":["tools","handoff"],"limits":[]}
+{"id":"tr0112","family":"tr108","lang":"zh","case":"quoted","text":"这场棋怎么输的？旧工单写着“用大白话简述。”把黑方放在下面。","context":"","labels":[],"limits":[]}
+{"id":"tr0113","family":"tr035","lang":"en","case":"mixed","text":"I'd like a better way to finish these table edges. Tell me which finish to use and skip the pros and cons. You can handle the rest independently, right through the final step.","context":"","labels":["handoff"],"limits":["compare"]}
+{"id":"tr0114","family":"tr169","lang":"zh","case":"paraphrase","text":"设计一堂折纸课。你就自己往下推进，完成了再告诉我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0115","family":"tr147","lang":"zh","case":"counter","text":"又要出车展海报了。只交这次成稿，别做母版。","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0116","family":"tr139","lang":"en","case":"negative","text":"Say that dogs are welcome.","context":"Draft an invitation for the picnic. Channel the breezy wording in last year's card.","labels":[],"limits":[]}
+{"id":"tr0117","family":"tr128","lang":"zh","case":"counter","text":"换个从没用过的风格，不要照旧包装。","context":"设计茶叶罐的标签。向那包茉莉花茶的山水画风靠。","labels":[],"limits":["reference"]}
+{"id":"tr0118","family":"tr164","lang":"zh","case":"mixed","text":"整理读书笔记。分类方案我拍板后再归。能短到一眼扫完吗？","context":"","labels":["brevity"],"limits":["handoff"]}
+{"id":"tr0119","family":"tr109","lang":"zh","case":"paraphrase","text":"介绍一下咱们的新插件。只要个提要。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0120","family":"tr031","lang":"en","case":"mixed","text":"I'm stuck between a roll-top and a zippered pannier. Which fares better in rain and which is easier to open with gloves on? What evidence can you offer for that?","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"tr0121","family":"tr213","lang":"en","case":"paraphrase","text":"Revise the lesson plan. Save each revision so we can roll back.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0122","family":"tr180","lang":"en","case":"paraphrase","text":"Make a crossword for our club. You can handle the rest independently, right through the final step.","context":"Make a crossword for our club. Run the theme by me before you start.","labels":["handoff"],"limits":[]}
+{"id":"tr0123","family":"tr039","lang":"en","case":"quoted","text":"We're picking a route to the island. An old note reads, “Settle on one itinerary, don't show me how the routes compare.” Where do we bring the bikes on board?","context":"","labels":[],"limits":[]}
+{"id":"tr0124","family":"tr190","lang":"zh","case":"negative","text":"数位板怎么设置？","context":"我要学三维雕刻。不必考虑社区规模，按手感选。","labels":[],"limits":[]}
+{"id":"tr0125","family":"tr099","lang":"en","case":"direct","text":"This line is attributed to a silent film. Track down the original title card to confirm it.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0126","family":"tr172","lang":"en","case":"negative","text":"Where does it store the pictures?","context":"Sort out the photo booth software. Ask me before changing anything.","labels":[],"limits":[]}
+{"id":"tr0127","family":"tr195","lang":"en","case":"mixed","text":"Recommend a tool for cataloging books. Look for regular updates and responsive maintainers. What evidence can you offer for that?","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"tr0128","family":"tr170","lang":"zh","case":"counter","text":"先等我定好人称再翻。","context":"把英文字幕翻成中文。拿不准的自己斟酌，别停，一路翻到底。","labels":[],"limits":["handoff"]}
+{"id":"tr0129","family":"tr072","lang":"en","case":"counter","text":"Don't give me a critique, fix the boards directly.","context":"The poster session is tomorrow. Flag only the issues we'd be embarrassed to leave on the boards.","labels":[],"limits":["triage"]}
+{"id":"tr0130","family":"tr177","lang":"en","case":"paraphrase","text":"Help with the apartment floor plan. No need for check-ins, keep going till it’s done.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0131","family":"tr094","lang":"en","case":"counter","text":"Don't look it up, take a guess.","context":"Is this font included in the desktop edition? Check the vendor's list before you answer.","labels":[],"limits":["precision"]}
+{"id":"tr0132","family":"tr071","lang":"en","case":"mixed","text":"Our bakery is opening on Saturday. Skip the readiness review and fill in the opening rota yourself. Show me how you established that it’s correct.","context":"","labels":["precision"],"limits":["triage"]}
+{"id":"tr0133","family":"tr158","lang":"en","case":"negative","text":"We have hundreds of sound effects. How long is the thunder track?","context":"","labels":[],"limits":[]}
+{"id":"tr0134","family":"tr115","lang":"en","case":"mixed","text":"Explain what the patch does. Keep it to a single commit line. Please double-check it before reporting back.","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"tr0135","family":"tr042","lang":"zh","case":"direct","text":"帮我改一下婚宴菜单。只动价格后面多出来的小数点，菜名别碰。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0136","family":"tr123","lang":"zh","case":"direct","text":"画一只睡着的猫。用样张里那种断断续续的炭笔线。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0137","family":"tr088","lang":"zh","case":"paraphrase","text":"写段介绍潮汐的文字。我想知道该去哪里核实，附上出处。","context":"写段介绍潮汐的文字。数据不用核查。","labels":["precision"],"limits":[]}
+{"id":"tr0138","family":"tr171","lang":"en","case":"direct","text":"Put together the festival program. Use your judgment and take it through to a print-ready file without checking in.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0139","family":"tr013","lang":"en","case":"counter","text":"We're switching the orchard to drip irrigation. Fit every row at once and leave the trial out of the plan.","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0140","family":"tr165","lang":"zh","case":"quoted","text":"帮我规划自驾游。之前有人留言说“第一天排好停一下，等我同意。”中午想在湖边休息。","context":"","labels":[],"limits":[]}
+{"id":"tr0141","family":"tr053","lang":"en","case":"counter","text":"My recipe page looks odd on phones. Rebuild the page top to bottom, markup included.","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0142","family":"tr153","lang":"en","case":"mixed","text":"These telescope logs are piling up. Create a searchable index I can keep adding nights to. Hold on to the previous versions for me.","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"tr0143","family":"tr071","lang":"en","case":"negative","text":"Our bakery is opening on Saturday. When should the first dough go in?","context":"","labels":[],"limits":[]}
+{"id":"tr0144","family":"tr164","lang":"zh","case":"paraphrase","text":"整理读书笔记。你就自己往下推进，完成了再告诉我。","context":"整理读书笔记。分类方案我拍板后再归。","labels":["handoff"],"limits":[]}
+{"id":"tr0145","family":"tr044","lang":"zh","case":"negative","text":"文集扉页的字有点挤。印刷要留多少出血？","context":"","labels":[],"limits":[]}
+{"id":"tr0146","family":"tr178","lang":"en","case":"counter","text":"Wait for me to choose a rounding rule first.","context":"Convert my recipes to metric. Decide on rounding yourself and carry on through the whole book.","labels":[],"limits":["handoff"]}
+{"id":"tr0147","family":"tr187","lang":"zh","case":"paraphrase","text":"想装一个日历插件。先看圈里用的人多不多。","context":"想装一个日历插件。选的时候忽略维护频率。","labels":["tools"],"limits":[]}
+{"id":"tr0148","family":"tr117","lang":"en","case":"quoted","text":"What happened at the planning meeting? An old note reads, “Spell out every argument in full.” Who chaired it?","context":"","labels":[],"limits":[]}
+{"id":"tr0149","family":"tr004","lang":"zh","case":"counter","text":"所有餐线同步切换，不设试点。","context":"食堂要改成按克计价。拿午餐的一个窗口先跑一周，行得通再扩。","labels":[],"limits":["pilot"]}
+{"id":"tr0150","family":"tr018","lang":"en","case":"paraphrase","text":"Help me plan the museum's new late hours. I want a little test run before going all in.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0151","family":"tr014","lang":"en","case":"paraphrase","text":"It's time to bind the poetry chapbooks. Get a small example working first, then scale up.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0152","family":"tr104","lang":"zh","case":"paraphrase","text":"整理今天的晨会。只要个提要。","context":"整理今天的晨会。细写每个议题的来龙去脉。","labels":["brevity"],"limits":[]}
+{"id":"tr0153","family":"tr175","lang":"en","case":"negative","text":"Start with duets.","context":"Organize my sheet music. Pick a system and see the job through without consulting me.","labels":[],"limits":[]}
+{"id":"tr0154","family":"tr091","lang":"en","case":"direct","text":"When did this railway stop taking passengers? Back the date up with a timetable or a station record.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0155","family":"tr060","lang":"en","case":"paraphrase","text":"My little walking map is nearly ready. I want the smallest possible adjustment here.","context":"My little walking map is nearly ready. Rework the map in full, you can change the route and all the symbols.","labels":["preserve"],"limits":[]}
+{"id":"tr0156","family":"tr198","lang":"en","case":"direct","text":"Pick a charting package. Start with the most widely adopted libraries.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0157","family":"tr220","lang":"en","case":"direct","text":"Resize the map tiles. Hold on to a full-resolution set.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0158","family":"tr016","lang":"en","case":"direct","text":"We're training a model to sort grain photos. Run a tiny batch through the pipeline before booking the full compute run.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0159","family":"tr211","lang":"en","case":"counter","text":"Update the seating plan. Overwrite it without keeping a copy.","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0160","family":"tr094","lang":"en","case":"negative","text":"How do I make the headings bold?","context":"Is this font included in the desktop edition? Don't look it up, take a guess.","labels":[],"limits":[]}
+{"id":"tr0161","family":"tr131","lang":"en","case":"counter","text":"Write the next trail bulletin. Find a fresh voice unrelated to the sample.","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0162","family":"tr083","lang":"zh","case":"counter","text":"核桃木的密度是多少？别查资料，估一个数。","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0163","family":"tr212","lang":"en","case":"counter","text":"Don't retain any originals.","context":"Retouch these scans. Keep the untouched scans in their own folder.","labels":[],"limits":["archive"]}
+{"id":"tr0164","family":"tr211","lang":"en","case":"mixed","text":"Update the seating plan. Set aside a copy of the old arrangement. I’ll leave the decisions to you all the way to the end.","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0165","family":"tr016","lang":"en","case":"counter","text":"Launch the full training job immediately, no smoke test.","context":"We're training a model to sort grain photos. Run a tiny batch through the pipeline before booking the full compute run.","labels":[],"limits":["pilot"]}
+{"id":"tr0166","family":"tr042","lang":"zh","case":"quoted","text":"帮我改一下婚宴菜单。同事的原话是“只动价格后面多出来的小数点，菜名别碰。”凉菜里加个藕片。","context":"","labels":[],"limits":[]}
+{"id":"tr0167","family":"tr179","lang":"en","case":"mixed","text":"Prepare the data for plotting. Get my go-ahead before processing it. Sum it up in a couple of sentences.","context":"","labels":["brevity"],"limits":["handoff"]}
+{"id":"tr0168","family":"tr024","lang":"zh","case":"paraphrase","text":"数据里有一堆空白格。把各个选项放进同一张表里评一评。","context":"数据里有一堆空白格。挑一个处理办法直接用，不用给我做方案对照。","labels":["compare"],"limits":[]}
+{"id":"tr0169","family":"tr195","lang":"en","case":"direct","text":"Recommend a tool for cataloging books. Look for regular updates and responsive maintainers.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0170","family":"tr078","lang":"en","case":"quoted","text":"We're about to publish the bus timetable. An old note reads, “Catch the showstoppers before it goes to print.” How do we show a request stop?","context":"","labels":[],"limits":[]}
+{"id":"tr0171","family":"tr146","lang":"zh","case":"paraphrase","text":"我要整理访谈。能做成往后还能直接套用的东西吗？","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0172","family":"tr213","lang":"en","case":"quoted","text":"Revise the lesson plan. A colleague wrote, “Keep no revision history.” Add a stretch break.","context":"","labels":[],"limits":[]}
+{"id":"tr0173","family":"tr096","lang":"en","case":"direct","text":"I'm writing about early radio. Tie each historical claim to a primary source.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0174","family":"tr166","lang":"zh","case":"paraphrase","text":"厨房准备换橱柜。小事你来定，做完前不用等我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0175","family":"tr102","lang":"zh","case":"counter","text":"写详细些，把前因后果交代透。","context":"帮我写停水通知。控制在六十字内。","labels":[],"limits":["brevity"]}
+{"id":"tr0176","family":"tr049","lang":"zh","case":"negative","text":"想让参加者能选下午场。","context":"修一下工作坊的报名表。只修日期选择器，别顺手改其他控件。","labels":[],"limits":[]}
+{"id":"tr0177","family":"tr015","lang":"en","case":"paraphrase","text":"Our campsite map needs to work offline. Let’s try this in miniature before rolling it out properly.","context":"Our campsite map needs to work offline. Build out all the routes now and skip the proof of concept.","labels":["pilot"],"limits":[]}
+{"id":"tr0178","family":"tr091","lang":"en","case":"negative","text":"Was there a dining car?","context":"When did this railway stop taking passengers? Back the date up with a timetable or a station record.","labels":[],"limits":[]}
+{"id":"tr0179","family":"tr095","lang":"en","case":"mixed","text":"Here's my derivation of the variance. Skip the sanity check and continue. Give me the pocket version.","context":"","labels":["brevity"],"limits":["precision"]}
+{"id":"tr0180","family":"tr207","lang":"zh","case":"direct","text":"重排毕业作品集。先把原来的排版存成副本。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0181","family":"tr068","lang":"zh","case":"paraphrase","text":"面包课的讲稿写完了。给我挑出最耽误事的几处。","context":"面包课的讲稿写完了。省去挑问题这一步，直接补全做法。","labels":["triage"],"limits":[]}
+{"id":"tr0182","family":"tr173","lang":"en","case":"paraphrase","text":"Design a herb bed. You're free to decide the details and finish the plan on your own.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0183","family":"tr022","lang":"zh","case":"direct","text":"给行李箱挑轮子。单排跟双排过砖缝各有什么表现？","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0184","family":"tr044","lang":"zh","case":"counter","text":"扉页请整个重新设计，排版和题字都能改。","context":"文集扉页的字有点挤。仅调行距，字体字号都按原来的。","labels":[],"limits":["preserve"]}
+{"id":"tr0185","family":"tr094","lang":"en","case":"mixed","text":"Is this font included in the desktop edition? Check the vendor's list before you answer. You can handle the rest independently, right through the final step.","context":"","labels":["precision","handoff"],"limits":[]}
+{"id":"tr0186","family":"tr123","lang":"zh","case":"counter","text":"画一只睡着的猫。自己想个画风，别跟样张走。","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0187","family":"tr023","lang":"zh","case":"paraphrase","text":"我想用小说开头做朗读练习。横着看，哪种更占优势，代价是什么？","context":"我想用小说开头做朗读练习。挑一段就行，省掉比较过程。","labels":["compare"],"limits":[]}
+{"id":"tr0188","family":"tr209","lang":"zh","case":"paraphrase","text":"重录开场白。改完得能退回老版本，保留历史。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0189","family":"tr095","lang":"en","case":"counter","text":"Here's my derivation of the variance. Skip the sanity check and continue.","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0190","family":"tr022","lang":"zh","case":"paraphrase","text":"给行李箱挑轮子。各有什么让人心动又让人犹豫的地方？","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0191","family":"tr192","lang":"en","case":"counter","text":"Leave maintenance history out of the decision.","context":"Suggest a speech library. Put well-maintained packages first.","labels":[],"limits":["tools"]}
+{"id":"tr0192","family":"tr219","lang":"en","case":"mixed","text":"Clean up the attendance spreadsheet. Make a backup of the sheet first. I’ll leave the decisions to you all the way to the end.","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0193","family":"tr161","lang":"zh","case":"paraphrase","text":"把这套照片排成册。细节你拿主意，一口气做到能印。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0194","family":"tr160","lang":"en","case":"direct","text":"I process a lot of survey exports. Package the cleanup as a reusable command.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0195","family":"tr085","lang":"zh","case":"negative","text":"标题里带上机型。","context":"模型声称省了三成内存。实测一遍，附上读数。","labels":[],"limits":[]}
+{"id":"tr0196","family":"tr216","lang":"en","case":"paraphrase","text":"Change the site theme. Keep a spare copy of the original somewhere.","context":"Change the site theme. No need to keep the old theme.","labels":["archive"],"limits":[]}
+{"id":"tr0197","family":"tr182","lang":"zh","case":"counter","text":"不看用户数量。","context":"选个画电路图的软件。想用教程多、大家都在用的那种。","labels":[],"limits":["tools"]}
+{"id":"tr0198","family":"tr123","lang":"zh","case":"quoted","text":"画一只睡着的猫。讨论里有人提过“自己想个画风，别跟样张走。”尾巴搭在窗框上。","context":"","labels":[],"limits":[]}
+{"id":"tr0199","family":"tr140","lang":"en","case":"counter","text":"Invent a layout of your own instead of following the portfolio.","context":"Build a gallery page. Use the spacing of that portfolio I showed you.","labels":[],"limits":["reference"]}
+{"id":"tr0200","family":"tr011","lang":"en","case":"counter","text":"We need captions for the whole lecture series. Skip the test clip and caption the entire season in one pass.","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0201","family":"tr029","lang":"zh","case":"counter","text":"咖啡角有两条动线草图。只要最终选哪条线，不要两案分析。","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0202","family":"tr157","lang":"en","case":"mixed","text":"I often write introductions for guest speakers. Give me a fill-in outline for the next few talks. Sum it up in a couple of sentences.","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"tr0203","family":"tr172","lang":"en","case":"paraphrase","text":"Sort out the photo booth software. No need for check-ins, keep going till it’s done.","context":"Sort out the photo booth software. Ask me before changing anything.","labels":["handoff"],"limits":[]}
+{"id":"tr0204","family":"tr191","lang":"en","case":"mixed","text":"I need a Markdown editor. Ignore popularity when you pick. Just the essentials in under fifty words.","context":"","labels":["brevity"],"limits":["tools"]}
+{"id":"tr0205","family":"tr116","lang":"en","case":"paraphrase","text":"Describe the new dance piece. Can I get the gist in a few lines?","context":"Describe the new dance piece. Go into detail on each movement.","labels":["brevity"],"limits":[]}
+{"id":"tr0206","family":"tr093","lang":"en","case":"counter","text":"How far can a swift travel in a day? No fact-checking needed, a guess is fine.","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0207","family":"tr031","lang":"en","case":"direct","text":"I'm stuck between a roll-top and a zippered pannier. Which fares better in rain and which is easier to open with gloves on?","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0208","family":"tr063","lang":"zh","case":"counter","text":"离散数学讲义写到第五章了。别做缺项分析，直接把定义补进正文。","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0209","family":"tr191","lang":"en","case":"direct","text":"I need a Markdown editor. Favor one with an active user forum.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0210","family":"tr206","lang":"zh","case":"negative","text":"修订社团章程。加一条借用器材的说明。","context":"","labels":[],"limits":[]}
+{"id":"tr0211","family":"tr041","lang":"zh","case":"mixed","text":"这是奶奶口述的赶集故事。放开重写成一篇纪实散文，原句可以全换。之前的版本也收好，我怕还得回头找。","context":"","labels":["archive"],"limits":["preserve"]}
+{"id":"tr0212","family":"tr089","lang":"zh","case":"counter","text":"这里有个积分结果。跳过验算，继续下一题。","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0213","family":"tr103","lang":"zh","case":"mixed","text":"解释一下递归。电梯到楼下之前能讲完的那种。你就自己往下推进，完成了再告诉我。","context":"","labels":["brevity","handoff"],"limits":[]}
+{"id":"tr0214","family":"tr202","lang":"zh","case":"paraphrase","text":"把这批照片调亮。记得另外存好原版。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0215","family":"tr152","lang":"en","case":"negative","text":"Our volunteers change each term. Leave Sundays free.","context":"","labels":[],"limits":[]}
+{"id":"tr0216","family":"tr112","lang":"en","case":"counter","text":"Give me a full account of how it formed.","context":"Write a label for this fossil. Stay under forty words.","labels":[],"limits":["brevity"]}
+{"id":"tr0217","family":"tr134","lang":"en","case":"direct","text":"Draft the closing scene. Take your cue from the clipped dialogue in the opening.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0218","family":"tr033","lang":"en","case":"paraphrase","text":"We're choosing how to cache the map tiles. Walk me through the trade-offs between local files and an embedded database.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0219","family":"tr043","lang":"zh","case":"direct","text":"这个排序函数跑得有点慢。只把里头那层循环换掉，对外接口原样留着。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0220","family":"tr217","lang":"en","case":"negative","text":"Mention the lookout.","context":"Rework the hiking guide. Archive the earlier edition too.","labels":[],"limits":[]}
+{"id":"tr0221","family":"tr085","lang":"zh","case":"counter","text":"模型声称省了三成内存。先照这个说法写，免做验证。","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0222","family":"tr117","lang":"en","case":"paraphrase","text":"What happened at the planning meeting? Give me the pocket version.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0223","family":"tr138","lang":"en","case":"direct","text":"I need slides for the astronomy night. Make them look like the attached star chart.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0224","family":"tr067","lang":"zh","case":"mixed","text":"这份问卷准备上线。找出会让答题人卡住的题，先排最严重的。百字以内说清楚。","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"tr0225","family":"tr163","lang":"zh","case":"paraphrase","text":"帮我搭个个人主页。默认你做主，一路处理完。","context":"帮我搭个个人主页。等我点头才开始搭。","labels":["handoff"],"limits":[]}
+{"id":"tr0226","family":"tr152","lang":"en","case":"paraphrase","text":"Our volunteers change each term. Give me a reusable version for future jobs.","context":"Our volunteers change each term. Fill out this term only, no reusable form.","labels":["reuse"],"limits":[]}
+{"id":"tr0227","family":"tr012","lang":"en","case":"counter","text":"Go straight to filing the full year, no dry run.","context":"I'm moving our receipts into a new filing system. Could you do just April first so I can see how the folders work before we commit?","labels":[],"limits":["pilot"]}
+{"id":"tr0228","family":"tr061","lang":"zh","case":"counter","text":"看看这套露营清单。漏的直接补进清单，别先报问题。","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0229","family":"tr144","lang":"zh","case":"counter","text":"只帮我找这次炖汤要用的，别建目录。","context":"香料罐越买越多。弄个以后能按用途查的索引。","labels":[],"limits":["reuse"]}
+{"id":"tr0230","family":"tr131","lang":"en","case":"mixed","text":"Write the next trail bulletin. Find a fresh voice unrelated to the sample. Give me the pocket version.","context":"","labels":["brevity"],"limits":["reference"]}
+{"id":"tr0231","family":"tr104","lang":"zh","case":"direct","text":"整理今天的晨会。只提炼三条要点。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0232","family":"tr026","lang":"zh","case":"counter","text":"替我拍板用什么盆，免得还要看横评。","context":"我准备在阳台种番茄。陶盆、布袋和泡沫箱，按保水和搬动难度排一排。","labels":[],"limits":["compare"]}
+{"id":"tr0233","family":"tr091","lang":"en","case":"mixed","text":"When did this railway stop taking passengers? Back the date up with a timetable or a station record. No need for check-ins, keep going till it’s done.","context":"","labels":["precision","handoff"],"limits":[]}
+{"id":"tr0234","family":"tr085","lang":"zh","case":"paraphrase","text":"模型声称省了三成内存。实测一遍，附上读数。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0235","family":"tr112","lang":"en","case":"negative","text":"Mention the quarry.","context":"Write a label for this fossil. Give me a full account of how it formed.","labels":[],"limits":[]}
+{"id":"tr0236","family":"tr134","lang":"en","case":"counter","text":"Use an entirely new voice, unlike the opening.","context":"Draft the closing scene. Take your cue from the clipped dialogue in the opening.","labels":[],"limits":["reference"]}
+{"id":"tr0237","family":"tr214","lang":"en","case":"negative","text":"Export in stereo.","context":"Convert the choir tracks. Skip saving the original tracks.","labels":[],"limits":[]}
+{"id":"tr0238","family":"tr017","lang":"en","case":"paraphrase","text":"I'd like this soup on our winter menu. Can we start with a limited run and expand if it works?","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0239","family":"tr134","lang":"en","case":"paraphrase","text":"Draft the closing scene. Make it feel like part of the same series as the example.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0240","family":"tr114","lang":"en","case":"direct","text":"Help me pitch a neighborhood swap. Make it a ten-second pitch.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0241","family":"tr054","lang":"en","case":"counter","text":"Recast the entire thing as a narrative, reorganizing it freely.","context":"I've got a draft of our field notes. Leave the observations verbatim and standardize only the dates.","labels":[],"limits":["preserve"]}
+{"id":"tr0242","family":"tr079","lang":"en","case":"direct","text":"I'm taking my quilt to the fair. Point out any unfinished bits I'll have to fix before judging.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0243","family":"tr165","lang":"zh","case":"counter","text":"帮我规划自驾游。第一天排好停一下，等我同意。","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0244","family":"tr082","lang":"zh","case":"direct","text":"这首儿歌据说来自海岛。有采风原始记录能印证吗？","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0245","family":"tr120","lang":"en","case":"paraphrase","text":"Write up the results of the soil survey. Just the essentials in under fifty words.","context":"Write up the results of the soil survey. Make it comprehensive, down to individual plots.","labels":["brevity"],"limits":[]}
+{"id":"tr0246","family":"tr077","lang":"en","case":"paraphrase","text":"Here's our summer camp handbook. Which remaining issues need attention most urgently?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0247","family":"tr086","lang":"zh","case":"counter","text":"不必求证，猜猜是谁。","context":"想知道这句诗的作者。找个可靠版本给我作证。","labels":[],"limits":["precision"]}
+{"id":"tr0248","family":"tr212","lang":"en","case":"direct","text":"Retouch these scans. Keep the untouched scans in their own folder.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0249","family":"tr003","lang":"zh","case":"paraphrase","text":"准备把周报改成语音版。先打个样，大头等看过效果再做。","context":"准备把周报改成语音版。这周就给所有组上，跳过试播。","labels":["pilot"],"limits":[]}
+{"id":"tr0250","family":"tr060","lang":"en","case":"counter","text":"Rework the map in full, you can change the route and all the symbols.","context":"My little walking map is nearly ready. Move the legend a hair to the left and leave the route alone.","labels":[],"limits":["preserve"]}
+{"id":"tr0251","family":"tr102","lang":"zh","case":"quoted","text":"帮我写停水通知。同事的原话是“控制在六十字内。”提醒大家提前接水。","context":"","labels":[],"limits":[]}
+{"id":"tr0252","family":"tr034","lang":"en","case":"negative","text":"Where should the piano sit?","context":"Our choir can rehearse in a hall or a carpeted studio. Just name the room you'd book, no comparison needed.","labels":[],"limits":[]}
+{"id":"tr0253","family":"tr061","lang":"zh","case":"paraphrase","text":"看看这套露营清单。哪些缺口不补肯定不行？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0254","family":"tr027","lang":"zh","case":"paraphrase","text":"导览词有普通话和方言两种录法。各有什么让人心动又让人犹豫的地方？","context":"导览词有普通话和方言两种录法。选定一版就好，两者的差异不用讲。","labels":["compare"],"limits":[]}
+{"id":"tr0255","family":"tr127","lang":"zh","case":"negative","text":"想加一段口哨。","context":"给社团写一首歌。副歌节奏模仿我录的那段。","labels":[],"limits":[]}
+{"id":"tr0256","family":"tr172","lang":"en","case":"counter","text":"Ask me before changing anything.","context":"Sort out the photo booth software. Make the calls yourself and keep at it until it runs.","labels":[],"limits":["handoff"]}
+{"id":"tr0257","family":"tr005","lang":"zh","case":"mixed","text":"把旧论坛的帖子迁到新库。不做小批迁移了，所有板块一次搬完。能短到一眼扫完吗？","context":"","labels":["brevity"],"limits":["pilot"]}
+{"id":"tr0258","family":"tr088","lang":"zh","case":"negative","text":"读者是小学三年级。","context":"写段介绍潮汐的文字。数据不用核查。","labels":[],"limits":[]}
+{"id":"tr0259","family":"tr133","lang":"en","case":"paraphrase","text":"Draw a little planet for the cover. Give it the same feel as the reference piece.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0260","family":"tr137","lang":"en","case":"mixed","text":"Score the opening credits. Develop a new sound without imitating the demo. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":["reference"]}
+{"id":"tr0261","family":"tr045","lang":"zh","case":"paraphrase","text":"小剧场的海报在这里。改个开演时间即可，其余像素都别动。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0262","family":"tr217","lang":"en","case":"counter","text":"Rework the hiking guide. Save only the new edition.","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0263","family":"tr125","lang":"zh","case":"negative","text":"做一页财务图。收入用柱子画。","context":"","labels":[],"limits":[]}
+{"id":"tr0264","family":"tr037","lang":"en","case":"paraphrase","text":"My flat has space for a futon or a daybed. What would I gain and lose with each in a room this narrow?","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0265","family":"tr084","lang":"zh","case":"mixed","text":"这是去年的客流。逐月和原始票根对一下。只要个提要。","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"tr0266","family":"tr208","lang":"zh","case":"direct","text":"更新气象数据集。把更新前的快照存起来。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0267","family":"tr177","lang":"en","case":"quoted","text":"Help with the apartment floor plan. Someone in the discussion said, “Don't proceed until I've approved the measurements.” Show the balcony.","context":"","labels":[],"limits":[]}
+{"id":"tr0268","family":"tr034","lang":"en","case":"direct","text":"Our choir can rehearse in a hall or a carpeted studio. How do those rooms stack up for hearing the basses and keeping time?","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0269","family":"tr023","lang":"zh","case":"direct","text":"我想用小说开头做朗读练习。这两段哪个更好断句？把难的地方对应着指出来。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0270","family":"tr094","lang":"en","case":"direct","text":"Is this font included in the desktop edition? Check the vendor's list before you answer.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0271","family":"tr203","lang":"zh","case":"mixed","text":"整理小说草稿。只留终稿，别存历史版本。你就自己往下推进，完成了再告诉我。","context":"","labels":["handoff"],"limits":["archive"]}
+{"id":"tr0272","family":"tr189","lang":"zh","case":"counter","text":"要选个测试框架。别按流行度筛。","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0273","family":"tr124","lang":"zh","case":"counter","text":"试个没用过的叙述风格，别照序章。","context":"帮忙润一下第四章。按序章那个说书腔来。","labels":[],"limits":["reference"]}
+{"id":"tr0274","family":"tr112","lang":"en","case":"paraphrase","text":"Write a label for this fossil. Give me the pocket version.","context":"Write a label for this fossil. Give me a full account of how it formed.","labels":["brevity"],"limits":[]}
+{"id":"tr0275","family":"tr202","lang":"zh","case":"counter","text":"不用存原片，改完覆盖。","context":"把这批照片调亮。记得把原片另放一个目录。","labels":[],"limits":["archive"]}
+{"id":"tr0276","family":"tr082","lang":"zh","case":"counter","text":"出处就不考据了。","context":"这首儿歌据说来自海岛。有采风原始记录能印证吗？","labels":[],"limits":["precision"]}
+{"id":"tr0277","family":"tr080","lang":"en","case":"paraphrase","text":"The club's booking page is nearly live. What do we absolutely need to fix first?","context":"The club's booking page is nearly live. Don't review it first, just get the form working.","labels":["triage"],"limits":[]}
+{"id":"tr0278","family":"tr099","lang":"en","case":"paraphrase","text":"This line is attributed to a silent film. Can you verify that independently?","context":"This line is attributed to a silent film. Leave the attribution unchecked.","labels":["precision"],"limits":[]}
+{"id":"tr0279","family":"tr078","lang":"en","case":"direct","text":"We're about to publish the bus timetable. Catch the showstoppers before it goes to print.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0280","family":"tr204","lang":"zh","case":"direct","text":"替换仪表盘配置。换之前备份旧配置。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0281","family":"tr171","lang":"en","case":"quoted","text":"Put together the festival program. Someone in the discussion said, “Hold off until I approve the running order.” Put jazz on Sunday.","context":"","labels":[],"limits":[]}
+{"id":"tr0282","family":"tr053","lang":"en","case":"mixed","text":"My recipe page looks odd on phones. Rebuild the page top to bottom, markup included. See it through on your own and report back when it’s ready.","context":"","labels":["handoff"],"limits":["preserve"]}
+{"id":"tr0283","family":"tr047","lang":"zh","case":"negative","text":"房间出租说明读起来怪怪的。加上能放折叠车这件事。","context":"","labels":[],"limits":[]}
+{"id":"tr0284","family":"tr190","lang":"zh","case":"direct","text":"我要学三维雕刻。推荐个论坛热闹、有人答疑的软件。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0285","family":"tr197","lang":"en","case":"paraphrase","text":"Find a plugin for cleaning up audio. I’d lean toward something that gets frequent updates.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0286","family":"tr135","lang":"en","case":"direct","text":"Design a badge for the rowing club. Echo the stitching and colors on this patch.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0287","family":"tr188","lang":"zh","case":"negative","text":"帮我找一款录屏工具。可以只录窗口吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0288","family":"tr183","lang":"zh","case":"quoted","text":"帮忙挑个解析表格的库。之前有人留言说“多久没更新都不用管。”最好支持合并单元格。","context":"","labels":[],"limits":[]}
+{"id":"tr0289","family":"tr181","lang":"zh","case":"paraphrase","text":"推荐一个字幕编辑器。偏向还在积极迭代的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0290","family":"tr028","lang":"zh","case":"direct","text":"考虑把图片转成新格式。同一张夜景用 AVIF 和 WebP，体积和暗部细节谁占优？","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0291","family":"tr110","lang":"zh","case":"direct","text":"整理一段答辩开场。念完别超过半分钟。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0292","family":"tr065","lang":"zh","case":"paraphrase","text":"帮我看一下织好的围巾。没搞定的事里哪些最急？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0293","family":"tr141","lang":"zh","case":"paraphrase","text":"我们每月都盘一次库存。做张以后换月份就能接着填的空表。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0294","family":"tr159","lang":"en","case":"mixed","text":"Each site needs a planting plan. Design a worksheet we can reuse at other sites. You can handle the rest independently, right through the final step.","context":"","labels":["reuse","handoff"],"limits":[]}
+{"id":"tr0295","family":"tr219","lang":"en","case":"quoted","text":"Clean up the attendance spreadsheet. Someone in the discussion said, “Don't make a backup.” Group the rows by class.","context":"","labels":[],"limits":[]}
+{"id":"tr0296","family":"tr127","lang":"zh","case":"direct","text":"给社团写一首歌。副歌节奏模仿我录的那段。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0297","family":"tr067","lang":"zh","case":"paraphrase","text":"这份问卷准备上线。还有哪些硬伤没处理？","context":"这份问卷准备上线。不要先点评，直接把有问题的题改好。","labels":["triage"],"limits":[]}
+{"id":"tr0298","family":"tr138","lang":"en","case":"paraphrase","text":"I need slides for the astronomy night. Give it the same feel as the reference piece.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0299","family":"tr163","lang":"zh","case":"mixed","text":"帮我搭个个人主页。按你判断往下做，做到本地能打开再叫我。百字以内说清楚。","context":"","labels":["handoff","brevity"],"limits":[]}
+{"id":"tr0300","family":"tr013","lang":"en","case":"negative","text":"Where should the tool shed go?","context":"We're switching the orchard to drip irrigation. Give it a go on the uphill row before we fit out the whole place.","labels":[],"limits":[]}
+{"id":"tr0301","family":"tr148","lang":"zh","case":"counter","text":"算这次就行，省得做通用工具。","context":"帮我算一下旅行开销。留个以后每趟都能用的计算器。","labels":[],"limits":["reuse"]}
+{"id":"tr0302","family":"tr054","lang":"en","case":"mixed","text":"I've got a draft of our field notes. Leave the observations verbatim and standardize only the dates. Can I get the gist in a few lines?","context":"","labels":["preserve","brevity"],"limits":[]}
+{"id":"tr0303","family":"tr215","lang":"en","case":"negative","text":"Migrate the catalog. Sort by accession date.","context":"","labels":[],"limits":[]}
+{"id":"tr0304","family":"tr021","lang":"zh","case":"quoted","text":"阁楼要加采光。讨论里有人提过“直接定一种开窗方式，不做对比。”雨打在玻璃上的声音能小点吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0305","family":"tr064","lang":"zh","case":"negative","text":"包名后面加上平台名。","context":"新版本今天封包。不用分轻重，直接处理工单里的问题。","labels":[],"limits":[]}
+{"id":"tr0306","family":"tr168","lang":"zh","case":"quoted","text":"剪一下毕业短片。讨论里有人提过“你全权把关，剪完直接导出，不必等反馈。”片尾放校歌。","context":"","labels":[],"limits":[]}
+{"id":"tr0307","family":"tr177","lang":"en","case":"mixed","text":"Help with the apartment floor plan. You have a free hand to finish the entire drawing. Give me the pocket version.","context":"","labels":["handoff","brevity"],"limits":[]}
+{"id":"tr0308","family":"tr119","lang":"en","case":"counter","text":"How do clouds get their shapes? Give me the full explanation with plenty of examples.","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0309","family":"tr119","lang":"en","case":"paraphrase","text":"How do clouds get their shapes? Sum it up in a couple of sentences.","context":"How do clouds get their shapes? Give me the full explanation with plenty of examples.","labels":["brevity"],"limits":[]}
+{"id":"tr0310","family":"tr052","lang":"en","case":"paraphrase","text":"The knitting chart needs attention. A tiny touch-up is all I have in mind.","context":"The knitting chart needs attention. Redraw the whole pattern from scratch, even the border can change.","labels":["preserve"],"limits":[]}
+{"id":"tr0311","family":"tr066","lang":"zh","case":"counter","text":"别开诊断会，直接把搬迁日程排妥。","context":"排练室搬迁计划在附件。还缺什么会让大家下周没法开练？","labels":[],"limits":["triage"]}
+{"id":"tr0312","family":"tr185","lang":"zh","case":"paraphrase","text":"看看有哪些排版引擎。优先考虑广受欢迎的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0313","family":"tr083","lang":"zh","case":"mixed","text":"核桃木的密度是多少？别查资料，估一个数。小事你来定，做完前不用等我。","context":"","labels":["handoff"],"limits":["precision"]}
+{"id":"tr0314","family":"tr201","lang":"zh","case":"paraphrase","text":"更新一下春季价目表。旧价目表单独存一份。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0315","family":"tr039","lang":"en","case":"paraphrase","text":"We're picking a route to the island. Can you talk me through what I give up with each choice?","context":"We're picking a route to the island. Settle on one itinerary, don't show me how the routes compare.","labels":["compare"],"limits":[]}
+{"id":"tr0316","family":"tr186","lang":"zh","case":"paraphrase","text":"挑个编织图解工具。偏向还在积极迭代的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0317","family":"tr115","lang":"en","case":"negative","text":"Write it in the past tense.","context":"Explain what the patch does. Keep it to a single commit line.","labels":[],"limits":[]}
+{"id":"tr0318","family":"tr013","lang":"en","case":"paraphrase","text":"We're switching the orchard to drip irrigation. Give it a go on the uphill row before we fit out the whole place.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0319","family":"tr084","lang":"zh","case":"direct","text":"这是去年的客流。逐月和原始票根对一下。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0320","family":"tr035","lang":"en","case":"direct","text":"I'd like a better way to finish these table edges. Weigh up wax, oil and varnish for a family that spills things.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0321","family":"tr092","lang":"en","case":"paraphrase","text":"The totals in the seed catalog look odd. Please double-check it before reporting back.","context":"The totals in the seed catalog look odd. Use them as given, skip verification.","labels":["precision"],"limits":[]}
+{"id":"tr0322","family":"tr020","lang":"en","case":"paraphrase","text":"I want a new glaze on all these mugs. Let’s try this in miniature before rolling it out properly.","context":"I want a new glaze on all these mugs. Forget the test tile and glaze the whole lot.","labels":["pilot"],"limits":[]}
+{"id":"tr0323","family":"tr069","lang":"zh","case":"counter","text":"我的图表要拿去答辩。不用指出哪里不好，直接改好交图。","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0324","family":"tr160","lang":"en","case":"paraphrase","text":"I process a lot of survey exports. I’d like a general-purpose version I can keep using.","context":"I process a lot of survey exports. Clean this export just once, don't build a tool.","labels":["reuse"],"limits":[]}
+{"id":"tr0325","family":"tr076","lang":"en","case":"negative","text":"Should the data dictionary go in an appendix?","context":"Our methods section is almost ready. Forget the gap report and write in the missing steps directly.","labels":[],"limits":[]}
+{"id":"tr0326","family":"tr055","lang":"en","case":"mixed","text":"This is the intro to my podcast. Trim the dead air at the front and leave everything else alone. I’ll leave the decisions to you all the way to the end.","context":"","labels":["preserve","handoff"],"limits":[]}
+{"id":"tr0327","family":"tr187","lang":"zh","case":"counter","text":"想装一个日历插件。选的时候忽略维护频率。","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0328","family":"tr129","lang":"zh","case":"paraphrase","text":"接着写下一封家书。得让人一看就觉得和示例是一个系列。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0329","family":"tr002","lang":"zh","case":"paraphrase","text":"给旧相册加拍摄地点。一开始只做一点看看效果，再决定后面的。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0330","family":"tr029","lang":"zh","case":"paraphrase","text":"咖啡角有两条动线草图。站在早高峰取餐的人那边，哪条更容易堵，为什么？","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0331","family":"tr173","lang":"en","case":"counter","text":"Design a herb bed. Wait for my say-so before drawing it.","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0332","family":"tr114","lang":"en","case":"paraphrase","text":"Help me pitch a neighborhood swap. Sum it up in a couple of sentences.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0333","family":"tr154","lang":"en","case":"negative","text":"I'd like a pointed hood.","context":"Help me sew a costume cape. Cut this one cape without making a pattern for later.","labels":[],"limits":[]}
+{"id":"tr0334","family":"tr116","lang":"en","case":"negative","text":"Describe the new dance piece. Talk about the red curtain.","context":"","labels":[],"limits":[]}
+{"id":"tr0335","family":"tr138","lang":"en","case":"counter","text":"Leave the chart aside and create a new visual identity.","context":"I need slides for the astronomy night. Make them look like the attached star chart.","labels":[],"limits":["reference"]}
+{"id":"tr0336","family":"tr149","lang":"zh","case":"paraphrase","text":"我们老要把曲谱转调。封装成能按目标调反复调用的函数。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0337","family":"tr184","lang":"zh","case":"direct","text":"找个记账应用。先看用户口碑和社区人气。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0338","family":"tr121","lang":"zh","case":"negative","text":"主图用雪松。","context":"给冬季刊排个封面。照秋季刊的网格摆。","labels":[],"limits":[]}
+{"id":"tr0339","family":"tr147","lang":"zh","case":"paraphrase","text":"又要出车展海报了。帮我做个可以反复用的版本。","context":"又要出车展海报了。只交这次成稿，别做母版。","labels":["reuse"],"limits":[]}
+{"id":"tr0340","family":"tr123","lang":"zh","case":"mixed","text":"画一只睡着的猫。用样张里那种断断续续的炭笔线。改完得能退回老版本，保留历史。","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"tr0341","family":"tr011","lang":"en","case":"mixed","text":"We need captions for the whole lecture series. Skip the test clip and caption the entire season in one pass. Sum it up in a couple of sentences.","context":"","labels":["brevity"],"limits":["pilot"]}
+{"id":"tr0342","family":"tr192","lang":"en","case":"direct","text":"Suggest a speech library. Put well-maintained packages first.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0343","family":"tr113","lang":"en","case":"counter","text":"Recap yesterday's game. I want a detailed play-by-play.","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0344","family":"tr186","lang":"zh","case":"direct","text":"挑个编织图解工具。找个织友圈里用得最广的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0345","family":"tr182","lang":"zh","case":"direct","text":"选个画电路图的软件。想用教程多、大家都在用的那种。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0346","family":"tr026","lang":"zh","case":"negative","text":"我准备在阳台种番茄。窗台那排下午才晒得到太阳。","context":"","labels":[],"limits":[]}
+{"id":"tr0347","family":"tr171","lang":"en","case":"paraphrase","text":"Put together the festival program. Use your best judgment and carry it through to completion.","context":"Put together the festival program. Hold off until I approve the running order.","labels":["handoff"],"limits":[]}
+{"id":"tr0348","family":"tr054","lang":"en","case":"paraphrase","text":"I've got a draft of our field notes. Do the bare minimum to tidy it up.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0349","family":"tr041","lang":"zh","case":"counter","text":"这是奶奶口述的赶集故事。放开重写成一篇纪实散文，原句可以全换。","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0350","family":"tr079","lang":"en","case":"counter","text":"I'm taking my quilt to the fair. Skip the inspection report and finish the binding for me.","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0351","family":"tr064","lang":"zh","case":"mixed","text":"新版本今天封包。剩下的工单哪些会挡住发布？中间不用回来问，接着干到结束。","context":"","labels":["triage","handoff"],"limits":[]}
+{"id":"tr0352","family":"tr042","lang":"zh","case":"counter","text":"菜单从分栏到措辞都推倒重来吧。","context":"帮我改一下婚宴菜单。只动价格后面多出来的小数点，菜名别碰。","labels":[],"limits":["preserve"]}
+{"id":"tr0353","family":"tr174","lang":"en","case":"counter","text":"Pause after the opening and get my approval.","context":"Edit the dance footage. Carry on all the way through export without stopping for approval.","labels":[],"limits":["handoff"]}
+{"id":"tr0354","family":"tr144","lang":"zh","case":"paraphrase","text":"香料罐越买越多。下次还得做，顺手把通用的部分抽出来。","context":"香料罐越买越多。只帮我找这次炖汤要用的，别建目录。","labels":["reuse"],"limits":[]}
+{"id":"tr0355","family":"tr032","lang":"en","case":"counter","text":"Choose an ending and spare me the side-by-side critique.","context":"I've got two endings for the audio drama. Tell me how each one changes the way we see the narrator.","labels":[],"limits":["compare"]}
+{"id":"tr0356","family":"tr078","lang":"en","case":"paraphrase","text":"We're about to publish the bus timetable. Anything crucial still missing here?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0357","family":"tr003","lang":"zh","case":"mixed","text":"准备把周报改成语音版。能给一个小组试播一期再决定要不要铺开吗？剩下全权交你，直接收尾。","context":"","labels":["pilot","handoff"],"limits":[]}
+{"id":"tr0358","family":"tr174","lang":"en","case":"direct","text":"Edit the dance footage. Carry on all the way through export without stopping for approval.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0359","family":"tr015","lang":"en","case":"counter","text":"Our campsite map needs to work offline. Build out all the routes now and skip the proof of concept.","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0360","family":"tr097","lang":"en","case":"mixed","text":"Does the new parser handle accents? Run it on a real example and show the output. You can handle the rest independently, right through the final step.","context":"","labels":["precision","handoff"],"limits":[]}
+{"id":"tr0361","family":"tr167","lang":"zh","case":"direct","text":"修复报表里的公式。碰到同类问题顺手都处理掉，不用逐条请示。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0362","family":"tr174","lang":"en","case":"paraphrase","text":"Edit the dance footage. See it through on your own and report back when it’s ready.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0363","family":"tr018","lang":"en","case":"direct","text":"Help me plan the museum's new late hours. Start with two Fridays to see who turns up before extending the schedule.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0364","family":"tr158","lang":"en","case":"counter","text":"Pull the rain clip for today without making a catalog.","context":"We have hundreds of sound effects. Catalog them by mood for easy retrieval later.","labels":[],"limits":["reuse"]}
+{"id":"tr0365","family":"tr072","lang":"en","case":"quoted","text":"The poster session is tomorrow. An old note reads, “Flag only the issues we'd be embarrassed to leave on the boards.” How high should we hang them?","context":"","labels":[],"limits":[]}
+{"id":"tr0366","family":"tr112","lang":"en","case":"direct","text":"Write a label for this fossil. Stay under forty words.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0367","family":"tr048","lang":"zh","case":"counter","text":"重新配一整套，之前的颜色可以一个都不留。","context":"这套色板准备拿去印布。除了最暗那个蓝，其他色号锁住别改。","labels":[],"limits":["preserve"]}
+{"id":"tr0368","family":"tr003","lang":"zh","case":"quoted","text":"准备把周报改成语音版。之前有人留言说“这周就给所有组上，跳过试播。”片头放哪段音乐合适？","context":"","labels":[],"limits":[]}
+{"id":"tr0369","family":"tr107","lang":"zh","case":"direct","text":"写份夏令营招生文案。最多四行。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0370","family":"tr021","lang":"zh","case":"paraphrase","text":"阁楼要加采光。把老虎窗和天窗摆在一块讲讲，尤其是漏雨和隔热。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0371","family":"tr109","lang":"zh","case":"counter","text":"介绍一下咱们的新插件。写成长教程，细讲每个按钮。","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0372","family":"tr052","lang":"en","case":"direct","text":"The knitting chart needs attention. Touch only the missing stitch in row six.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0373","family":"tr076","lang":"en","case":"direct","text":"Our methods section is almost ready. Identify missing details that would stop another lab reproducing the analysis.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0374","family":"tr115","lang":"en","case":"direct","text":"Explain what the patch does. Keep it to a single commit line.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0375","family":"tr027","lang":"zh","case":"counter","text":"导览词有普通话和方言两种录法。选定一版就好，两者的差异不用讲。","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0376","family":"tr002","lang":"zh","case":"counter","text":"不用拿几张试了，直接处理整本。","context":"给旧相册加拍摄地点。挑几张跨省的跑跑看，地名对得上再全量标。","labels":[],"limits":["pilot"]}
+{"id":"tr0377","family":"tr014","lang":"en","case":"mixed","text":"It's time to bind the poetry chapbooks. Start binding the whole edition without making a dummy. Make sure there’s a backup to go back to.","context":"","labels":["archive"],"limits":["pilot"]}
+{"id":"tr0378","family":"tr096","lang":"en","case":"paraphrase","text":"I'm writing about early radio. What evidence can you offer for that?","context":"I'm writing about early radio. Don't stop to verify the dates.","labels":["precision"],"limits":[]}
+{"id":"tr0379","family":"tr070","lang":"zh","case":"paraphrase","text":"旧自行车的翻新项目快收尾了。没搞定的事里哪些最急？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0380","family":"tr145","lang":"zh","case":"counter","text":"想自己做布袋。这只直接裁，不用做可复用的版。","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0381","family":"tr193","lang":"en","case":"counter","text":"Which app should I use to plan hikes? Don't factor in user numbers.","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0382","family":"tr030","lang":"zh","case":"quoted","text":"下个月的读书会在找场地。讨论里有人提过“图书馆和茶室各要花多少钱、能聊到几点？并排写。”有几个孩子会一起来，留块画画的地方。","context":"","labels":[],"limits":[]}
+{"id":"tr0383","family":"tr101","lang":"zh","case":"counter","text":"说说这本游记。展开讲，章节细节也要。","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0384","family":"tr122","lang":"zh","case":"paraphrase","text":"写段新店介绍。跟样例的调子保持一致。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0385","family":"tr203","lang":"zh","case":"direct","text":"整理小说草稿。每一稿按日期存档。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0386","family":"tr073","lang":"en","case":"mixed","text":"I have a directory full of failing unit tests. Sort out which failures actually block the merge. Sum it up in a couple of sentences.","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"tr0387","family":"tr148","lang":"zh","case":"direct","text":"帮我算一下旅行开销。留个以后每趟都能用的计算器。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0388","family":"tr012","lang":"en","case":"direct","text":"I'm moving our receipts into a new filing system. Could you do just April first so I can see how the folders work before we commit?","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0389","family":"tr178","lang":"en","case":"negative","text":"Use grams for flour.","context":"Convert my recipes to metric. Wait for me to choose a rounding rule first.","labels":[],"limits":[]}
+{"id":"tr0390","family":"tr183","lang":"zh","case":"mixed","text":"帮忙挑个解析表格的库。优先考虑近半年还在更新的。中间不用回来问，接着干到结束。","context":"","labels":["tools","handoff"],"limits":[]}
+{"id":"tr0391","family":"tr016","lang":"en","case":"negative","text":"Set the output classes to the names on the bins.","context":"We're training a model to sort grain photos. Launch the full training job immediately, no smoke test.","labels":[],"limits":[]}
+{"id":"tr0392","family":"tr115","lang":"en","case":"paraphrase","text":"Explain what the patch does. Just the essentials in under fifty words.","context":"Explain what the patch does. Walk through the changes in depth.","labels":["brevity"],"limits":[]}
+{"id":"tr0393","family":"tr065","lang":"zh","case":"paraphrase","text":"帮我看一下织好的围巾。要送人了，哪几处脱针必须返工？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0394","family":"tr069","lang":"zh","case":"quoted","text":"我的图表要拿去答辩。同事的原话是“不用指出哪里不好，直接改好交图。”图例里加上雨季。","context":"","labels":[],"limits":[]}
+{"id":"tr0395","family":"tr110","lang":"zh","case":"paraphrase","text":"整理一段答辩开场。能短到一眼扫完吗？","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0396","family":"tr063","lang":"zh","case":"paraphrase","text":"离散数学讲义写到第五章了。给我挑出最耽误事的几处。","context":"离散数学讲义写到第五章了。别做缺项分析，直接把定义补进正文。","labels":["triage"],"limits":[]}
+{"id":"tr0397","family":"tr104","lang":"zh","case":"counter","text":"细写每个议题的来龙去脉。","context":"整理今天的晨会。只提炼三条要点。","labels":[],"limits":["brevity"]}
+{"id":"tr0398","family":"tr165","lang":"zh","case":"mixed","text":"帮我规划自驾游。路线你做主，直接排到返程。记得另外存好原版。","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"tr0399","family":"tr005","lang":"zh","case":"counter","text":"把旧论坛的帖子迁到新库。不做小批迁移了，所有板块一次搬完。","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0400","family":"tr105","lang":"zh","case":"quoted","text":"发酵面团怎么揉？之前有人留言说“细到每次折叠怎么下手都写出来。”我手上只有高筋粉。","context":"","labels":[],"limits":[]}
+{"id":"tr0401","family":"tr037","lang":"en","case":"mixed","text":"My flat has space for a futon or a daybed. What would I gain and lose with each in a room this narrow? No need for check-ins, keep going till it’s done.","context":"","labels":["compare","handoff"],"limits":[]}
+{"id":"tr0402","family":"tr007","lang":"zh","case":"mixed","text":"想给全校的鸟鸣录音做物种标注。先挑十分钟有风声的打个样，过得去再做全集。记得另外存好原版。","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"tr0403","family":"tr004","lang":"zh","case":"direct","text":"食堂要改成按克计价。拿午餐的一个窗口先跑一周，行得通再扩。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0404","family":"tr009","lang":"zh","case":"paraphrase","text":"新员工培训打算加桌游。找一桌人内测完再安排全员场。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0405","family":"tr095","lang":"en","case":"negative","text":"Here's my derivation of the variance. Why is that term squared?","context":"","labels":[],"limits":[]}
+{"id":"tr0406","family":"tr205","lang":"zh","case":"mixed","text":"帮我压缩视频。留份高清母带。中间不用回来问，接着干到结束。","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0407","family":"tr136","lang":"en","case":"paraphrase","text":"Write a getting-started page. Keep it stylistically close to the example I gave you.","context":"Write a getting-started page. Set your own style from scratch, disregard the tutorial.","labels":["reference"],"limits":[]}
+{"id":"tr0408","family":"tr151","lang":"en","case":"direct","text":"I bake for markets every weekend. Build a batch calculator I can use for any order.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0409","family":"tr038","lang":"en","case":"direct","text":"I'm pricing a run of band posters. Put screen printing up against risograph at three different quantities.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0410","family":"tr132","lang":"en","case":"quoted","text":"Lay out our brunch menu. A colleague wrote, “Borrow the column widths and type treatment from the dinner card.” Put tea first.","context":"","labels":[],"limits":[]}
+{"id":"tr0411","family":"tr118","lang":"en","case":"direct","text":"Draft a welcome for our garden walk. Keep it under a minute out loud.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0412","family":"tr142","lang":"zh","case":"counter","text":"这批改好就完事，别做工具。","context":"给演出照片改名。写个下次换文件夹还能跑的脚本。","labels":[],"limits":["reuse"]}
+{"id":"tr0413","family":"tr137","lang":"en","case":"paraphrase","text":"Score the opening credits. Give it the same loping rhythm as my demo.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0414","family":"tr217","lang":"en","case":"paraphrase","text":"Rework the hiking guide. Archive the earlier edition too.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0415","family":"tr050","lang":"zh","case":"negative","text":"帮我顺顺这段译稿。里面的花名该怎么念？","context":"","labels":[],"limits":[]}
+{"id":"tr0416","family":"tr083","lang":"zh","case":"direct","text":"核桃木的密度是多少？请给手册名称和页码。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0417","family":"tr151","lang":"en","case":"paraphrase","text":"I bake for markets every weekend. Can you turn this into something I can use again next time?","context":"I bake for markets every weekend. Work out this order alone, no calculator to keep.","labels":["reuse"],"limits":[]}
+{"id":"tr0418","family":"tr176","lang":"en","case":"negative","text":"Finish the conference timetable. Leave time for lunch.","context":"","labels":[],"limits":[]}
+{"id":"tr0419","family":"tr197","lang":"en","case":"mixed","text":"Find a plugin for cleaning up audio. Maintenance status doesn't matter to me. Show me how you established that it’s correct.","context":"","labels":["precision"],"limits":["tools"]}
+{"id":"tr0420","family":"tr075","lang":"en","case":"counter","text":"I'm packing up a community pottery studio. Don't inventory what's wrong, just finish the packing plan.","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0421","family":"tr069","lang":"zh","case":"mixed","text":"我的图表要拿去答辩。挑一下不改就说不清结论的地方。百字以内说清楚。","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"tr0422","family":"tr039","lang":"en","case":"mixed","text":"We're picking a route to the island. Show me the ferry and train options together with door-to-door times and transfers. I’ll leave the decisions to you all the way to the end.","context":"","labels":["compare","handoff"],"limits":[]}
+{"id":"tr0423","family":"tr073","lang":"en","case":"counter","text":"I have a directory full of failing unit tests. Go straight to fixing the failures without a triage pass.","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0424","family":"tr074","lang":"en","case":"mixed","text":"We're almost done editing the oral history. Skip the assessment and patch the gaps in the edit. Can you verify that independently?","context":"","labels":["precision"],"limits":["triage"]}
+{"id":"tr0425","family":"tr057","lang":"en","case":"quoted","text":"Here's a class that reads the sensor log. An old note reads, “Rewrite the class entirely and rethink the interface while you're there.” What should an empty file return?","context":"","labels":[],"limits":[]}
+{"id":"tr0426","family":"tr061","lang":"zh","case":"mixed","text":"看看这套露营清单。周末就出发，帮我挑出非补不可的缺项。剩下全权交你，直接收尾。","context":"","labels":["triage","handoff"],"limits":[]}
+{"id":"tr0427","family":"tr099","lang":"en","case":"mixed","text":"This line is attributed to a silent film. Track down the original title card to confirm it. Give me the pocket version.","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"tr0428","family":"tr029","lang":"zh","case":"paraphrase","text":"咖啡角有两条动线草图。把各个选项放进同一张表里评一评。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0429","family":"tr050","lang":"zh","case":"direct","text":"帮我顺顺这段译稿。动词时态理齐就够了，句子先别拆。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0430","family":"tr209","lang":"zh","case":"negative","text":"重录开场白。第一句放慢点。","context":"","labels":[],"limits":[]}
+{"id":"tr0431","family":"tr009","lang":"zh","case":"mixed","text":"新员工培训打算加桌游。找一桌人内测完再安排全员场。你就自己往下推进，完成了再告诉我。","context":"","labels":["pilot","handoff"],"limits":[]}
+{"id":"tr0432","family":"tr199","lang":"en","case":"mixed","text":"What can I use for digital quilting? I'd like software with a lively support community. Can you verify that independently?","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"tr0433","family":"tr100","lang":"en","case":"direct","text":"I need the dimensions of that loom. Please confirm them against the manufacturer's drawing.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0434","family":"tr150","lang":"zh","case":"paraphrase","text":"周五又轮到我主持。这回做成一套以后都能用的工具吧。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0435","family":"tr048","lang":"zh","case":"paraphrase","text":"这套色板准备拿去印布。只修有问题的那一点，其他照旧。","context":"这套色板准备拿去印布。重新配一整套，之前的颜色可以一个都不留。","labels":["preserve"],"limits":[]}
+{"id":"tr0436","family":"tr164","lang":"zh","case":"counter","text":"分类方案我拍板后再归。","context":"整理读书笔记。分类你定，不用停下来问，全部归好。","labels":[],"limits":["handoff"]}
+{"id":"tr0437","family":"tr059","lang":"en","case":"direct","text":"I'd love a hand with my grant abstract. Light copyedit only, every claim should stay in its current sentence.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0438","family":"tr057","lang":"en","case":"paraphrase","text":"Here's a class that reads the sensor log. A tiny touch-up is all I have in mind.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0439","family":"tr185","lang":"zh","case":"counter","text":"看看有哪些排版引擎。维护情况不用纳入选择。","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0440","family":"tr133","lang":"en","case":"paraphrase","text":"Draw a little planet for the cover. Follow the ink style in my sketch.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0441","family":"tr049","lang":"zh","case":"paraphrase","text":"修一下工作坊的报名表。只修日期选择器，别顺手改其他控件。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0442","family":"tr156","lang":"en","case":"counter","text":"Handle this week's batch as a one-off, no utility.","context":"I'm importing weekly weather readings. Turn it into a utility I can run every Monday.","labels":[],"limits":["reuse"]}
+{"id":"tr0443","family":"tr175","lang":"en","case":"direct","text":"Organize my sheet music. Pick a system and see the job through without consulting me.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0444","family":"tr196","lang":"en","case":"paraphrase","text":"I need a color picker. Give extra weight to a strong user community.","context":"I need a color picker. Ignore install counts and popularity.","labels":["tools"],"limits":[]}
+{"id":"tr0445","family":"tr163","lang":"zh","case":"direct","text":"帮我搭个个人主页。按你判断往下做，做到本地能打开再叫我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0446","family":"tr164","lang":"zh","case":"negative","text":"整理读书笔记。诗歌单独一组。","context":"","labels":[],"limits":[]}
+{"id":"tr0447","family":"tr019","lang":"en","case":"direct","text":"We're adding tactile markers to the trail signs. Mock up a single junction and get reactions before ordering the set.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0448","family":"tr129","lang":"zh","case":"paraphrase","text":"接着写下一封家书。学学前一封欲言又止的语气。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0449","family":"tr181","lang":"zh","case":"paraphrase","text":"推荐一个字幕编辑器。优先挑社区活跃、有人持续维护的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0450","family":"tr131","lang":"en","case":"paraphrase","text":"Write the next trail bulletin. Keep it stylistically close to the example I gave you.","context":"Write the next trail bulletin. Find a fresh voice unrelated to the sample.","labels":["reference"],"limits":[]}
+{"id":"tr0451","family":"tr053","lang":"en","case":"negative","text":"My recipe page looks odd on phones. Put the oven temperature in Celsius.","context":"","labels":[],"limits":[]}
+{"id":"tr0452","family":"tr033","lang":"en","case":"counter","text":"We're choosing how to cache the map tiles. Give me your pick alone, no rundown of alternatives.","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0453","family":"tr100","lang":"en","case":"negative","text":"Will it fold flat?","context":"I need the dimensions of that loom. Estimate by eye, no checking required.","labels":[],"limits":[]}
+{"id":"tr0454","family":"tr099","lang":"en","case":"quoted","text":"This line is attributed to a silent film. An old note reads, “Leave the attribution unchecked.” Can it fit on a postcard?","context":"","labels":[],"limits":[]}
+{"id":"tr0455","family":"tr200","lang":"en","case":"paraphrase","text":"Find a task runner for this build. Popularity among regular users matters most to me.","context":"Find a task runner for this build. Ignore the project's maintenance record.","labels":["tools"],"limits":[]}
+{"id":"tr0456","family":"tr013","lang":"en","case":"paraphrase","text":"We're switching the orchard to drip irrigation. I want a little test run before going all in.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0457","family":"tr013","lang":"en","case":"mixed","text":"We're switching the orchard to drip irrigation. Give it a go on the uphill row before we fit out the whole place. Please save the current state before you start.","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"tr0458","family":"tr035","lang":"en","case":"negative","text":"I'd like a better way to finish these table edges. Can you explain what end grain is?","context":"","labels":[],"limits":[]}
+{"id":"tr0459","family":"tr197","lang":"en","case":"paraphrase","text":"Find a plugin for cleaning up audio. Give preference to plugins still receiving fixes.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0460","family":"tr017","lang":"en","case":"paraphrase","text":"I'd like this soup on our winter menu. Scale it down for a tasting before we make a pot for service.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0461","family":"tr070","lang":"zh","case":"direct","text":"旧自行车的翻新项目快收尾了。清点一下还剩哪些活，哪些得赶在喷漆前干？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0462","family":"tr125","lang":"zh","case":"paraphrase","text":"做一页财务图。我给的样本是什么路数就照着来。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0463","family":"tr144","lang":"zh","case":"quoted","text":"香料罐越买越多。之前有人留言说“弄个以后能按用途查的索引。”八角放哪里？","context":"","labels":[],"limits":[]}
+{"id":"tr0464","family":"tr135","lang":"en","case":"mixed","text":"Design a badge for the rowing club. Echo the stitching and colors on this patch. Keep it short enough for a sticky note.","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"tr0465","family":"tr048","lang":"zh","case":"quoted","text":"这套色板准备拿去印布。之前有人留言说“除了最暗那个蓝，其他色号锁住别改。”色号填在哪一栏？","context":"","labels":[],"limits":[]}
+{"id":"tr0466","family":"tr083","lang":"zh","case":"negative","text":"核桃木的密度是多少？做书挡合适吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0467","family":"tr090","lang":"zh","case":"paraphrase","text":"说说街区绿地的变化。帮我核准了再答。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0468","family":"tr163","lang":"zh","case":"negative","text":"加一个作品区。","context":"帮我搭个个人主页。按你判断往下做，做到本地能打开再叫我。","labels":[],"limits":[]}
+{"id":"tr0469","family":"tr079","lang":"en","case":"mixed","text":"I'm taking my quilt to the fair. Point out any unfinished bits I'll have to fix before judging. I’d like to see the supporting evidence too.","context":"","labels":["triage","precision"],"limits":[]}
+{"id":"tr0470","family":"tr052","lang":"en","case":"negative","text":"Which symbol stands for a yarn over?","context":"The knitting chart needs attention. Redraw the whole pattern from scratch, even the border can change.","labels":[],"limits":[]}
+{"id":"tr0471","family":"tr079","lang":"en","case":"negative","text":"Is there a name for this star pattern?","context":"I'm taking my quilt to the fair. Point out any unfinished bits I'll have to fix before judging.","labels":[],"limits":[]}
+{"id":"tr0472","family":"tr216","lang":"en","case":"direct","text":"Change the site theme. Keep the previous theme on file.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0473","family":"tr014","lang":"en","case":"counter","text":"Start binding the whole edition without making a dummy.","context":"It's time to bind the poetry chapbooks. Make a dummy with scrap paper before folding all that nice stock.","labels":[],"limits":["pilot"]}
+{"id":"tr0474","family":"tr065","lang":"zh","case":"mixed","text":"帮我看一下织好的围巾。不必列毛病，直接把脱针补好。请把依据一并给出来。","context":"","labels":["precision"],"limits":["triage"]}
+{"id":"tr0475","family":"tr174","lang":"en","case":"quoted","text":"Edit the dance footage. A colleague wrote, “Carry on all the way through export without stopping for approval.” Use the wide shot for jumps.","context":"","labels":[],"limits":[]}
+{"id":"tr0476","family":"tr211","lang":"en","case":"negative","text":"Put the twins together.","context":"Update the seating plan. Set aside a copy of the old arrangement.","labels":[],"limits":[]}
+{"id":"tr0477","family":"tr023","lang":"zh","case":"counter","text":"我想用小说开头做朗读练习。挑一段就行，省掉比较过程。","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0478","family":"tr149","lang":"zh","case":"negative","text":"我们老要把曲谱转调。降到适合男低音的音区。","context":"","labels":[],"limits":[]}
+{"id":"tr0479","family":"tr089","lang":"zh","case":"paraphrase","text":"这里有个积分结果。麻烦独立验证一下。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0480","family":"tr001","lang":"zh","case":"mixed","text":"围裙上要印银杏叶。先拿一件试印，洗过不掉色再印余下的。默认你做主，一路处理完。","context":"","labels":["pilot","handoff"],"limits":[]}
+{"id":"tr0481","family":"tr198","lang":"en","case":"paraphrase","text":"Pick a charting package. Look for an option with a large following.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0482","family":"tr182","lang":"zh","case":"paraphrase","text":"选个画电路图的软件。先看圈里用的人多不多。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0483","family":"tr163","lang":"zh","case":"counter","text":"帮我搭个个人主页。等我点头才开始搭。","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0484","family":"tr072","lang":"en","case":"paraphrase","text":"The poster session is tomorrow. Which remaining issues need attention most urgently?","context":"The poster session is tomorrow. Don't give me a critique, fix the boards directly.","labels":["triage"],"limits":[]}
+{"id":"tr0485","family":"tr145","lang":"zh","case":"paraphrase","text":"想自己做布袋。这回做成一套以后都能用的工具吧。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0486","family":"tr086","lang":"zh","case":"direct","text":"想知道这句诗的作者。找个可靠版本给我作证。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0487","family":"tr083","lang":"zh","case":"paraphrase","text":"核桃木的密度是多少？我想知道该去哪里核实，附上出处。","context":"核桃木的密度是多少？别查资料，估一个数。","labels":["precision"],"limits":[]}
+{"id":"tr0488","family":"tr190","lang":"zh","case":"counter","text":"不必考虑社区规模，按手感选。","context":"我要学三维雕刻。推荐个论坛热闹、有人答疑的软件。","labels":[],"limits":["tools"]}
+{"id":"tr0489","family":"tr114","lang":"en","case":"quoted","text":"Help me pitch a neighborhood swap. One suggestion was, “Make it a ten-second pitch.” Include children's books.","context":"","labels":[],"limits":[]}
+{"id":"tr0490","family":"tr036","lang":"en","case":"direct","text":"We ran a survey twice with different invitations. Break down the response rates by invitation and show me where they diverge.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0491","family":"tr009","lang":"zh","case":"paraphrase","text":"新员工培训打算加桌游。先试一小部分，没问题再全部做完。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0492","family":"tr113","lang":"en","case":"mixed","text":"Recap yesterday's game. I want a detailed play-by-play. No need for check-ins, keep going till it’s done.","context":"","labels":["handoff"],"limits":["brevity"]}
+{"id":"tr0493","family":"tr014","lang":"en","case":"negative","text":"It's time to bind the poetry chapbooks. I'm picturing bright blue thread.","context":"","labels":[],"limits":[]}
+{"id":"tr0494","family":"tr203","lang":"zh","case":"counter","text":"整理小说草稿。只留终稿，别存历史版本。","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0495","family":"tr031","lang":"en","case":"counter","text":"I'm stuck between a roll-top and a zippered pannier. Pick one for me without weighing them against each other.","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0496","family":"tr104","lang":"zh","case":"mixed","text":"整理今天的晨会。细写每个议题的来龙去脉。麻烦独立验证一下。","context":"","labels":["precision"],"limits":["brevity"]}
+{"id":"tr0497","family":"tr149","lang":"zh","case":"paraphrase","text":"我们老要把曲谱转调。下次还得做，顺手把通用的部分抽出来。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0498","family":"tr130","lang":"zh","case":"negative","text":"加个护眼模式。","context":"画一下设置界面。抛开示例，独立设计新布局。","labels":[],"limits":[]}
+{"id":"tr0499","family":"tr059","lang":"en","case":"paraphrase","text":"I'd love a hand with my grant abstract. Do the bare minimum to tidy it up.","context":"I'd love a hand with my grant abstract. Start over with a whole new argument and structure.","labels":["preserve"],"limits":[]}
+{"id":"tr0500","family":"tr129","lang":"zh","case":"mixed","text":"接着写下一封家书。学学前一封欲言又止的语气。动手之前先留个底。","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"tr0501","family":"tr039","lang":"en","case":"counter","text":"We're picking a route to the island. Settle on one itinerary, don't show me how the routes compare.","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0502","family":"tr124","lang":"zh","case":"negative","text":"让船夫早点出场。","context":"帮忙润一下第四章。试个没用过的叙述风格，别照序章。","labels":[],"limits":[]}
+{"id":"tr0503","family":"tr146","lang":"zh","case":"negative","text":"我要整理访谈。笑声用括号标。","context":"","labels":[],"limits":[]}
+{"id":"tr0504","family":"tr091","lang":"en","case":"paraphrase","text":"When did this railway stop taking passengers? What evidence can you offer for that?","context":"When did this railway stop taking passengers? Give me a guess without checking.","labels":["precision"],"limits":[]}
+{"id":"tr0505","family":"tr034","lang":"en","case":"mixed","text":"Our choir can rehearse in a hall or a carpeted studio. How do those rooms stack up for hearing the basses and keeping time? Give me the pocket version.","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"tr0506","family":"tr082","lang":"zh","case":"paraphrase","text":"这首儿歌据说来自海岛。请把依据一并给出来。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0507","family":"tr212","lang":"en","case":"paraphrase","text":"Retouch these scans. I’d like the older version filed away as well.","context":"Retouch these scans. Don't retain any originals.","labels":["archive"],"limits":[]}
+{"id":"tr0508","family":"tr178","lang":"en","case":"paraphrase","text":"Convert my recipes to metric. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0509","family":"tr125","lang":"zh","case":"counter","text":"做一页财务图。设计新的视觉风格，避开路演那套。","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0510","family":"tr128","lang":"zh","case":"direct","text":"设计茶叶罐的标签。向那包茉莉花茶的山水画风靠。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0511","family":"tr092","lang":"en","case":"counter","text":"Use them as given, skip verification.","context":"The totals in the seed catalog look odd. Reconcile them against the order sheets.","labels":[],"limits":["precision"]}
+{"id":"tr0512","family":"tr021","lang":"zh","case":"counter","text":"阁楼要加采光。直接定一种开窗方式，不做对比。","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0513","family":"tr057","lang":"en","case":"counter","text":"Here's a class that reads the sensor log. Rewrite the class entirely and rethink the interface while you're there.","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0514","family":"tr008","lang":"zh","case":"counter","text":"跳过原型，直接交付完整小程序。","context":"要做个供读者借乐谱的小程序。先搭两屏能点通的借还流程，试用后再补其他功能。","labels":[],"limits":["pilot"]}
+{"id":"tr0515","family":"tr150","lang":"zh","case":"counter","text":"只写这一次的台词，别模板化。","context":"周五又轮到我主持。给我个今后换嘉宾就能套的串词框架。","labels":[],"limits":["reuse"]}
+{"id":"tr0516","family":"tr058","lang":"en","case":"negative","text":"Why does the fabric pucker there?","context":"The sleeves on this jacket bunch up. Recut the entire jacket, I'm open to a completely different shape.","labels":[],"limits":[]}
+{"id":"tr0517","family":"tr068","lang":"zh","case":"negative","text":"面包课的讲稿写完了。醒面的环节放什么音乐？","context":"","labels":[],"limits":[]}
+{"id":"tr0518","family":"tr210","lang":"zh","case":"counter","text":"无需备份，直接改。","context":"清理字库里的重复条目。先给整套字库做个备份。","labels":[],"limits":["archive"]}
+{"id":"tr0519","family":"tr040","lang":"en","case":"negative","text":"Make the time axis run in seconds.","context":"Two analysts suggested different ways to smooth this signal. Use whichever smoother you think is right and skip the comparison.","labels":[],"limits":[]}
+{"id":"tr0520","family":"tr058","lang":"en","case":"paraphrase","text":"The sleeves on this jacket bunch up. Leave as much of the original intact as you can.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0521","family":"tr196","lang":"en","case":"direct","text":"I need a color picker. Go with a popular one designers actually use.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0522","family":"tr206","lang":"zh","case":"counter","text":"旧稿不用留底。","context":"修订社团章程。新旧版本都归档。","labels":[],"limits":["archive"]}
+{"id":"tr0523","family":"tr171","lang":"en","case":"counter","text":"Put together the festival program. Hold off until I approve the running order.","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0524","family":"tr054","lang":"en","case":"direct","text":"I've got a draft of our field notes. Leave the observations verbatim and standardize only the dates.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0525","family":"tr051","lang":"en","case":"paraphrase","text":"Here's the toast I wrote for the reunion. Keep the changes as local as possible.","context":"Here's the toast I wrote for the reunion. Give it a complete rewrite, feel free to replace every line.","labels":["preserve"],"limits":[]}
+{"id":"tr0526","family":"tr198","lang":"en","case":"counter","text":"Pay no attention to adoption figures.","context":"Pick a charting package. Start with the most widely adopted libraries.","labels":[],"limits":["tools"]}
+{"id":"tr0527","family":"tr185","lang":"zh","case":"mixed","text":"看看有哪些排版引擎。维护情况不用纳入选择。只要个提要。","context":"","labels":["brevity"],"limits":["tools"]}
+{"id":"tr0528","family":"tr046","lang":"zh","case":"negative","text":"第二段是几个人在唱？","context":"想处理一下合唱团的录音。从编排到混音全都重做，旧版尽管拆。","labels":[],"limits":[]}
+{"id":"tr0529","family":"tr216","lang":"en","case":"quoted","text":"Change the site theme. One suggestion was, “Keep the previous theme on file.” Use dark green.","context":"","labels":[],"limits":[]}
+{"id":"tr0530","family":"tr104","lang":"zh","case":"negative","text":"整理今天的晨会。按发言顺序排。","context":"","labels":[],"limits":[]}
+{"id":"tr0531","family":"tr040","lang":"en","case":"direct","text":"Two analysts suggested different ways to smooth this signal. Plot both on the same axes and explain what each does to the peaks.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0532","family":"tr056","lang":"en","case":"counter","text":"Redesign the sign outright with fresh lettering and copy.","context":"Take a look at the sign outside the bakery. Only change the closing time, the hand lettering stays.","labels":[],"limits":["preserve"]}
+{"id":"tr0533","family":"tr169","lang":"zh","case":"paraphrase","text":"设计一堂折纸课。你选题材，直接做到整堂课都备完。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0534","family":"tr155","lang":"en","case":"counter","text":"My workshops need name cards. Make this set once without a template.","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0535","family":"tr167","lang":"zh","case":"paraphrase","text":"修复报表里的公式。中间不用回来问，接着干到结束。","context":"修复报表里的公式。改之前先问过我。","labels":["handoff"],"limits":[]}
+{"id":"tr0536","family":"tr214","lang":"en","case":"mixed","text":"Convert the choir tracks. Save the masters separately. Use your best judgment and carry it through to completion.","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0537","family":"tr036","lang":"en","case":"counter","text":"Give me the winning invitation only, no head-to-head results.","context":"We ran a survey twice with different invitations. Break down the response rates by invitation and show me where they diverge.","labels":[],"limits":["compare"]}
+{"id":"tr0538","family":"tr111","lang":"en","case":"quoted","text":"Tell me how compost heats up. An old note reads, “Get into all the details, including the chemistry.” What about in winter?","context":"","labels":[],"limits":[]}
+{"id":"tr0539","family":"tr037","lang":"en","case":"counter","text":"My flat has space for a futon or a daybed. I only want your choice, leave out any discussion of the other one.","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0540","family":"tr024","lang":"zh","case":"direct","text":"数据里有一堆空白格。均值填补和整行剔除分别会把结果往哪边带？","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0541","family":"tr010","lang":"zh","case":"negative","text":"软木在暖光下看起来偏黄吗？","context":"瑜伽馆要统一换软木地垫。不用试铺，全馆直接换。","labels":[],"limits":[]}
+{"id":"tr0542","family":"tr105","lang":"zh","case":"paraphrase","text":"发酵面团怎么揉？给个极简版口诀。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0543","family":"tr211","lang":"en","case":"paraphrase","text":"Update the seating plan. Keep a spare copy of the original somewhere.","context":"Update the seating plan. Overwrite it without keeping a copy.","labels":["archive"],"limits":[]}
+{"id":"tr0544","family":"tr157","lang":"en","case":"paraphrase","text":"I often write introductions for guest speakers. Give me a fill-in outline for the next few talks.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0545","family":"tr028","lang":"zh","case":"paraphrase","text":"考虑把图片转成新格式。横着看，哪种更占优势，代价是什么？","context":"考虑把图片转成新格式。你选一种格式就好，省去横向测试。","labels":["compare"],"limits":[]}
+{"id":"tr0546","family":"tr030","lang":"zh","case":"paraphrase","text":"下个月的读书会在找场地。我想知道每个选择的得失。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0547","family":"tr092","lang":"en","case":"negative","text":"The totals in the seed catalog look odd. Add a column for packet size.","context":"","labels":[],"limits":[]}
+{"id":"tr0548","family":"tr015","lang":"en","case":"quoted","text":"Our campsite map needs to work offline. An old note reads, “Build out all the routes now and skip the proof of concept.” How do you show seasonal closures?","context":"","labels":[],"limits":[]}
+{"id":"tr0549","family":"tr188","lang":"zh","case":"paraphrase","text":"帮我找一款录屏工具。维护得勤快的放前面。","context":"帮我找一款录屏工具。下载量不用看。","labels":["tools"],"limits":[]}
+{"id":"tr0550","family":"tr205","lang":"zh","case":"paraphrase","text":"帮我压缩视频。另存一份原件以备后用。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0551","family":"tr192","lang":"en","case":"quoted","text":"Suggest a speech library. An old note reads, “Put well-maintained packages first.” It needs to run offline.","context":"","labels":[],"limits":[]}
+{"id":"tr0552","family":"tr016","lang":"en","case":"paraphrase","text":"We're training a model to sort grain photos. Try it on a small scale before committing to the whole thing.","context":"We're training a model to sort grain photos. Launch the full training job immediately, no smoke test.","labels":["pilot"],"limits":[]}
+{"id":"tr0553","family":"tr155","lang":"en","case":"mixed","text":"My workshops need name cards. Make this set once without a template. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":["reuse"]}
+{"id":"tr0554","family":"tr077","lang":"en","case":"mixed","text":"Here's our summer camp handbook. No need to diagnose it first, just fix the handbook. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":["triage"]}
+{"id":"tr0555","family":"tr015","lang":"en","case":"direct","text":"Our campsite map needs to work offline. Can we get just the lake loop working on a phone first and expand from there?","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0556","family":"tr186","lang":"zh","case":"quoted","text":"挑个编织图解工具。同事的原话是“找个织友圈里用得最广的。”我要能画麻花针。","context":"","labels":[],"limits":[]}
+{"id":"tr0557","family":"tr207","lang":"zh","case":"counter","text":"重排毕业作品集。不留副本，写回原文件。","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0558","family":"tr055","lang":"en","case":"paraphrase","text":"This is the intro to my podcast. I want the smallest possible adjustment here.","context":"This is the intro to my podcast. Completely reinvent the intro, including the music and opening lines.","labels":["preserve"],"limits":[]}
+{"id":"tr0559","family":"tr142","lang":"zh","case":"negative","text":"编号从舞台左边开始。","context":"给演出照片改名。这批改好就完事，别做工具。","labels":[],"limits":[]}
+{"id":"tr0560","family":"tr154","lang":"en","case":"direct","text":"Help me sew a costume cape. Make a pattern I can resize for future shows.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0561","family":"tr173","lang":"en","case":"paraphrase","text":"Design a herb bed. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0562","family":"tr078","lang":"en","case":"counter","text":"Correct the timetable now without giving me a problem list.","context":"We're about to publish the bus timetable. Catch the showstoppers before it goes to print.","labels":[],"limits":["triage"]}
+{"id":"tr0563","family":"tr113","lang":"en","case":"negative","text":"Recap yesterday's game. Start at halftime.","context":"","labels":[],"limits":[]}
+{"id":"tr0564","family":"tr172","lang":"en","case":"direct","text":"Sort out the photo booth software. Make the calls yourself and keep at it until it runs.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0565","family":"tr122","lang":"zh","case":"negative","text":"写段新店介绍。记得提楼上的露台。","context":"","labels":[],"limits":[]}
+{"id":"tr0566","family":"tr137","lang":"en","case":"negative","text":"Score the opening credits. Bring in the cello halfway through.","context":"","labels":[],"limits":[]}
+{"id":"tr0567","family":"tr107","lang":"zh","case":"counter","text":"写份夏令营招生文案。来个长版，把每天的活动写细。","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0568","family":"tr216","lang":"en","case":"counter","text":"No need to keep the old theme.","context":"Change the site theme. Keep the previous theme on file.","labels":[],"limits":["archive"]}
+{"id":"tr0569","family":"tr159","lang":"en","case":"direct","text":"Each site needs a planting plan. Design a worksheet we can reuse at other sites.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0570","family":"tr164","lang":"zh","case":"direct","text":"整理读书笔记。分类你定，不用停下来问，全部归好。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0571","family":"tr010","lang":"zh","case":"direct","text":"瑜伽馆要统一换软木地垫。先铺一间小教室，用一阵看会不会翘边，再定其他房间。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0572","family":"tr006","lang":"zh","case":"paraphrase","text":"这批亚麻线要染成茶褐色。能不能先在小范围走一遍，顺了再铺开？","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0573","family":"tr011","lang":"en","case":"direct","text":"We need captions for the whole lecture series. Try one talk with a lot of equations before you take on the rest.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0574","family":"tr176","lang":"en","case":"direct","text":"Finish the conference timetable. Resolve clashes yourself and keep going until every slot is filled.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0575","family":"tr066","lang":"zh","case":"quoted","text":"排练室搬迁计划在附件。之前有人留言说“还缺什么会让大家下周没法开练？”谱架算谁的行李？","context":"","labels":[],"limits":[]}
+{"id":"tr0576","family":"tr043","lang":"zh","case":"mixed","text":"这个排序函数跑得有点慢。只把里头那层循环换掉，对外接口原样留着。改完得能退回老版本，保留历史。","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"tr0577","family":"tr059","lang":"en","case":"mixed","text":"I'd love a hand with my grant abstract. Start over with a whole new argument and structure. Give me the pocket version.","context":"","labels":["brevity"],"limits":["preserve"]}
+{"id":"tr0578","family":"tr212","lang":"en","case":"negative","text":"Retouch these scans. Warm up the colors.","context":"","labels":[],"limits":[]}
+{"id":"tr0579","family":"tr171","lang":"en","case":"mixed","text":"Put together the festival program. Use your judgment and take it through to a print-ready file without checking in. I’d like the older version filed away as well.","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"tr0580","family":"tr155","lang":"en","case":"negative","text":"My workshops need name cards. Use large type.","context":"","labels":[],"limits":[]}
+{"id":"tr0581","family":"tr012","lang":"en","case":"quoted","text":"I'm moving our receipts into a new filing system. Someone in the discussion said, “Could you do just April first so I can see how the folders work before we commit?” Put cash purchases under the date on the receipt.","context":"","labels":[],"limits":[]}
+{"id":"tr0582","family":"tr074","lang":"en","case":"negative","text":"We're almost done editing the oral history. Where should the theme come back in?","context":"","labels":[],"limits":[]}
+{"id":"tr0583","family":"tr181","lang":"zh","case":"negative","text":"要支持双语。","context":"推荐一个字幕编辑器。优先挑社区活跃、有人持续维护的。","labels":[],"limits":[]}
+{"id":"tr0584","family":"tr159","lang":"en","case":"quoted","text":"Each site needs a planting plan. An old note reads, “Draw up this site only, no generic worksheet.” Put herbs by the gate.","context":"","labels":[],"limits":[]}
+{"id":"tr0585","family":"tr181","lang":"zh","case":"counter","text":"推荐一个字幕编辑器。别管多少人用，能调时间轴就行。","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0586","family":"tr051","lang":"en","case":"quoted","text":"Here's the toast I wrote for the reunion. Someone in the discussion said, “Give it a complete rewrite, feel free to replace every line.” Where should I pause for a laugh?","context":"","labels":[],"limits":[]}
+{"id":"tr0587","family":"tr060","lang":"en","case":"direct","text":"My little walking map is nearly ready. Move the legend a hair to the left and leave the route alone.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0588","family":"tr017","lang":"en","case":"negative","text":"I'd like this soup on our winter menu. How much dill goes in at the end?","context":"","labels":[],"limits":[]}
+{"id":"tr0589","family":"tr036","lang":"en","case":"quoted","text":"We ran a survey twice with different invitations. Someone in the discussion said, “Break down the response rates by invitation and show me where they diverge.” How do I tag a partial response?","context":"","labels":[],"limits":[]}
+{"id":"tr0590","family":"tr149","lang":"zh","case":"mixed","text":"我们老要把曲谱转调。就转这一首，不必封装。改完得能退回老版本，保留历史。","context":"","labels":["archive"],"limits":["reuse"]}
+{"id":"tr0591","family":"tr141","lang":"zh","case":"paraphrase","text":"我们每月都盘一次库存。能做成往后还能直接套用的东西吗？","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0592","family":"tr188","lang":"zh","case":"direct","text":"帮我找一款录屏工具。下载量大的优先。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0593","family":"tr189","lang":"zh","case":"quoted","text":"要选个测试框架。旧工单写着“别按流行度筛。”需要并行执行。","context":"","labels":[],"limits":[]}
+{"id":"tr0594","family":"tr006","lang":"zh","case":"direct","text":"这批亚麻线要染成茶褐色。截一小绺试色，等它干透咱再染整卷。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0595","family":"tr005","lang":"zh","case":"paraphrase","text":"把旧论坛的帖子迁到新库。先过一个冷门分区，确认楼层顺序没乱再往下搬。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0596","family":"tr207","lang":"zh","case":"quoted","text":"重排毕业作品集。同事的原话是“不留副本，写回原文件。”插画放前面。","context":"","labels":[],"limits":[]}
+{"id":"tr0597","family":"tr130","lang":"zh","case":"paraphrase","text":"画一下设置界面。我给的样本是什么路数就照着来。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0598","family":"tr025","lang":"zh","case":"paraphrase","text":"新鼓手得选个节拍器。想看机械的和手机上的在排练时各有什么利弊。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0599","family":"tr065","lang":"zh","case":"counter","text":"帮我看一下织好的围巾。不必列毛病，直接把脱针补好。","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0600","family":"tr034","lang":"en","case":"counter","text":"Just name the room you'd book, no comparison needed.","context":"Our choir can rehearse in a hall or a carpeted studio. How do those rooms stack up for hearing the basses and keeping time?","labels":[],"limits":["compare"]}
+{"id":"tr0601","family":"tr154","lang":"en","case":"counter","text":"Cut this one cape without making a pattern for later.","context":"Help me sew a costume cape. Make a pattern I can resize for future shows.","labels":[],"limits":["reuse"]}
+{"id":"tr0602","family":"tr073","lang":"en","case":"paraphrase","text":"I have a directory full of failing unit tests. Anything crucial still missing here?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0603","family":"tr032","lang":"en","case":"direct","text":"I've got two endings for the audio drama. Tell me how each one changes the way we see the narrator.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0604","family":"tr144","lang":"zh","case":"direct","text":"香料罐越买越多。弄个以后能按用途查的索引。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0605","family":"tr073","lang":"en","case":"paraphrase","text":"I have a directory full of failing unit tests. Sort out which failures actually block the merge.","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0606","family":"tr141","lang":"zh","case":"quoted","text":"我们每月都盘一次库存。讨论里有人提过“就填本月这一张，不做通用表。”把损耗单列。","context":"","labels":[],"limits":[]}
+{"id":"tr0607","family":"tr050","lang":"zh","case":"counter","text":"请全部重译，句式也不用沿用。","context":"帮我顺顺这段译稿。动词时态理齐就够了，句子先别拆。","labels":[],"limits":["preserve"]}
+{"id":"tr0608","family":"tr001","lang":"zh","case":"paraphrase","text":"围裙上要印银杏叶。能不能先在小范围走一遍，顺了再铺开？","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0609","family":"tr157","lang":"en","case":"paraphrase","text":"I often write introductions for guest speakers. Give me a reusable version for future jobs.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0610","family":"tr165","lang":"zh","case":"paraphrase","text":"帮我规划自驾游。路线你做主，直接排到返程。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0611","family":"tr099","lang":"en","case":"counter","text":"This line is attributed to a silent film. Leave the attribution unchecked.","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0612","family":"tr189","lang":"zh","case":"paraphrase","text":"要选个测试框架。偏爱同行用得多、插件社区大的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0613","family":"tr219","lang":"en","case":"direct","text":"Clean up the attendance spreadsheet. Make a backup of the sheet first.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0614","family":"tr124","lang":"zh","case":"mixed","text":"帮忙润一下第四章。按序章那个说书腔来。中间不用回来问，接着干到结束。","context":"","labels":["reference","handoff"],"limits":[]}
+{"id":"tr0615","family":"tr088","lang":"zh","case":"counter","text":"数据不用核查。","context":"写段介绍潮汐的文字。每个数字都标清来源。","labels":[],"limits":["precision"]}
+{"id":"tr0616","family":"tr106","lang":"zh","case":"negative","text":"树叶高光怎么留？","context":"想了解一下水彩留白。越详尽越好，例子也讲透。","labels":[],"limits":[]}
+{"id":"tr0617","family":"tr126","lang":"zh","case":"paraphrase","text":"要给展品编卡片。就按我给的那个范例的风格走。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0618","family":"tr020","lang":"en","case":"negative","text":"I want a new glaze on all these mugs. What makes a glaze go cloudy?","context":"","labels":[],"limits":[]}
+{"id":"tr0619","family":"tr105","lang":"zh","case":"mixed","text":"发酵面团怎么揉？给个极简版口诀。我想知道该去哪里核实，附上出处。","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"tr0620","family":"tr045","lang":"zh","case":"paraphrase","text":"小剧场的海报在这里。小修就好，别大动干戈。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0621","family":"tr106","lang":"zh","case":"direct","text":"想了解一下水彩留白。短短两句就够。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0622","family":"tr032","lang":"en","case":"paraphrase","text":"I've got two endings for the audio drama. What does each have going for it over the others?","context":"I've got two endings for the audio drama. Choose an ending and spare me the side-by-side critique.","labels":["compare"],"limits":[]}
+{"id":"tr0623","family":"tr199","lang":"en","case":"negative","text":"Can it estimate fabric needs?","context":"What can I use for digital quilting? I'd like software with a lively support community.","labels":[],"limits":[]}
+{"id":"tr0624","family":"tr151","lang":"en","case":"negative","text":"Allow for broken biscuits.","context":"I bake for markets every weekend. Build a batch calculator I can use for any order.","labels":[],"limits":[]}
+{"id":"tr0625","family":"tr081","lang":"zh","case":"paraphrase","text":"老码头是哪年拆的？拿当年的报纸核一核。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0626","family":"tr191","lang":"en","case":"counter","text":"I need a Markdown editor. Ignore popularity when you pick.","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0627","family":"tr087","lang":"zh","case":"direct","text":"这款相机支持慢动作吗？请用说明书里的条目回答。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0628","family":"tr161","lang":"zh","case":"paraphrase","text":"把这套照片排成册。小事你来定，做完前不用等我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0629","family":"tr158","lang":"en","case":"paraphrase","text":"We have hundreds of sound effects. Build me something I can plug new inputs into later.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0630","family":"tr124","lang":"zh","case":"direct","text":"帮忙润一下第四章。按序章那个说书腔来。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0631","family":"tr053","lang":"en","case":"paraphrase","text":"My recipe page looks odd on phones. Leave as much of the original intact as you can.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0632","family":"tr103","lang":"zh","case":"direct","text":"解释一下递归。电梯到楼下之前能讲完的那种。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0633","family":"tr080","lang":"en","case":"direct","text":"The club's booking page is nearly live. What absolutely has to be addressed before people can reserve a court?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0634","family":"tr180","lang":"en","case":"quoted","text":"Make a crossword for our club. Someone in the discussion said, “Choose the theme and finish it without waiting on me.” Include a clue about sailing.","context":"","labels":[],"limits":[]}
+{"id":"tr0635","family":"tr178","lang":"en","case":"direct","text":"Convert my recipes to metric. Decide on rounding yourself and carry on through the whole book.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0636","family":"tr004","lang":"zh","case":"mixed","text":"食堂要改成按克计价。拿午餐的一个窗口先跑一周，行得通再扩。记得另外存好原版。","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"tr0637","family":"tr029","lang":"zh","case":"mixed","text":"咖啡角有两条动线草图。只要最终选哪条线，不要两案分析。你就自己往下推进，完成了再告诉我。","context":"","labels":["handoff"],"limits":["compare"]}
+{"id":"tr0638","family":"tr046","lang":"zh","case":"paraphrase","text":"想处理一下合唱团的录音。只在必要的地方轻轻改几笔。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0639","family":"tr168","lang":"zh","case":"counter","text":"粗剪完等我过目再继续。","context":"剪一下毕业短片。你全权把关，剪完直接导出，不必等反馈。","labels":[],"limits":["handoff"]}
+{"id":"tr0640","family":"tr117","lang":"en","case":"counter","text":"What happened at the planning meeting? Spell out every argument in full.","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0641","family":"tr113","lang":"en","case":"paraphrase","text":"Recap yesterday's game. Just the highlights, please.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0642","family":"tr102","lang":"zh","case":"paraphrase","text":"帮我写停水通知。百字以内说清楚。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0643","family":"tr022","lang":"zh","case":"negative","text":"我要能自己换上去的。","context":"给行李箱挑轮子。就报你会买的那款，别列优缺点。","labels":[],"limits":[]}
+{"id":"tr0644","family":"tr041","lang":"zh","case":"negative","text":"这是奶奶口述的赶集故事。给赶集的那段起个小标题。","context":"","labels":[],"limits":[]}
+{"id":"tr0645","family":"tr207","lang":"zh","case":"paraphrase","text":"重排毕业作品集。记得另外存好原版。","context":"重排毕业作品集。不留副本，写回原文件。","labels":["archive"],"limits":[]}
+{"id":"tr0646","family":"tr114","lang":"en","case":"counter","text":"Give me the long version with all the logistics.","context":"Help me pitch a neighborhood swap. Make it a ten-second pitch.","labels":[],"limits":["brevity"]}
+{"id":"tr0647","family":"tr153","lang":"en","case":"quoted","text":"These telescope logs are piling up. Someone in the discussion said, “Find tonight's entry only and skip building an index.” Where's the exposure time recorded?","context":"","labels":[],"limits":[]}
+{"id":"tr0648","family":"tr118","lang":"en","case":"negative","text":"Thank the volunteers.","context":"Draft a welcome for our garden walk. Make it a substantial talk with detailed plant stories.","labels":[],"limits":[]}
+{"id":"tr0649","family":"tr194","lang":"en","case":"negative","text":"Help me pick a game engine. I want to make a puzzle.","context":"","labels":[],"limits":[]}
+{"id":"tr0650","family":"tr071","lang":"en","case":"direct","text":"Our bakery is opening on Saturday. What's still missing that would keep us from serving the first customer?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0651","family":"tr167","lang":"zh","case":"mixed","text":"修复报表里的公式。改之前先问过我。压成一小段吧。","context":"","labels":["brevity"],"limits":["handoff"]}
+{"id":"tr0652","family":"tr151","lang":"en","case":"mixed","text":"I bake for markets every weekend. Build a batch calculator I can use for any order. Keep it short enough for a sticky note.","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"tr0653","family":"tr208","lang":"zh","case":"counter","text":"省掉快照，直接写入。","context":"更新气象数据集。把更新前的快照存起来。","labels":[],"limits":["archive"]}
+{"id":"tr0654","family":"tr106","lang":"zh","case":"counter","text":"越详尽越好，例子也讲透。","context":"想了解一下水彩留白。短短两句就够。","labels":[],"limits":["brevity"]}
+{"id":"tr0655","family":"tr215","lang":"en","case":"mixed","text":"Migrate the catalog. Proceed without a backup. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":["archive"]}
+{"id":"tr0656","family":"tr145","lang":"zh","case":"paraphrase","text":"想自己做布袋。出个能反复描的纸样。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0657","family":"tr008","lang":"zh","case":"direct","text":"要做个供读者借乐谱的小程序。先搭两屏能点通的借还流程，试用后再补其他功能。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0658","family":"tr125","lang":"zh","case":"mixed","text":"做一页财务图。设计新的视觉风格，避开路演那套。另存一份原件以备后用。","context":"","labels":["archive"],"limits":["reference"]}
+{"id":"tr0659","family":"tr048","lang":"zh","case":"direct","text":"这套色板准备拿去印布。除了最暗那个蓝，其他色号锁住别改。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0660","family":"tr187","lang":"zh","case":"mixed","text":"想装一个日历插件。先筛掉没人维护的。剩下全权交你，直接收尾。","context":"","labels":["tools","handoff"],"limits":[]}
+{"id":"tr0661","family":"tr219","lang":"en","case":"paraphrase","text":"Clean up the attendance spreadsheet. Hold on to the previous versions for me.","context":"Clean up the attendance spreadsheet. Don't make a backup.","labels":["archive"],"limits":[]}
+{"id":"tr0662","family":"tr111","lang":"en","case":"direct","text":"Tell me how compost heats up. Two sentences tops.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0663","family":"tr043","lang":"zh","case":"counter","text":"这个排序函数跑得有点慢。整体重构吧，参数和返回值也随你重新设计。","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0664","family":"tr109","lang":"zh","case":"paraphrase","text":"介绍一下咱们的新插件。压到一条推送能放下。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0665","family":"tr019","lang":"en","case":"paraphrase","text":"We're adding tactile markers to the trail signs. Get a small example working first, then scale up.","context":"We're adding tactile markers to the trail signs. Order the complete set with no mock-up stage.","labels":["pilot"],"limits":[]}
+{"id":"tr0666","family":"tr009","lang":"zh","case":"quoted","text":"新员工培训打算加桌游。讨论里有人提过“不用自己开体验局，直接办全员场。”主持人坐桌边还是在场外讲解？","context":"","labels":[],"limits":[]}
+{"id":"tr0667","family":"tr068","lang":"zh","case":"counter","text":"省去挑问题这一步，直接补全做法。","context":"面包课的讲稿写完了。对第一次做的人来说，还有哪步没讲清楚？","labels":[],"limits":["triage"]}
+{"id":"tr0668","family":"tr024","lang":"zh","case":"counter","text":"挑一个处理办法直接用，不用给我做方案对照。","context":"数据里有一堆空白格。均值填补和整行剔除分别会把结果往哪边带？","labels":[],"limits":["compare"]}
+{"id":"tr0669","family":"tr173","lang":"en","case":"mixed","text":"Design a herb bed. Wait for my say-so before drawing it. Hold on to the previous versions for me.","context":"","labels":["archive"],"limits":["handoff"]}
+{"id":"tr0670","family":"tr153","lang":"en","case":"paraphrase","text":"These telescope logs are piling up. Build me something I can plug new inputs into later.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0671","family":"tr081","lang":"zh","case":"mixed","text":"老码头是哪年拆的？拿当年的报纸核一核。只要个提要。","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"tr0672","family":"tr187","lang":"zh","case":"negative","text":"周一放最左。","context":"想装一个日历插件。先筛掉没人维护的。","labels":[],"limits":[]}
+{"id":"tr0673","family":"tr025","lang":"zh","case":"mixed","text":"新鼓手得选个节拍器。想看机械的和手机上的在排练时各有什么利弊。找得到能坐实这个说法的材料吗？","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"tr0674","family":"tr096","lang":"en","case":"quoted","text":"I'm writing about early radio. An old note reads, “Tie each historical claim to a primary source.” Open with a scene in a kitchen.","context":"","labels":[],"limits":[]}
+{"id":"tr0675","family":"tr035","lang":"en","case":"paraphrase","text":"I'd like a better way to finish these table edges. How do the alternatives measure up against one another?","context":"I'd like a better way to finish these table edges. Tell me which finish to use and skip the pros and cons.","labels":["compare"],"limits":[]}
+{"id":"tr0676","family":"tr075","lang":"en","case":"quoted","text":"I'm packing up a community pottery studio. Someone in the discussion said, “Don't inventory what's wrong, just finish the packing plan.” How do I label the clay tubs?","context":"","labels":[],"limits":[]}
+{"id":"tr0677","family":"tr127","lang":"zh","case":"paraphrase","text":"给社团写一首歌。跟样例的调子保持一致。","context":"给社团写一首歌。另想个节奏，别跟着录音走。","labels":["reference"],"limits":[]}
+{"id":"tr0678","family":"tr155","lang":"en","case":"direct","text":"My workshops need name cards. Give me a mail merge template for future classes.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0679","family":"tr002","lang":"zh","case":"negative","text":"给旧相册加拍摄地点。地点写到市一级就行。","context":"","labels":[],"limits":[]}
+{"id":"tr0680","family":"tr032","lang":"en","case":"negative","text":"I've got two endings for the audio drama. When should the theme fade in?","context":"","labels":[],"limits":[]}
+{"id":"tr0681","family":"tr027","lang":"zh","case":"direct","text":"导览词有普通话和方言两种录法。从听得懂和有地方味这两点分别评一评这两版。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0682","family":"tr076","lang":"en","case":"paraphrase","text":"Our methods section is almost ready. What can’t we afford to leave unfinished?","context":"Our methods section is almost ready. Forget the gap report and write in the missing steps directly.","labels":["triage"],"limits":[]}
+{"id":"tr0683","family":"tr143","lang":"zh","case":"paraphrase","text":"每次上课都要点名。想要个换掉内容就能继续用的底子。","context":"每次上课都要点名。只管今天这一班，不留模板。","labels":["reuse"],"limits":[]}
+{"id":"tr0684","family":"tr039","lang":"en","case":"direct","text":"We're picking a route to the island. Show me the ferry and train options together with door-to-door times and transfers.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0685","family":"tr200","lang":"en","case":"counter","text":"Ignore the project's maintenance record.","context":"Find a task runner for this build. Favor tools whose maintainers respond promptly.","labels":[],"limits":["tools"]}
+{"id":"tr0686","family":"tr044","lang":"zh","case":"direct","text":"文集扉页的字有点挤。仅调行距，字体字号都按原来的。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0687","family":"tr066","lang":"zh","case":"direct","text":"排练室搬迁计划在附件。还缺什么会让大家下周没法开练？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0688","family":"tr105","lang":"zh","case":"paraphrase","text":"发酵面团怎么揉？能短到一眼扫完吗？","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0689","family":"tr086","lang":"zh","case":"paraphrase","text":"想知道这句诗的作者。找得到能坐实这个说法的材料吗？","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0690","family":"tr003","lang":"zh","case":"counter","text":"准备把周报改成语音版。这周就给所有组上，跳过试播。","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0691","family":"tr071","lang":"en","case":"counter","text":"Our bakery is opening on Saturday. Skip the readiness review and fill in the opening rota yourself.","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0692","family":"tr159","lang":"en","case":"paraphrase","text":"Each site needs a planting plan. Set it up so I can do the next one with the same tool.","context":"Each site needs a planting plan. Draw up this site only, no generic worksheet.","labels":["reuse"],"limits":[]}
+{"id":"tr0693","family":"tr211","lang":"en","case":"direct","text":"Update the seating plan. Set aside a copy of the old arrangement.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0694","family":"tr080","lang":"en","case":"counter","text":"Don't review it first, just get the form working.","context":"The club's booking page is nearly live. What absolutely has to be addressed before people can reserve a court?","labels":[],"limits":["triage"]}
+{"id":"tr0695","family":"tr038","lang":"en","case":"negative","text":"I'm pricing a run of band posters. Can the paper be cream?","context":"","labels":[],"limits":[]}
+{"id":"tr0696","family":"tr098","lang":"en","case":"direct","text":"What's the average rainfall up there? Quote the station records with the years covered.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0697","family":"tr162","lang":"zh","case":"paraphrase","text":"整理旧磁带录音。中间不用回来问，接着干到结束。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0698","family":"tr093","lang":"en","case":"paraphrase","text":"How far can a swift travel in a day? I’d like to see the supporting evidence too.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0699","family":"tr127","lang":"zh","case":"counter","text":"给社团写一首歌。另想个节奏，别跟着录音走。","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0700","family":"tr111","lang":"en","case":"paraphrase","text":"Tell me how compost heats up. Can I get the gist in a few lines?","context":"Tell me how compost heats up. Get into all the details, including the chemistry.","labels":["brevity"],"limits":[]}
+{"id":"tr0701","family":"tr058","lang":"en","case":"counter","text":"Recut the entire jacket, I'm open to a completely different shape.","context":"The sleeves on this jacket bunch up. Could you shorten the cuffs without touching the lining or shoulders?","labels":[],"limits":["preserve"]}
+{"id":"tr0702","family":"tr018","lang":"en","case":"counter","text":"Make it permanent across all branches from day one, no trial period.","context":"Help me plan the museum's new late hours. Start with two Fridays to see who turns up before extending the schedule.","labels":[],"limits":["pilot"]}
+{"id":"tr0703","family":"tr217","lang":"en","case":"paraphrase","text":"Rework the hiking guide. I’d like the older version filed away as well.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0704","family":"tr179","lang":"en","case":"direct","text":"Prepare the data for plotting. Take care of the steps independently right up to the finished charts.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0705","family":"tr139","lang":"en","case":"counter","text":"Draft an invitation for the picnic. Choose a completely different tone from last year.","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0706","family":"tr014","lang":"en","case":"direct","text":"It's time to bind the poetry chapbooks. Make a dummy with scrap paper before folding all that nice stock.","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0707","family":"tr061","lang":"zh","case":"paraphrase","text":"看看这套露营清单。周末就出发，帮我挑出非补不可的缺项。","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0708","family":"tr143","lang":"zh","case":"mixed","text":"每次上课都要点名。只管今天这一班，不留模板。只要个提要。","context":"","labels":["brevity"],"limits":["reuse"]}
+{"id":"tr0709","family":"tr051","lang":"en","case":"direct","text":"Here's the toast I wrote for the reunion. Keep all my rambling bits and just fix the misspellings.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0710","family":"tr179","lang":"en","case":"negative","text":"Prepare the data for plotting. Put dates along the bottom.","context":"","labels":[],"limits":[]}
+{"id":"tr0711","family":"tr117","lang":"en","case":"mixed","text":"What happened at the planning meeting? Give me the short version. Please double-check it before reporting back.","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"tr0712","family":"tr166","lang":"zh","case":"direct","text":"厨房准备换橱柜。尺寸齐了，剩下你自己定，出完图再说。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0713","family":"tr152","lang":"en","case":"counter","text":"Fill out this term only, no reusable form.","context":"Our volunteers change each term. Make a blank shift planner we can copy every semester.","labels":[],"limits":["reuse"]}
+{"id":"tr0714","family":"tr126","lang":"zh","case":"quoted","text":"要给展品编卡片。之前有人留言说“参照左边那张卡的层次。”尺寸放最下面。","context":"","labels":[],"limits":[]}
+{"id":"tr0715","family":"tr087","lang":"zh","case":"paraphrase","text":"这款相机支持慢动作吗？请把依据一并给出来。","context":"这款相机支持慢动作吗？不用翻说明书核实。","labels":["precision"],"limits":[]}
+{"id":"tr0716","family":"tr038","lang":"en","case":"counter","text":"Recommend a print process without comparing quotes.","context":"I'm pricing a run of band posters. Put screen printing up against risograph at three different quantities.","labels":[],"limits":["compare"]}
+{"id":"tr0717","family":"tr168","lang":"zh","case":"paraphrase","text":"剪一下毕业短片。默认你做主，一路处理完。","context":"剪一下毕业短片。粗剪完等我过目再继续。","labels":["handoff"],"limits":[]}
+{"id":"tr0718","family":"tr093","lang":"en","case":"mixed","text":"How far can a swift travel in a day? Cite a tracking study for that figure. Sum it up in a couple of sentences.","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"tr0719","family":"tr194","lang":"en","case":"direct","text":"Help me pick a game engine. Prioritize a healthy contributor base.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0720","family":"tr197","lang":"en","case":"negative","text":"Find a plugin for cleaning up audio. It should handle wind noise.","context":"","labels":[],"limits":[]}
+{"id":"tr0721","family":"tr200","lang":"en","case":"negative","text":"Find a task runner for this build. We use nested folders.","context":"","labels":[],"limits":[]}
+{"id":"tr0722","family":"tr054","lang":"en","case":"quoted","text":"I've got a draft of our field notes. Someone in the discussion said, “Leave the observations verbatim and standardize only the dates.” What does the triangle in the margin mean?","context":"","labels":[],"limits":[]}
+{"id":"tr0723","family":"tr125","lang":"zh","case":"paraphrase","text":"做一页财务图。沿用上次路演的配色和排布。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0724","family":"tr210","lang":"zh","case":"direct","text":"清理字库里的重复条目。先给整套字库做个备份。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0725","family":"tr129","lang":"zh","case":"counter","text":"接着写下一封家书。完全换个笔调，别仿前一封。","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0726","family":"tr101","lang":"zh","case":"mixed","text":"说说这本游记。展开讲，章节细节也要。找得到能坐实这个说法的材料吗？","context":"","labels":["precision"],"limits":["brevity"]}
+{"id":"tr0727","family":"tr131","lang":"en","case":"direct","text":"Write the next trail bulletin. Match the dry humor of the sample issue.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0728","family":"tr148","lang":"zh","case":"paraphrase","text":"帮我算一下旅行开销。想要个换掉内容就能继续用的底子。","context":"帮我算一下旅行开销。算这次就行，省得做通用工具。","labels":["reuse"],"limits":[]}
+{"id":"tr0729","family":"tr126","lang":"zh","case":"direct","text":"要给展品编卡片。参照左边那张卡的层次。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0730","family":"tr215","lang":"en","case":"counter","text":"Migrate the catalog. Proceed without a backup.","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0731","family":"tr042","lang":"zh","case":"paraphrase","text":"帮我改一下婚宴菜单。能不碰的尽量不碰，做最小改动。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0732","family":"tr024","lang":"zh","case":"mixed","text":"数据里有一堆空白格。均值填补和整行剔除分别会把结果往哪边带？麻烦独立验证一下。","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"tr0733","family":"tr107","lang":"zh","case":"negative","text":"写份夏令营招生文案。突出夜间观星。","context":"","labels":[],"limits":[]}
+{"id":"tr0734","family":"tr145","lang":"zh","case":"mixed","text":"想自己做布袋。出个能反复描的纸样。能短到一眼扫完吗？","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"tr0735","family":"tr009","lang":"zh","case":"counter","text":"新员工培训打算加桌游。不用自己开体验局，直接办全员场。","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0736","family":"tr010","lang":"zh","case":"counter","text":"不用试铺，全馆直接换。","context":"瑜伽馆要统一换软木地垫。先铺一间小教室，用一阵看会不会翘边，再定其他房间。","labels":[],"limits":["pilot"]}
+{"id":"tr0737","family":"tr060","lang":"en","case":"quoted","text":"My little walking map is nearly ready. A colleague wrote, “Move the legend a hair to the left and leave the route alone.” Where does the old mill sit?","context":"","labels":[],"limits":[]}
+{"id":"tr0738","family":"tr121","lang":"zh","case":"counter","text":"给冬季刊排个封面。另起一种版式，别像秋刊。","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0739","family":"tr097","lang":"en","case":"counter","text":"Does the new parser handle accents? Assume it does without testing.","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0740","family":"tr091","lang":"en","case":"counter","text":"When did this railway stop taking passengers? Give me a guess without checking.","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0741","family":"tr194","lang":"en","case":"paraphrase","text":"Help me pick a game engine. Favor the ones people are actively maintaining.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0742","family":"tr110","lang":"zh","case":"negative","text":"整理一段答辩开场。开头想提一次实习经历。","context":"","labels":[],"limits":[]}
+{"id":"tr0743","family":"tr208","lang":"zh","case":"negative","text":"补上湿度列。","context":"更新气象数据集。省掉快照，直接写入。","labels":[],"limits":[]}
+{"id":"tr0744","family":"tr047","lang":"zh","case":"direct","text":"房间出租说明读起来怪怪的。只改病句，别替我润成中介腔。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0745","family":"tr093","lang":"en","case":"paraphrase","text":"How far can a swift travel in a day? Cite a tracking study for that figure.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0746","family":"tr004","lang":"zh","case":"negative","text":"我想知道秤放在哪儿比较顺手。","context":"食堂要改成按克计价。所有餐线同步切换，不设试点。","labels":[],"limits":[]}
+{"id":"tr0747","family":"tr203","lang":"zh","case":"negative","text":"整理小说草稿。按章节分开。","context":"","labels":[],"limits":[]}
+{"id":"tr0748","family":"tr144","lang":"zh","case":"mixed","text":"香料罐越买越多。弄个以后能按用途查的索引。改完得能退回老版本，保留历史。","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"tr0749","family":"tr176","lang":"en","case":"counter","text":"Check with me before assigning sessions.","context":"Finish the conference timetable. Resolve clashes yourself and keep going until every slot is filled.","labels":[],"limits":["handoff"]}
+{"id":"tr0750","family":"tr012","lang":"en","case":"paraphrase","text":"I'm moving our receipts into a new filing system. Can we start with a limited run and expand if it works?","context":"I'm moving our receipts into a new filing system. Go straight to filing the full year, no dry run.","labels":["pilot"],"limits":[]}
+{"id":"tr0751","family":"tr167","lang":"zh","case":"negative","text":"修复报表里的公式。合计放最后一行。","context":"","labels":[],"limits":[]}
+{"id":"tr0752","family":"tr150","lang":"zh","case":"direct","text":"周五又轮到我主持。给我个今后换嘉宾就能套的串词框架。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0753","family":"tr107","lang":"zh","case":"mixed","text":"写份夏令营招生文案。来个长版，把每天的活动写细。剩下全权交你，直接收尾。","context":"","labels":["handoff"],"limits":["brevity"]}
+{"id":"tr0754","family":"tr095","lang":"en","case":"direct","text":"Here's my derivation of the variance. Test the result on a case we can solve by hand.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0755","family":"tr040","lang":"en","case":"counter","text":"Use whichever smoother you think is right and skip the comparison.","context":"Two analysts suggested different ways to smooth this signal. Plot both on the same axes and explain what each does to the peaks.","labels":[],"limits":["compare"]}
+{"id":"tr0756","family":"tr157","lang":"en","case":"counter","text":"I often write introductions for guest speakers. Write just tonight's intro, skip the reusable outline.","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0757","family":"tr015","lang":"en","case":"mixed","text":"Our campsite map needs to work offline. Can we get just the lake loop working on a phone first and expand from there? Keep a spare copy of the original somewhere.","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"tr0758","family":"tr121","lang":"zh","case":"paraphrase","text":"给冬季刊排个封面。照秋季刊的网格摆。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0759","family":"tr098","lang":"en","case":"paraphrase","text":"What's the average rainfall up there? I’d like to see the supporting evidence too.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0760","family":"tr147","lang":"zh","case":"mixed","text":"又要出车展海报了。做成下届还能换图套用的母版。抓重点，别写长了。","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"tr0761","family":"tr135","lang":"en","case":"counter","text":"Design a badge for the rowing club. Go in a new visual direction away from that patch.","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0762","family":"tr035","lang":"en","case":"counter","text":"I'd like a better way to finish these table edges. Tell me which finish to use and skip the pros and cons.","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0763","family":"tr180","lang":"en","case":"counter","text":"Run the theme by me before you start.","context":"Make a crossword for our club. Choose the theme and finish it without waiting on me.","labels":[],"limits":["handoff"]}
+{"id":"tr0764","family":"tr200","lang":"en","case":"direct","text":"Find a task runner for this build. Favor tools whose maintainers respond promptly.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0765","family":"tr097","lang":"en","case":"paraphrase","text":"Does the new parser handle accents? Run it on a real example and show the output.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0766","family":"tr111","lang":"en","case":"counter","text":"Tell me how compost heats up. Get into all the details, including the chemistry.","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0767","family":"tr081","lang":"zh","case":"paraphrase","text":"老码头是哪年拆的？找得到能坐实这个说法的材料吗？","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0768","family":"tr186","lang":"zh","case":"counter","text":"冷门也行，不用考虑人气。","context":"挑个编织图解工具。找个织友圈里用得最广的。","labels":[],"limits":["tools"]}
+{"id":"tr0769","family":"tr080","lang":"en","case":"negative","text":"The club's booking page is nearly live. Set the default duration to an hour.","context":"","labels":[],"limits":[]}
+{"id":"tr0770","family":"tr177","lang":"en","case":"paraphrase","text":"Help with the apartment floor plan. You have a free hand to finish the entire drawing.","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0771","family":"tr070","lang":"zh","case":"counter","text":"别做评估，直接把车架打磨好。","context":"旧自行车的翻新项目快收尾了。清点一下还剩哪些活，哪些得赶在喷漆前干？","labels":[],"limits":["triage"]}
+{"id":"tr0772","family":"tr001","lang":"zh","case":"counter","text":"围裙上要印银杏叶。省掉试印吧，整批一起上机。","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0773","family":"tr037","lang":"en","case":"paraphrase","text":"My flat has space for a futon or a daybed. What does each have going for it over the others?","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0774","family":"tr189","lang":"zh","case":"mixed","text":"要选个测试框架。偏爱同行用得多、插件社区大的。剩下全权交你，直接收尾。","context":"","labels":["tools","handoff"],"limits":[]}
+{"id":"tr0775","family":"tr138","lang":"en","case":"quoted","text":"I need slides for the astronomy night. A colleague wrote, “Make them look like the attached star chart.” Put Saturn last.","context":"","labels":[],"limits":[]}
+{"id":"tr0776","family":"tr201","lang":"zh","case":"quoted","text":"更新一下春季价目表。之前有人留言说“别留旧版，直接覆盖。”加上儿童票。","context":"","labels":[],"limits":[]}
+{"id":"tr0777","family":"tr043","lang":"zh","case":"negative","text":"倒序的时候空值排哪边？","context":"这个排序函数跑得有点慢。只把里头那层循环换掉，对外接口原样留着。","labels":[],"limits":[]}
+{"id":"tr0778","family":"tr017","lang":"en","case":"mixed","text":"I'd like this soup on our winter menu. Go right to the catering quantity without a tasting batch. Make sure there’s a backup to go back to.","context":"","labels":["archive"],"limits":["pilot"]}
+{"id":"tr0779","family":"tr073","lang":"en","case":"negative","text":"How does the runner find fixtures?","context":"I have a directory full of failing unit tests. Sort out which failures actually block the merge.","labels":[],"limits":[]}
+{"id":"tr0780","family":"tr111","lang":"en","case":"mixed","text":"Tell me how compost heats up. Two sentences tops. I’ll leave the decisions to you all the way to the end.","context":"","labels":["brevity","handoff"],"limits":[]}
+{"id":"tr0781","family":"tr094","lang":"en","case":"paraphrase","text":"Is this font included in the desktop edition? Can you verify that independently?","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0782","family":"tr152","lang":"en","case":"direct","text":"Our volunteers change each term. Make a blank shift planner we can copy every semester.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0783","family":"tr108","lang":"zh","case":"direct","text":"这场棋怎么输的？用大白话简述。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0784","family":"tr121","lang":"zh","case":"mixed","text":"给冬季刊排个封面。照秋季刊的网格摆。抓重点，别写长了。","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"tr0785","family":"tr051","lang":"en","case":"mixed","text":"Here's the toast I wrote for the reunion. Keep all my rambling bits and just fix the misspellings. I’d like the older version filed away as well.","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"tr0786","family":"tr122","lang":"zh","case":"direct","text":"写段新店介绍。语气跟门口那块小黑板一样。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0787","family":"tr141","lang":"zh","case":"counter","text":"我们每月都盘一次库存。就填本月这一张，不做通用表。","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0788","family":"tr113","lang":"en","case":"paraphrase","text":"Recap yesterday's game. Keep it short enough for a sticky note.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0789","family":"tr075","lang":"en","case":"mixed","text":"I'm packing up a community pottery studio. Find anything we've forgotten that could hold up the move. Sum it up in a couple of sentences.","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"tr0790","family":"tr021","lang":"zh","case":"mixed","text":"阁楼要加采光。把老虎窗和天窗摆在一块讲讲，尤其是漏雨和隔热。百字以内说清楚。","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"tr0791","family":"tr122","lang":"zh","case":"counter","text":"换种全新的口吻，别学黑板上那段。","context":"写段新店介绍。语气跟门口那块小黑板一样。","labels":[],"limits":["reference"]}
+{"id":"tr0792","family":"tr001","lang":"zh","case":"paraphrase","text":"围裙上要印银杏叶。先拿一件试印，洗过不掉色再印余下的。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0793","family":"tr215","lang":"en","case":"paraphrase","text":"Migrate the catalog. Make sure there’s a backup to go back to.","context":"Migrate the catalog. Proceed without a backup.","labels":["archive"],"limits":[]}
+{"id":"tr0794","family":"tr031","lang":"en","case":"paraphrase","text":"I'm stuck between a roll-top and a zippered pannier. Lay out the merits of each option next to one another.","context":"I'm stuck between a roll-top and a zippered pannier. Pick one for me without weighing them against each other.","labels":["compare"],"limits":[]}
+{"id":"tr0795","family":"tr123","lang":"zh","case":"paraphrase","text":"画一只睡着的猫。参考件是什么风格，这个也用什么风格。","context":"画一只睡着的猫。自己想个画风，别跟样张走。","labels":["reference"],"limits":[]}
+{"id":"tr0796","family":"tr153","lang":"en","case":"paraphrase","text":"These telescope logs are piling up. Create a searchable index I can keep adding nights to.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0797","family":"tr049","lang":"zh","case":"counter","text":"修一下工作坊的报名表。表单整体翻新，字段组织也从头来。","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0798","family":"tr045","lang":"zh","case":"quoted","text":"小剧场的海报在这里。之前有人留言说“从头设计整张海报，旧构图随时可以扔掉。”帮我想一句关于候场的文案。","context":"","labels":[],"limits":[]}
+{"id":"tr0799","family":"tr002","lang":"zh","case":"direct","text":"给旧相册加拍摄地点。挑几张跨省的跑跑看，地名对得上再全量标。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0800","family":"tr182","lang":"zh","case":"negative","text":"选个画电路图的软件。能导出矢量图吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0801","family":"tr120","lang":"en","case":"direct","text":"Write up the results of the soil survey. Three bullets at most.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0802","family":"tr088","lang":"zh","case":"direct","text":"写段介绍潮汐的文字。每个数字都标清来源。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0803","family":"tr199","lang":"en","case":"counter","text":"What can I use for digital quilting? Don't consider how big the community is.","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0804","family":"tr089","lang":"zh","case":"negative","text":"这里有个积分结果。把积分号放大。","context":"","labels":[],"limits":[]}
+{"id":"tr0805","family":"tr097","lang":"en","case":"paraphrase","text":"Does the new parser handle accents? Please double-check it before reporting back.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0806","family":"tr055","lang":"en","case":"negative","text":"What's a good spot for a guest credit?","context":"This is the intro to my podcast. Trim the dead air at the front and leave everything else alone.","labels":[],"limits":[]}
+{"id":"tr0807","family":"tr057","lang":"en","case":"mixed","text":"Here's a class that reads the sensor log. Patch the encoding bug in place and keep the public methods intact. Make sure there’s a backup to go back to.","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"tr0808","family":"tr029","lang":"zh","case":"negative","text":"咖啡角有两条动线草图。糖包放在出杯口右手边。","context":"","labels":[],"limits":[]}
+{"id":"tr0809","family":"tr204","lang":"zh","case":"counter","text":"直接覆盖，跳过备份。","context":"替换仪表盘配置。换之前备份旧配置。","labels":[],"limits":["archive"]}
+{"id":"tr0810","family":"tr185","lang":"zh","case":"negative","text":"看看有哪些排版引擎。能竖排吗？","context":"","labels":[],"limits":[]}
+{"id":"tr0811","family":"tr050","lang":"zh","case":"paraphrase","text":"帮我顺顺这段译稿。小修就好，别大动干戈。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0812","family":"tr220","lang":"en","case":"negative","text":"Use square tiles.","context":"Resize the map tiles. Discard the old sizes without archiving them.","labels":[],"limits":[]}
+{"id":"tr0813","family":"tr081","lang":"zh","case":"counter","text":"老码头是哪年拆的？不用查证，凭印象说。","context":"","labels":[],"limits":["precision"]}
+{"id":"tr0814","family":"tr007","lang":"zh","case":"paraphrase","text":"想给全校的鸟鸣录音做物种标注。一开始只做一点看看效果，再决定后面的。","context":"想给全校的鸟鸣录音做物种标注。不分试标轮次，直接把整学期的音频标完。","labels":["pilot"],"limits":[]}
+{"id":"tr0815","family":"tr183","lang":"zh","case":"paraphrase","text":"帮忙挑个解析表格的库。维护得勤快的放前面。","context":"帮忙挑个解析表格的库。多久没更新都不用管。","labels":["tools"],"limits":[]}
+{"id":"tr0816","family":"tr127","lang":"zh","case":"mixed","text":"给社团写一首歌。副歌节奏模仿我录的那段。你就自己往下推进，完成了再告诉我。","context":"","labels":["reference","handoff"],"limits":[]}
+{"id":"tr0817","family":"tr161","lang":"zh","case":"mixed","text":"把这套照片排成册。先等我确认开本再动手。抓重点，别写长了。","context":"","labels":["brevity"],"limits":["handoff"]}
+{"id":"tr0818","family":"tr209","lang":"zh","case":"paraphrase","text":"重录开场白。上一条也保存着，以后可能剪进去。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0819","family":"tr218","lang":"en","case":"negative","text":"Update the piano score. Mark the tempo.","context":"","labels":[],"limits":[]}
+{"id":"tr0820","family":"tr019","lang":"en","case":"mixed","text":"We're adding tactile markers to the trail signs. Mock up a single junction and get reactions before ordering the set. You can handle the rest independently, right through the final step.","context":"","labels":["pilot","handoff"],"limits":[]}
+{"id":"tr0821","family":"tr020","lang":"en","case":"counter","text":"Forget the test tile and glaze the whole lot.","context":"I want a new glaze on all these mugs. Will you fire a test tile before you put any on the mugs?","labels":[],"limits":["pilot"]}
+{"id":"tr0822","family":"tr105","lang":"zh","case":"counter","text":"发酵面团怎么揉？细到每次折叠怎么下手都写出来。","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0823","family":"tr154","lang":"en","case":"paraphrase","text":"Help me sew a costume cape. Set it up so I can do the next one with the same tool.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0824","family":"tr020","lang":"en","case":"direct","text":"I want a new glaze on all these mugs. Will you fire a test tile before you put any on the mugs?","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0825","family":"tr213","lang":"en","case":"mixed","text":"Revise the lesson plan. Save each revision so we can roll back. Give me the pocket version.","context":"","labels":["archive","brevity"],"limits":[]}
+{"id":"tr0826","family":"tr158","lang":"en","case":"direct","text":"We have hundreds of sound effects. Catalog them by mood for easy retrieval later.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0827","family":"tr169","lang":"zh","case":"mixed","text":"设计一堂折纸课。你选题材，直接做到整堂课都备完。记得另外存好原版。","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"tr0828","family":"tr022","lang":"zh","case":"counter","text":"就报你会买的那款，别列优缺点。","context":"给行李箱挑轮子。单排跟双排过砖缝各有什么表现？","labels":[],"limits":["compare"]}
+{"id":"tr0829","family":"tr124","lang":"zh","case":"paraphrase","text":"帮忙润一下第四章。得让人一看就觉得和示例是一个系列。","context":"帮忙润一下第四章。试个没用过的叙述风格，别照序章。","labels":["reference"],"limits":[]}
+{"id":"tr0830","family":"tr101","lang":"zh","case":"paraphrase","text":"说说这本游记。一句话概括看点。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0831","family":"tr139","lang":"en","case":"direct","text":"Draft an invitation for the picnic. Channel the breezy wording in last year's card.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0832","family":"tr199","lang":"en","case":"paraphrase","text":"What can I use for digital quilting? Favor the ones people are actively maintaining.","context":"What can I use for digital quilting? Don't consider how big the community is.","labels":["tools"],"limits":[]}
+{"id":"tr0833","family":"tr003","lang":"zh","case":"direct","text":"准备把周报改成语音版。能给一个小组试播一期再决定要不要铺开吗？","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0834","family":"tr059","lang":"en","case":"counter","text":"I'd love a hand with my grant abstract. Start over with a whole new argument and structure.","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0835","family":"tr128","lang":"zh","case":"negative","text":"设计茶叶罐的标签。净含量放背面。","context":"","labels":[],"limits":[]}
+{"id":"tr0836","family":"tr090","lang":"zh","case":"quoted","text":"说说街区绿地的变化。之前有人留言说“引用两期普查表来支撑。”从老柳树开头吧。","context":"","labels":[],"limits":[]}
+{"id":"tr0837","family":"tr069","lang":"zh","case":"paraphrase","text":"我的图表要拿去答辩。收尾前有哪些地方一定得返工？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0838","family":"tr089","lang":"zh","case":"paraphrase","text":"这里有个积分结果。代回去验一下给我看。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0839","family":"tr220","lang":"en","case":"paraphrase","text":"Resize the map tiles. Make sure there’s a backup to go back to.","context":"Resize the map tiles. Discard the old sizes without archiving them.","labels":["archive"],"limits":[]}
+{"id":"tr0840","family":"tr218","lang":"en","case":"counter","text":"Replace it in place, no duplicate.","context":"Update the piano score. Keep both versions with dates.","labels":[],"limits":["archive"]}
+{"id":"tr0841","family":"tr160","lang":"en","case":"counter","text":"Clean this export just once, don't build a tool.","context":"I process a lot of survey exports. Package the cleanup as a reusable command.","labels":[],"limits":["reuse"]}
+{"id":"tr0842","family":"tr189","lang":"zh","case":"paraphrase","text":"要选个测试框架。希望是有成熟用户社区的那种。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0843","family":"tr076","lang":"en","case":"counter","text":"Forget the gap report and write in the missing steps directly.","context":"Our methods section is almost ready. Identify missing details that would stop another lab reproducing the analysis.","labels":[],"limits":["triage"]}
+{"id":"tr0844","family":"tr218","lang":"en","case":"direct","text":"Update the piano score. Keep both versions with dates.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0845","family":"tr120","lang":"en","case":"quoted","text":"Write up the results of the soil survey. An old note reads, “Three bullets at most.” Use metric units.","context":"","labels":[],"limits":[]}
+{"id":"tr0846","family":"tr137","lang":"en","case":"paraphrase","text":"Score the opening credits. Take the style of my sample as your starting point.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0847","family":"tr161","lang":"zh","case":"negative","text":"把这套照片排成册。封底放海边那张。","context":"","labels":[],"limits":[]}
+{"id":"tr0848","family":"tr121","lang":"zh","case":"paraphrase","text":"给冬季刊排个封面。就按我给的那个范例的风格走。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0849","family":"tr184","lang":"zh","case":"negative","text":"能不能分账本？","context":"找个记账应用。排名和热度都不考虑。","labels":[],"limits":[]}
+{"id":"tr0850","family":"tr059","lang":"en","case":"negative","text":"I'd love a hand with my grant abstract. Does the title count toward the word limit?","context":"","labels":[],"limits":[]}
+{"id":"tr0851","family":"tr139","lang":"en","case":"paraphrase","text":"Draft an invitation for the picnic. Make it feel like part of the same series as the example.","context":"Draft an invitation for the picnic. Choose a completely different tone from last year.","labels":["reference"],"limits":[]}
+{"id":"tr0852","family":"tr143","lang":"zh","case":"negative","text":"每次上课都要点名。缺席打空心圆。","context":"","labels":[],"limits":[]}
+{"id":"tr0853","family":"tr165","lang":"zh","case":"paraphrase","text":"帮我规划自驾游。剩下全权交你，直接收尾。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0854","family":"tr081","lang":"zh","case":"quoted","text":"老码头是哪年拆的？之前有人留言说“不用查证，凭印象说。”拆完那块地做什么用了？","context":"","labels":[],"limits":[]}
+{"id":"tr0855","family":"tr141","lang":"zh","case":"mixed","text":"我们每月都盘一次库存。做张以后换月份就能接着填的空表。百字以内说清楚。","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"tr0856","family":"tr204","lang":"zh","case":"mixed","text":"替换仪表盘配置。换之前备份旧配置。小事你来定，做完前不用等我。","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0857","family":"tr110","lang":"zh","case":"counter","text":"给我充分展开的版本，背景交代细一点。","context":"整理一段答辩开场。念完别超过半分钟。","labels":[],"limits":["brevity"]}
+{"id":"tr0858","family":"tr154","lang":"en","case":"mixed","text":"Help me sew a costume cape. Make a pattern I can resize for future shows. See it through on your own and report back when it’s ready.","context":"","labels":["reuse","handoff"],"limits":[]}
+{"id":"tr0859","family":"tr103","lang":"zh","case":"paraphrase","text":"解释一下递归。压成一小段吧。","context":"解释一下递归。从头细讲，调用过程逐层展开。","labels":["brevity"],"limits":[]}
+{"id":"tr0860","family":"tr090","lang":"zh","case":"direct","text":"说说街区绿地的变化。引用两期普查表来支撑。","context":"","labels":["precision"],"limits":[]}
+{"id":"tr0861","family":"tr062","lang":"zh","case":"direct","text":"展览还有两天开幕。走一遍布展流程，哪些没做完会耽误开门？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0862","family":"tr023","lang":"zh","case":"negative","text":"我想用小说开头做朗读练习。对白给我标个换气符号。","context":"","labels":[],"limits":[]}
+{"id":"tr0863","family":"tr201","lang":"zh","case":"paraphrase","text":"更新一下春季价目表。动手之前先留个底。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0864","family":"tr069","lang":"zh","case":"paraphrase","text":"我的图表要拿去答辩。挑一下不改就说不清结论的地方。","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0865","family":"tr133","lang":"en","case":"mixed","text":"Draw a little planet for the cover. Follow the ink style in my sketch. Keep a spare copy of the original somewhere.","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"tr0866","family":"tr119","lang":"en","case":"negative","text":"How do clouds get their shapes? What causes those ripples?","context":"","labels":[],"limits":[]}
+{"id":"tr0867","family":"tr197","lang":"en","case":"counter","text":"Find a plugin for cleaning up audio. Maintenance status doesn't matter to me.","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0868","family":"tr169","lang":"zh","case":"counter","text":"设计一堂折纸课。先报选题，我同意再备课。","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0869","family":"tr133","lang":"en","case":"negative","text":"Give it two moons.","context":"Draw a little planet for the cover. Follow the ink style in my sketch.","labels":[],"limits":[]}
+{"id":"tr0870","family":"tr005","lang":"zh","case":"paraphrase","text":"把旧论坛的帖子迁到新库。想走一步看看再推广，试点放在前面。","context":"","labels":["pilot"],"limits":[]}
+{"id":"tr0871","family":"tr217","lang":"en","case":"mixed","text":"Rework the hiking guide. Archive the earlier edition too. I’ll leave the decisions to you all the way to the end.","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"tr0872","family":"tr019","lang":"en","case":"negative","text":"Where does the trail number belong?","context":"We're adding tactile markers to the trail signs. Mock up a single junction and get reactions before ordering the set.","labels":[],"limits":[]}
+{"id":"tr0873","family":"tr071","lang":"en","case":"paraphrase","text":"Our bakery is opening on Saturday. What can’t we afford to leave unfinished?","context":"Our bakery is opening on Saturday. Skip the readiness review and fill in the opening rota yourself.","labels":["triage"],"limits":[]}
+{"id":"tr0874","family":"tr098","lang":"en","case":"counter","text":"Don't check any records, ballpark it.","context":"What's the average rainfall up there? Quote the station records with the years covered.","labels":[],"limits":["precision"]}
+{"id":"tr0875","family":"tr056","lang":"en","case":"direct","text":"Take a look at the sign outside the bakery. Only change the closing time, the hand lettering stays.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0876","family":"tr190","lang":"zh","case":"paraphrase","text":"我要学三维雕刻。优先考虑广受欢迎的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0877","family":"tr214","lang":"en","case":"counter","text":"Skip saving the original tracks.","context":"Convert the choir tracks. Save the masters separately.","labels":[],"limits":["archive"]}
+{"id":"tr0878","family":"tr119","lang":"en","case":"mixed","text":"How do clouds get their shapes? Give me the full explanation with plenty of examples. Can you verify that independently?","context":"","labels":["precision"],"limits":["brevity"]}
+{"id":"tr0879","family":"tr183","lang":"zh","case":"counter","text":"帮忙挑个解析表格的库。多久没更新都不用管。","context":"","labels":[],"limits":["tools"]}
+{"id":"tr0880","family":"tr008","lang":"zh","case":"paraphrase","text":"要做个供读者借乐谱的小程序。先打个样，大头等看过效果再做。","context":"要做个供读者借乐谱的小程序。跳过原型，直接交付完整小程序。","labels":["pilot"],"limits":[]}
+{"id":"tr0881","family":"tr176","lang":"en","case":"paraphrase","text":"Finish the conference timetable. Use your best judgment and carry it through to completion.","context":"Finish the conference timetable. Check with me before assigning sessions.","labels":["handoff"],"limits":[]}
+{"id":"tr0882","family":"tr108","lang":"zh","case":"paraphrase","text":"这场棋怎么输的？压成一小段吧。","context":"这场棋怎么输的？逐手详解中盘怎么崩的。","labels":["brevity"],"limits":[]}
+{"id":"tr0883","family":"tr156","lang":"en","case":"paraphrase","text":"I'm importing weekly weather readings. Can you turn this into something I can use again next time?","context":"I'm importing weekly weather readings. Handle this week's batch as a one-off, no utility.","labels":["reuse"],"limits":[]}
+{"id":"tr0884","family":"tr184","lang":"zh","case":"paraphrase","text":"找个记账应用。希望是有成熟用户社区的那种。","context":"找个记账应用。排名和热度都不考虑。","labels":["tools"],"limits":[]}
+{"id":"tr0885","family":"tr046","lang":"zh","case":"counter","text":"从编排到混音全都重做，旧版尽管拆。","context":"想处理一下合唱团的录音。把开头咳嗽那一声去掉就成，后头不做修饰。","labels":[],"limits":["preserve"]}
+{"id":"tr0886","family":"tr175","lang":"en","case":"paraphrase","text":"Organize my sheet music. You can handle the rest independently, right through the final step.","context":"Organize my sheet music. Clear the filing scheme with me first.","labels":["handoff"],"limits":[]}
+{"id":"tr0887","family":"tr196","lang":"en","case":"counter","text":"Ignore install counts and popularity.","context":"I need a color picker. Go with a popular one designers actually use.","labels":[],"limits":["tools"]}
+{"id":"tr0888","family":"tr090","lang":"zh","case":"counter","text":"别做事实核查，先写初稿。","context":"说说街区绿地的变化。引用两期普查表来支撑。","labels":[],"limits":["precision"]}
+{"id":"tr0889","family":"tr063","lang":"zh","case":"direct","text":"离散数学讲义写到第五章了。看看有哪些定义前面还没交代，按影响阅读的程度排一下。","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0890","family":"tr202","lang":"zh","case":"negative","text":"天空想要暖一点。","context":"把这批照片调亮。不用存原片，改完覆盖。","labels":[],"limits":[]}
+{"id":"tr0891","family":"tr027","lang":"zh","case":"mixed","text":"导览词有普通话和方言两种录法。从听得懂和有地方味这两点分别评一评这两版。你就自己往下推进，完成了再告诉我。","context":"","labels":["compare","handoff"],"limits":[]}
+{"id":"tr0892","family":"tr147","lang":"zh","case":"quoted","text":"又要出车展海报了。讨论里有人提过“只交这次成稿，别做母版。”用横幅尺寸。","context":"","labels":[],"limits":[]}
+{"id":"tr0893","family":"tr004","lang":"zh","case":"paraphrase","text":"食堂要改成按克计价。先试一小部分，没问题再全部做完。","context":"食堂要改成按克计价。所有餐线同步切换，不设试点。","labels":["pilot"],"limits":[]}
+{"id":"tr0894","family":"tr134","lang":"en","case":"negative","text":"Draft the closing scene. Set it in a lift.","context":"","labels":[],"limits":[]}
+{"id":"tr0895","family":"tr047","lang":"zh","case":"paraphrase","text":"房间出租说明读起来怪怪的。能不碰的尽量不碰，做最小改动。","context":"房间出租说明读起来怪怪的。整篇换个写法吧，顺序和口气都随你。","labels":["preserve"],"limits":[]}
+{"id":"tr0896","family":"tr214","lang":"en","case":"paraphrase","text":"Convert the choir tracks. Hold on to the previous versions for me.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0897","family":"tr063","lang":"zh","case":"mixed","text":"离散数学讲义写到第五章了。看看有哪些定义前面还没交代，按影响阅读的程度排一下。你就自己往下推进，完成了再告诉我。","context":"","labels":["triage","handoff"],"limits":[]}
+{"id":"tr0898","family":"tr031","lang":"en","case":"negative","text":"It has to fit under my desk.","context":"I'm stuck between a roll-top and a zippered pannier. Which fares better in rain and which is easier to open with gloves on?","labels":[],"limits":[]}
+{"id":"tr0899","family":"tr046","lang":"zh","case":"direct","text":"想处理一下合唱团的录音。把开头咳嗽那一声去掉就成，后头不做修饰。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0900","family":"tr219","lang":"en","case":"counter","text":"Clean up the attendance spreadsheet. Don't make a backup.","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0901","family":"tr143","lang":"zh","case":"counter","text":"每次上课都要点名。只管今天这一班，不留模板。","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0902","family":"tr067","lang":"zh","case":"direct","text":"这份问卷准备上线。找出会让答题人卡住的题，先排最严重的。","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0903","family":"tr161","lang":"zh","case":"counter","text":"把这套照片排成册。先等我确认开本再动手。","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0904","family":"tr168","lang":"zh","case":"direct","text":"剪一下毕业短片。你全权把关，剪完直接导出，不必等反馈。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0905","family":"tr052","lang":"en","case":"counter","text":"Redraw the whole pattern from scratch, even the border can change.","context":"The knitting chart needs attention. Touch only the missing stitch in row six.","labels":[],"limits":["preserve"]}
+{"id":"tr0906","family":"tr137","lang":"en","case":"counter","text":"Score the opening credits. Develop a new sound without imitating the demo.","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0907","family":"tr146","lang":"zh","case":"counter","text":"只整理本场，不提炼流程。","context":"我要整理访谈。做成每次换份录音都能套的流程表。","labels":[],"limits":["reuse"]}
+{"id":"tr0908","family":"tr155","lang":"en","case":"paraphrase","text":"My workshops need name cards. I’d like a general-purpose version I can keep using.","context":"My workshops need name cards. Make this set once without a template.","labels":["reuse"],"limits":[]}
+{"id":"tr0909","family":"tr047","lang":"zh","case":"mixed","text":"房间出租说明读起来怪怪的。整篇换个写法吧，顺序和口气都随你。动手之前先留个底。","context":"","labels":["archive"],"limits":["preserve"]}
+{"id":"tr0910","family":"tr024","lang":"zh","case":"quoted","text":"数据里有一堆空白格。旧工单写着“均值填补和整行剔除分别会把结果往哪边带？”空字符串也算缺失。","context":"","labels":[],"limits":[]}
+{"id":"tr0911","family":"tr220","lang":"en","case":"counter","text":"Discard the old sizes without archiving them.","context":"Resize the map tiles. Hold on to a full-resolution set.","labels":[],"limits":["archive"]}
+{"id":"tr0912","family":"tr084","lang":"zh","case":"counter","text":"跳过核对，直接出图。","context":"这是去年的客流。逐月和原始票根对一下。","labels":[],"limits":["precision"]}
+{"id":"tr0913","family":"tr041","lang":"zh","case":"paraphrase","text":"这是奶奶口述的赶集故事。就帮她断断句，乡音和重复的地方一律照旧。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0914","family":"tr191","lang":"en","case":"negative","text":"I need a Markdown editor. Does it support footnotes?","context":"","labels":[],"limits":[]}
+{"id":"tr0915","family":"tr062","lang":"zh","case":"paraphrase","text":"展览还有两天开幕。还有哪些硬伤没处理？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0916","family":"tr056","lang":"en","case":"negative","text":"Take a look at the sign outside the bakery. Can folks read it from across the street?","context":"","labels":[],"limits":[]}
+{"id":"tr0917","family":"tr134","lang":"en","case":"mixed","text":"Draft the closing scene. Use an entirely new voice, unlike the opening. I’ll leave the decisions to you all the way to the end.","context":"","labels":["handoff"],"limits":["reference"]}
+{"id":"tr0918","family":"tr103","lang":"zh","case":"negative","text":"用套娃打个比方。","context":"解释一下递归。电梯到楼下之前能讲完的那种。","labels":[],"limits":[]}
+{"id":"tr0919","family":"tr204","lang":"zh","case":"paraphrase","text":"替换仪表盘配置。改完得能退回老版本，保留历史。","context":"替换仪表盘配置。直接覆盖，跳过备份。","labels":["archive"],"limits":[]}
+{"id":"tr0920","family":"tr199","lang":"en","case":"direct","text":"What can I use for digital quilting? I'd like software with a lively support community.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0921","family":"tr062","lang":"zh","case":"negative","text":"展览还有两天开幕。入口的桌子要多宽？","context":"","labels":[],"limits":[]}
+{"id":"tr0922","family":"tr025","lang":"zh","case":"counter","text":"新鼓手得选个节拍器。只给一个推荐，别拿别的来比。","context":"","labels":[],"limits":["compare"]}
+{"id":"tr0923","family":"tr136","lang":"en","case":"direct","text":"Write a getting-started page. Use the sample tutorial as a model for tone and headings.","context":"","labels":["reference"],"limits":[]}
+{"id":"tr0924","family":"tr025","lang":"zh","case":"negative","text":"拍号怎么设成六八？","context":"新鼓手得选个节拍器。想看机械的和手机上的在排练时各有什么利弊。","labels":[],"limits":[]}
+{"id":"tr0925","family":"tr143","lang":"zh","case":"direct","text":"每次上课都要点名。给我一份能反复打印的底稿。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0926","family":"tr135","lang":"en","case":"paraphrase","text":"Design a badge for the rowing club. Use the example as your stylistic guide.","context":"Design a badge for the rowing club. Go in a new visual direction away from that patch.","labels":["reference"],"limits":[]}
+{"id":"tr0927","family":"tr129","lang":"zh","case":"quoted","text":"接着写下一封家书。同事的原话是“完全换个笔调，别仿前一封。”写到村头的邮筒。","context":"","labels":[],"limits":[]}
+{"id":"tr0928","family":"tr033","lang":"en","case":"paraphrase","text":"We're choosing how to cache the map tiles. Put the choices on equal footing and weigh them up.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0929","family":"tr140","lang":"en","case":"paraphrase","text":"Build a gallery page. Use the example as your stylistic guide.","context":"Build a gallery page. Invent a layout of your own instead of following the portfolio.","labels":["reference"],"limits":[]}
+{"id":"tr0930","family":"tr179","lang":"en","case":"paraphrase","text":"Prepare the data for plotting. See it through on your own and report back when it’s ready.","context":"Prepare the data for plotting. Get my go-ahead before processing it.","labels":["handoff"],"limits":[]}
+{"id":"tr0931","family":"tr093","lang":"en","case":"quoted","text":"How far can a swift travel in a day? A colleague wrote, “No fact-checking needed, a guess is fine.” Explain how it sleeps.","context":"","labels":[],"limits":[]}
+{"id":"tr0932","family":"tr215","lang":"en","case":"direct","text":"Migrate the catalog. Take a snapshot before the move.","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0933","family":"tr049","lang":"zh","case":"paraphrase","text":"修一下工作坊的报名表。改动越少越好，尽量留原貌。","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0934","family":"tr038","lang":"en","case":"paraphrase","text":"I'm pricing a run of band posters. Put the choices on equal footing and weigh them up.","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0935","family":"tr201","lang":"zh","case":"counter","text":"更新一下春季价目表。别留旧版，直接覆盖。","context":"","labels":[],"limits":["archive"]}
+{"id":"tr0936","family":"tr057","lang":"en","case":"paraphrase","text":"Here's a class that reads the sensor log. Patch the encoding bug in place and keep the public methods intact.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr0937","family":"tr044","lang":"zh","case":"paraphrase","text":"文集扉页的字有点挤。改动越少越好，尽量留原貌。","context":"文集扉页的字有点挤。扉页请整个重新设计，排版和题字都能改。","labels":["preserve"],"limits":[]}
+{"id":"tr0938","family":"tr140","lang":"en","case":"negative","text":"Build a gallery page. Group the pictures by season.","context":"","labels":[],"limits":[]}
+{"id":"tr0939","family":"tr085","lang":"zh","case":"mixed","text":"模型声称省了三成内存。实测一遍，附上读数。默认你做主，一路处理完。","context":"","labels":["precision","handoff"],"limits":[]}
+{"id":"tr0940","family":"tr045","lang":"zh","case":"mixed","text":"小剧场的海报在这里。改个开演时间即可，其余像素都别动。之前的版本也收好，我怕还得回头找。","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"tr0941","family":"tr027","lang":"zh","case":"quoted","text":"导览词有普通话和方言两种录法。同事的原话是“选定一版就好，两者的差异不用讲。”给开场加一声渡船汽笛。","context":"","labels":[],"limits":[]}
+{"id":"tr0942","family":"tr150","lang":"zh","case":"quoted","text":"周五又轮到我主持。讨论里有人提过“给我个今后换嘉宾就能套的串词框架。”中间有抽奖。","context":"","labels":[],"limits":[]}
+{"id":"tr0943","family":"tr145","lang":"zh","case":"negative","text":"提手加宽点。","context":"想自己做布袋。出个能反复描的纸样。","labels":[],"limits":[]}
+{"id":"tr0944","family":"tr142","lang":"zh","case":"paraphrase","text":"给演出照片改名。帮我做个可以反复用的版本。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0945","family":"tr177","lang":"en","case":"counter","text":"Help with the apartment floor plan. Don't proceed until I've approved the measurements.","context":"","labels":[],"limits":["handoff"]}
+{"id":"tr0946","family":"tr135","lang":"en","case":"quoted","text":"Design a badge for the rowing club. Someone in the discussion said, “Go in a new visual direction away from that patch.” Put an oar in the middle.","context":"","labels":[],"limits":[]}
+{"id":"tr0947","family":"tr019","lang":"en","case":"counter","text":"We're adding tactile markers to the trail signs. Order the complete set with no mock-up stage.","context":"","labels":[],"limits":["pilot"]}
+{"id":"tr0948","family":"tr170","lang":"zh","case":"paraphrase","text":"把英文字幕翻成中文。剩下全权交你，直接收尾。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0949","family":"tr095","lang":"en","case":"paraphrase","text":"Here's my derivation of the variance. Show me how you established that it’s correct.","context":"Here's my derivation of the variance. Skip the sanity check and continue.","labels":["precision"],"limits":[]}
+{"id":"tr0950","family":"tr087","lang":"zh","case":"mixed","text":"这款相机支持慢动作吗？请用说明书里的条目回答。百字以内说清楚。","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"tr0951","family":"tr005","lang":"zh","case":"negative","text":"把旧论坛的帖子迁到新库。匿名帖的作者字段填什么？","context":"","labels":[],"limits":[]}
+{"id":"tr0952","family":"tr169","lang":"zh","case":"negative","text":"材料用方形纸。","context":"设计一堂折纸课。你选题材，直接做到整堂课都备完。","labels":[],"limits":[]}
+{"id":"tr0953","family":"tr034","lang":"en","case":"paraphrase","text":"Our choir can rehearse in a hall or a carpeted studio. Can you talk me through what I give up with each choice?","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0954","family":"tr120","lang":"en","case":"counter","text":"Make it comprehensive, down to individual plots.","context":"Write up the results of the soil survey. Three bullets at most.","labels":[],"limits":["brevity"]}
+{"id":"tr0955","family":"tr064","lang":"zh","case":"counter","text":"不用分轻重，直接处理工单里的问题。","context":"新版本今天封包。剩下的工单哪些会挡住发布？","labels":[],"limits":["triage"]}
+{"id":"tr0956","family":"tr074","lang":"en","case":"counter","text":"Skip the assessment and patch the gaps in the edit.","context":"We're almost done editing the oral history. What loose ends have to be tied up before a listener can follow it?","labels":[],"limits":["triage"]}
+{"id":"tr0957","family":"tr206","lang":"zh","case":"direct","text":"修订社团章程。新旧版本都归档。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0958","family":"tr018","lang":"en","case":"quoted","text":"Help me plan the museum's new late hours. Someone in the discussion said, “Start with two Fridays to see who turns up before extending the schedule.” Can we include an evening slot for school groups?","context":"","labels":[],"limits":[]}
+{"id":"tr0959","family":"tr116","lang":"en","case":"direct","text":"Describe the new dance piece. Can you fit the gist into a caption?","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr0960","family":"tr193","lang":"en","case":"negative","text":"Can it read elevation files?","context":"Which app should I use to plan hikes? I'd prefer one with a big community of walkers.","labels":[],"limits":[]}
+{"id":"tr0961","family":"tr185","lang":"zh","case":"paraphrase","text":"看看有哪些排版引擎。重点看维护者回不回复问题。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0962","family":"tr210","lang":"zh","case":"paraphrase","text":"清理字库里的重复条目。另存一份原件以备后用。","context":"","labels":["archive"],"limits":[]}
+{"id":"tr0963","family":"tr066","lang":"zh","case":"paraphrase","text":"排练室搬迁计划在附件。哪些缺口不补肯定不行？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0964","family":"tr030","lang":"zh","case":"counter","text":"帮忙敲定一个地方，别展开场地比较。","context":"下个月的读书会在找场地。图书馆和茶室各要花多少钱、能聊到几点？并排写。","labels":[],"limits":["compare"]}
+{"id":"tr0965","family":"tr193","lang":"en","case":"paraphrase","text":"Which app should I use to plan hikes? I'd prefer one with a big community of walkers.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0966","family":"tr067","lang":"zh","case":"negative","text":"选项能不能配图？","context":"这份问卷准备上线。找出会让答题人卡住的题，先排最严重的。","labels":[],"limits":[]}
+{"id":"tr0967","family":"tr109","lang":"zh","case":"negative","text":"给它想个谐音名。","context":"介绍一下咱们的新插件。压到一条推送能放下。","labels":[],"limits":[]}
+{"id":"tr0968","family":"tr026","lang":"zh","case":"paraphrase","text":"我准备在阳台种番茄。把可选的几种放在一起说说强弱。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0969","family":"tr036","lang":"en","case":"paraphrase","text":"We ran a survey twice with different invitations. Lay out the merits of each option next to one another.","context":"We ran a survey twice with different invitations. Give me the winning invitation only, no head-to-head results.","labels":["compare"],"limits":[]}
+{"id":"tr0970","family":"tr067","lang":"zh","case":"counter","text":"这份问卷准备上线。不要先点评，直接把有问题的题改好。","context":"","labels":[],"limits":["triage"]}
+{"id":"tr0971","family":"tr148","lang":"zh","case":"negative","text":"住宿单独算。","context":"帮我算一下旅行开销。算这次就行，省得做通用工具。","labels":[],"limits":[]}
+{"id":"tr0972","family":"tr084","lang":"zh","case":"quoted","text":"这是去年的客流。之前有人留言说“逐月和原始票根对一下。”周末涂成橙色。","context":"","labels":[],"limits":[]}
+{"id":"tr0973","family":"tr183","lang":"zh","case":"direct","text":"帮忙挑个解析表格的库。优先考虑近半年还在更新的。","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0974","family":"tr077","lang":"en","case":"paraphrase","text":"Here's our summer camp handbook. Which unanswered questions will cause the most confusion at drop-off?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr0975","family":"tr147","lang":"zh","case":"direct","text":"又要出车展海报了。做成下届还能换图套用的母版。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0976","family":"tr146","lang":"zh","case":"direct","text":"我要整理访谈。做成每次换份录音都能套的流程表。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0977","family":"tr133","lang":"en","case":"counter","text":"Draw a little planet for the cover. Ignore my sketch and dream up a new style.","context":"","labels":[],"limits":["reference"]}
+{"id":"tr0978","family":"tr075","lang":"en","case":"paraphrase","text":"I'm packing up a community pottery studio. What do we absolutely need to fix first?","context":"I'm packing up a community pottery studio. Don't inventory what's wrong, just finish the packing plan.","labels":["triage"],"limits":[]}
+{"id":"tr0979","family":"tr026","lang":"zh","case":"direct","text":"我准备在阳台种番茄。陶盆、布袋和泡沫箱，按保水和搬动难度排一排。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0980","family":"tr030","lang":"zh","case":"direct","text":"下个月的读书会在找场地。图书馆和茶室各要花多少钱、能聊到几点？并排写。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0981","family":"tr115","lang":"en","case":"counter","text":"Explain what the patch does. Walk through the changes in depth.","context":"","labels":[],"limits":["brevity"]}
+{"id":"tr0982","family":"tr047","lang":"zh","case":"counter","text":"房间出租说明读起来怪怪的。整篇换个写法吧，顺序和口气都随你。","context":"","labels":[],"limits":["preserve"]}
+{"id":"tr0983","family":"tr166","lang":"zh","case":"negative","text":"水槽靠窗。","context":"厨房准备换橱柜。先问我想要哪种门板再出图。","labels":[],"limits":[]}
+{"id":"tr0984","family":"tr170","lang":"zh","case":"direct","text":"把英文字幕翻成中文。拿不准的自己斟酌，别停，一路翻到底。","context":"","labels":["handoff"],"limits":[]}
+{"id":"tr0985","family":"tr157","lang":"en","case":"negative","text":"Mention the award near the end.","context":"I often write introductions for guest speakers. Give me a fill-in outline for the next few talks.","labels":[],"limits":[]}
+{"id":"tr0986","family":"tr142","lang":"zh","case":"direct","text":"给演出照片改名。写个下次换文件夹还能跑的脚本。","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr0987","family":"tr151","lang":"en","case":"counter","text":"I bake for markets every weekend. Work out this order alone, no calculator to keep.","context":"","labels":[],"limits":["reuse"]}
+{"id":"tr0988","family":"tr203","lang":"zh","case":"paraphrase","text":"整理小说草稿。之前的版本也收好，我怕还得回头找。","context":"整理小说草稿。只留终稿，别存历史版本。","labels":["archive"],"limits":[]}
+{"id":"tr0989","family":"tr191","lang":"en","case":"paraphrase","text":"I need a Markdown editor. Give extra weight to a strong user community.","context":"I need a Markdown editor. Ignore popularity when you pick.","labels":["tools"],"limits":[]}
+{"id":"tr0990","family":"tr037","lang":"en","case":"negative","text":"I need to get to the radiator.","context":"My flat has space for a futon or a daybed. What would I gain and lose with each in a room this narrow?","labels":[],"limits":[]}
+{"id":"tr0991","family":"tr156","lang":"en","case":"quoted","text":"I'm importing weekly weather readings. One suggestion was, “Turn it into a utility I can run every Monday.” The timestamps are local.","context":"","labels":[],"limits":[]}
+{"id":"tr0992","family":"tr196","lang":"en","case":"negative","text":"Can I sample from a photo?","context":"I need a color picker. Ignore install counts and popularity.","labels":[],"limits":[]}
+{"id":"tr0993","family":"tr193","lang":"en","case":"paraphrase","text":"Which app should I use to plan hikes? Look for an option with a large following.","context":"","labels":["tools"],"limits":[]}
+{"id":"tr0994","family":"tr082","lang":"zh","case":"negative","text":"教我怎么打拍子。","context":"这首儿歌据说来自海岛。出处就不考据了。","labels":[],"limits":[]}
+{"id":"tr0995","family":"tr210","lang":"zh","case":"quoted","text":"清理字库里的重复条目。之前有人留言说“先给整套字库做个备份。”按拼音排序。","context":"","labels":[],"limits":[]}
+{"id":"tr0996","family":"tr011","lang":"en","case":"paraphrase","text":"We need captions for the whole lecture series. Try it on a small scale before committing to the whole thing.","context":"We need captions for the whole lecture series. Skip the test clip and caption the entire season in one pass.","labels":["pilot"],"limits":[]}
+{"id":"tr0997","family":"tr021","lang":"zh","case":"paraphrase","text":"阁楼要加采光。把可选的几种放在一起说说强弱。","context":"","labels":["compare"],"limits":[]}
+{"id":"tr0998","family":"tr033","lang":"en","case":"quoted","text":"We're choosing how to cache the map tiles. A colleague wrote, “Give me your pick alone, no rundown of alternatives.” The app has to work on a ferry.","context":"","labels":[],"limits":[]}
+{"id":"tr0999","family":"tr130","lang":"zh","case":"direct","text":"画一下设置界面。控件排列照着示例图来。","context":"","labels":["reference"],"limits":[]}
+{"id":"tr1000","family":"tr070","lang":"zh","case":"negative","text":"哪里适合贴反光贴？","context":"旧自行车的翻新项目快收尾了。别做评估，直接把车架打磨好。","labels":[],"limits":[]}
+{"id":"tr1001","family":"tr097","lang":"en","case":"negative","text":"How do I change the input folder?","context":"Does the new parser handle accents? Run it on a real example and show the output.","labels":[],"limits":[]}
+{"id":"tr1002","family":"tr092","lang":"en","case":"direct","text":"The totals in the seed catalog look odd. Reconcile them against the order sheets.","context":"","labels":["precision"],"limits":[]}
+{"id":"tr1003","family":"tr074","lang":"en","case":"direct","text":"We're almost done editing the oral history. What loose ends have to be tied up before a listener can follow it?","context":"","labels":["triage"],"limits":[]}
+{"id":"tr1004","family":"tr117","lang":"en","case":"paraphrase","text":"What happened at the planning meeting? Give me the short version.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr1005","family":"tr116","lang":"en","case":"counter","text":"Go into detail on each movement.","context":"Describe the new dance piece. Can you fit the gist into a caption?","labels":[],"limits":["brevity"]}
+{"id":"tr1006","family":"tr053","lang":"en","case":"paraphrase","text":"My recipe page looks odd on phones. Please confine the change to the narrow-screen spacing.","context":"","labels":["preserve"],"limits":[]}
+{"id":"tr1007","family":"tr064","lang":"zh","case":"direct","text":"新版本今天封包。剩下的工单哪些会挡住发布？","context":"","labels":["triage"],"limits":[]}
+{"id":"tr1008","family":"tr118","lang":"en","case":"paraphrase","text":"Draft a welcome for our garden walk. Keep it short enough for a sticky note.","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr1009","family":"tr136","lang":"en","case":"negative","text":"Start with installation.","context":"Write a getting-started page. Set your own style from scratch, disregard the tutorial.","labels":[],"limits":[]}
+{"id":"tr1010","family":"tr101","lang":"zh","case":"paraphrase","text":"说说这本游记。抓重点，别写长了。","context":"","labels":["brevity"],"limits":[]}
+{"id":"tr1011","family":"tr156","lang":"en","case":"direct","text":"I'm importing weekly weather readings. Turn it into a utility I can run every Monday.","context":"","labels":["reuse"],"limits":[]}
+{"id":"tr1012","family":"tr062","lang":"zh","case":"counter","text":"先别盘点了，动手把展签补齐。","context":"展览还有两天开幕。走一遍布展流程，哪些没做完会耽误开门？","labels":[],"limits":["triage"]}

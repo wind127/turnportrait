@@ -29,6 +29,8 @@ def markdown(p):
              f"{a['accepted']} 条有效请求，覆盖 {p['days']} 个活跃日。", "",
              "下列内容是供本人判断的建议。原句经过基础遮盖和空白整理。"
              "不同任务可能要求相反的处理方式，未经确认请勿作为长期规则。", ""]
+    if p["engine"] == "hybrid":
+        lines.extend(["使用本地向量模型补充短请求的判读。语义候选需核对整句话。", ""])
     for c in p["cards"]:
         lines.extend([f"## {c['title']}", "", c["advice"], "",
                       f"适用场景为{c['scope']}。{c['boundary']}", "",
@@ -39,10 +41,21 @@ def markdown(p):
             lines.extend([f"本机模型对 {flagged} 条匹配存疑，详见交互报告。", ""])
         for key, prefix in [("support", "依据"), ("limits", "另一个情境")]:
             for r in c[key][:3]:
-                lines.extend([f"- {prefix}　{r['time']}　{r['source']}　`{r['ref']}`",
+                method = {"vector": "整句语义", "rule": "直接匹配", "context": "联系上文"}[r["method"]]
+                lines.extend([f"- {prefix}　{method}　{r['time']}　{r['source']}　`{r['ref']}`",
                               f"  > {markdown_text(r['quote'])}", ""])
+                if "previous" in r:
+                    prev = r["previous"]
+                    lines.extend([f"  同一会话上一条 `{prev['ref']}`", f"  > {markdown_text(prev['quote'])}", ""])
     if not p["cards"]:
         lines.extend(["没有匹配的候选。可以先检查输入、日期和语言。", ""])
+    if p.get("pending"):
+        lines.extend(["## 待复核", "", "下列推断未计入建议、复现次数或导出内容。", ""])
+        for item in p["pending"]:
+            direction = "正向" if item["side"] == "labels" else "反向"
+            h = item["evidence"]
+            lines.extend([f"- {item['title']}（{direction}）　{item['why']}　`{h['ref']}`",
+                          f"  > {markdown_text(h['quote'])}", ""])
     lines.extend(["## 话题索引", "", "话题按词语命中归类，允许重叠。", ""])
     for t in p["topics"]:
         lines.append(f"- {t['name']}　{t['sessions']} 个会话，{t['count']} 条")
@@ -59,9 +72,10 @@ def render(p):
     return template.replace("__PORTRAIT_DATA__", data)
 
 
-def contents(events, audit, votes):
-    for_report = analyze(events, dict(audit, reviewed=bool(votes)), votes)
+def contents(events, audit, votes, decisions=None):
+    for_report = analyze(events, dict(audit, reviewed=bool(votes)), votes, decisions)
     for_report["phrases"] = discover(events)
+    for_report["pending"] = getattr(decisions, "pending", [])
     return {
         "portrait.json": serialize(for_report) + "\n",
         "profile.md": markdown(for_report),
@@ -79,9 +93,9 @@ def guard(dest):
         raise ValueError("Pick a private directory outside any Git checkout.")
 
 
-def write(dest, events, audit, votes):
+def write(dest, events, audit, votes, decisions=None):
     guard(dest)
-    bundle = contents(events, audit, votes)
+    bundle = contents(events, audit, votes, decisions)
     dest.mkdir(mode=0o700, parents=True)
     checks = {}
     for name, data in bundle.items():
@@ -93,16 +107,16 @@ def write(dest, events, audit, votes):
     (dest / "manifest.json").write_bytes((serialize(manifest) + "\n").encode())
 
 
-def verify(folder, events, audit):
+def verify(folder, events, audit, decisions=None):
     manifest = json.loads((folder / "manifest.json").read_bytes())
     if manifest["version"] != __version__:
         raise ValueError("Use the original TurnPortrait version for verification")
     votes = json.loads((folder / "votes.json").read_bytes())
-    expected = {rule.key + "/" + h["ref"] for rule, hits, _ in candidates(events) for h in hits}
+    expected = {rule.key + "/" + h["ref"] for rule, hits, _ in candidates(events, decisions) for h in hits}
     if not isinstance(votes, dict) or (votes and set(votes) != expected) or any(
             v not in OPTIONS for v in votes.values()):
         raise ValueError("Invalid vote ledger")
-    for name, data in contents(events, audit, votes).items():
+    for name, data in contents(events, audit, votes, decisions).items():
         saved = (folder / name).read_bytes()
         if saved != data.encode() or sha256(saved).hexdigest() != manifest["sha256"][name]:
             raise ValueError(f"Reproduction failed for {name}")

@@ -46,9 +46,9 @@ def ask(model, port, label, batch):
         raise ValueError("Local model returned invalid votes") from exc
 
 
-def review(events, port, model):
+def review(events, port, model, decisions=None):
     votes = {}
-    for rule, hits, _ in candidates(events):
+    for rule, hits, _ in candidates(events, decisions):
         for start in range(0, len(hits), 8):
             batch = hits[start:start + 8]
             results = ask(model, port, rule.title, batch)

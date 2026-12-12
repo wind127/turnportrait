@@ -112,8 +112,14 @@ def window(row, match):
                 trailing=len(text) > match.end() + 60, match=match.group(), index=match.start() - start, pattern=digest(template(text))[:16])
 
 
-def candidates(events):
+def candidates(events, decisions=None):
     """Match one excerpt per side per turn. Never combine two sessions in a quote."""
+    from .inference import cards, prepare
+    yield from cards(decisions or prepare(events))
+
+
+def legacy(events):
+    """The 0.3 matcher, retained for matched ablations."""
     prepared = [(row, mask(row["text"]), clauses(row["text"]))
                 for row in events if not INDIRECT.search(row["text"])]
     for rule in SIGNALS:
@@ -175,12 +181,14 @@ def variety(entries):
     return chosen + pending
 
 
-def analyze(events, audit, votes=None):
+def analyze(events, audit, votes=None, decisions=None):
+    from .inference import prepare
+    decisions = decisions or prepare(events)
     votes = votes or {}
     cards = []
     flagged = []
     coverage = set()
-    for rule, kept, limits in candidates(events):
+    for rule, kept, limits in candidates(events, decisions):
         for h in kept:
             coverage.add(h["ref"])
             if votes:
@@ -206,7 +214,10 @@ def analyze(events, audit, votes=None):
         card["signature"] = digest(rule.key, rule.advice, sorted(relevant))
         cards.append(card)
     cards.sort(key=lambda c: (c["level"] == "局部线索", -c["days"], -c["sessions"]))
-    return dict(schema=2, audit=audit, covered=len(coverage), sessions=len({e["session"] for e in events}),
+    return dict(schema=3, audit=audit, engine=decisions.engine, training_sha256=decisions.training_sha256,
+                unmatched_limits={r.key: decisions.hits["limits", r.key] for r in SIGNALS
+                                  if decisions.hits["limits", r.key] and not decisions.hits["labels", r.key]},
+                covered=len(coverage), sessions=len({e["session"] for e in events}),
                 days=len({e["time"][:10] for e in events}), first=events[0]["time"][:10],
                 last=events[-1]["time"][:10], cards=cards, flagged=flagged,
                 indirect=sum(bool(INDIRECT.search(e["text"])) for e in events),

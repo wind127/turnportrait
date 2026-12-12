@@ -2,11 +2,21 @@
 
 从自己的 AI 对话里找出反复出现的协作要求。点击建议查看引文、日期、适用范围和相反的要求，最后只导出愿意保留的部分。
 
-**Python 3.10+ · 无运行时依赖 · 默认离线 · MIT**
+**Python 3.10+ · 默认仅需标准库 · 本机离线分析 · MIT**
 
 ![模拟社区果园用户的协作报告](examples/preview.png)
 
-## v0.3.0 评测
+## v0.4.0
+
+新版可以区分「照旧」与「这次不用照旧」，并在报告里同时展示当前请求和上一条依据。程序仅在同会话的明确回指中沿用上文，归档和执行授权均不继承。对简短的间接表达，可以启用本地混合分类器。每条证据会注明直接匹配、联系上文或整句语义推断。
+
+[中英文评测与模型对照](benchmark/v4/README.md)　[逐项得分](benchmark/v4/results.json)　[原始预测](benchmark/v4/predictions)
+
+新增 2,002 条合成请求，按 550 个场景分组。另用 200 条独立请求检验复核分流。默认模式使用规则，混合模式需要额外模型文件。安装主程序不会安装模型或访问会话。
+
+在独立编写的 528 条盲测中，正向 F1 从 v0.3.0 的 0.566 提升至新版规则的 0.710，混合分类器分流前为 0.854。混合方案精确率 88.9%、召回率 82.3%，间接表达 F1 为 0.858。最终档案把部分易误判结果放入待复核区，在同一批请求上计入档案的正向 F1 为 0.840。分流规则和追加独立测试见评测说明。这些是合成请求的分类指标，无法衡量人格或身份判断。
+
+## v0.3.0 历史评测
 
 [完整结果](benchmark/RESULTS.md)　[评测方法与复跑命令](benchmark/README.md)　[机器可读数据](benchmark/results.json)
 
@@ -63,7 +73,19 @@ python -m turnportrait build --source chatgpt=chatgpt.zip --source claude=claude
 - **复现条件**要求跨两个会话、两个日期且至少两种表述。数字、章节序号及标点会被归一化。至少三个会话且首尾相隔七天才标为跨周复现。反向线索单独列出，可能只是不同情境。
 - **边界**内置十一类中英文规则，界面为中文。无法保证识别讽刺、代写、混合语言、所有转述或自动注入内容。频繁讨论某主题不代表职业或身份。请求不证明任务已完成，过去的委托也不能授权下一次操作。
 
-想扩展一个场景，请在 [analysis.py](turnportrait/analysis.py) 的 `SIGNALS` 和 [language.py](turnportrait/language.py) 的 `CUES` 中登记相同的键，给出适用范围、正向表达和反向线索。扩展评测时同步更新 `benchmark/metrics.py` 的类别表。在合成数据中覆盖正例、否定和同模板复现。
+想扩展一个场景，请在 [analysis.py](turnportrait/analysis.py) 的 `SIGNALS`、[language.py](turnportrait/language.py) 的 `CUES` 和 [extended.py](turnportrait/extended.py) 中登记相同的键，给出适用范围、正向表达和反向线索。扩展评测时同步更新 `benchmark/metrics.py` 的类别表。在合成数据中覆盖正例、否定和同模板复现。
+
+## 本地混合分析
+
+从源码目录运行。把 [multilingual-e5-small 的 tokenizer.json](https://huggingface.co/Xenova/multilingual-e5-small/blob/main/tokenizer.json) 和 [量化 ONNX 权重](https://huggingface.co/Xenova/multilingual-e5-small/blob/main/onnx/model_quantized.onnx) 放在同一个目录，分别命名为 `tokenizer.json` 与 `model_quantized.onnx`。程序按 [固定 SHA-256](turnportrait/vectors.py) 校验，文件不符会停止。依赖和模型需提前准备，分析时不下载文件。
+
+```sh
+python -m pip install ".[semantic]"
+python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orchard-semantic --train benchmark/v4/train.jsonl --encoder ../e5
+python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-semantic --train benchmark/v4/train.jsonl --encoder ../e5
+```
+
+两个参数需一起传入。每次在内存里用指定的合成训练集和随包短句重新拟合分类器。个人请求仅用于预测。当前实现适合个人规模的记录，训练矩阵随训练条数呈平方增长，查询矩阵随记录数增长。长度超过 180 个字符的请求只采用规则判读。整句高亮表示模型判读的范围，不能据此断定每个词都支持该解释。对单靠模型推断的推进与暂停要求、少于八个有效字符的短句、含遮盖标记的文本，以及缺少社区线索的选型偏好，程序会将它们放入「数据说明」的「待复核」区，不计入建议和导出。部分反向线索没有对应的正向建议，单独保存在 `portrait.json` 的 `unmatched_limits` 中。
 
 ## 可选的本机模型复查
 
@@ -86,7 +108,7 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 |`votes.json`|可选模型的复查意见，默认空对象|
 |`manifest.json`|工具版本和各文件 SHA-256|
 
-用原版本、相同输入、时区及截止时间，改用 `verify` 子命令并指定已有目录。复核会重新读取源文件、使用已保存的模型判断重建输出并逐字节比较。不要传模型参数。验证可以发现输入或文件变化，不能证明模型判断正确，也不能抵抗同时修改数据和清单的攻击。活动日志变化会影响计数，建议先留存只读副本。
+用原版本、相同输入、时区及截止时间，改用 `verify` 子命令并指定已有目录。复核会重新读取源文件、使用已保存的模型判断重建输出并逐字节比较。复查模式不需要重传 `--review-port` 和 `--model`。混合模式仍需相同的 `--train`、`--encoder`、Python 和数值依赖环境。验证可以发现输入或文件变化，不能证明模型判断正确，也不能抵抗同时修改数据和清单的攻击。活动日志变化会影响计数，建议先留存只读副本。
 
 链接、部分路径、常见令牌等会做基础遮盖。报告仍可能含有姓名、商业信息及其他敏感内容，全部输出均需私下保管。应用不加密目录，不更新任何助手的记忆。
 
@@ -94,6 +116,6 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 
 TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the two commands in the orchard example with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
 
-See the [evaluation protocol](benchmark/README.md) and [results](benchmark/RESULTS.md). Run `python -m benchmark --split all --check` from a checkout to evaluate all synthetic cases offline.
+The [v0.4.0 evaluation](benchmark/v4/README.md) compares bilingual rules, lexical and E5 vectors, hybrid inference and local instruction models. Run `python -m benchmark.v4 --check` to replay scores and both rule systems without model downloads. The [earlier protocol](benchmark/README.md) and `python -m benchmark --split all --check` cover 350 regression cases.
 
 Run `python -m unittest discover -s tests -v` to test the parsers, evidence rules, privacy safeguards and reproducibility. To install the command in a virtual environment, run `python -m pip install .`.

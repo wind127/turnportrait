@@ -1,0 +1,462 @@
+{"id":"va0001","family":"va001","lang":"zh","case":"direct","text":"新菜单先拿两道凉菜试印，颜色对了再印整本。","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0002","family":"va001","lang":"zh","case":"paraphrase","text":"能先让我摸到一张成品再决定这批怎么印吗？","context":"菜单要换纸张。","labels":["pilot"],"limits":[]}
+{"id":"va0003","family":"va001","lang":"zh","case":"counter","text":"菜单直接全量印刷，跳过打样。","context":"","labels":[],"limits":["pilot"]}
+{"id":"va0004","family":"va002","lang":"zh","case":"paraphrase","text":"整季播客都想配文字。先挑开场那段跑一下，我听听时间轴准不准。","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0005","family":"va002","lang":"zh","case":"mixed","text":"给播客加字幕，先试做一期，录音里的停顿都留着。","context":"","labels":["pilot","preserve"],"limits":[]}
+{"id":"va0006","family":"va002","lang":"zh","case":"quoted","text":"同事说“先拿一期试水”，试水在这里怎么翻译？","context":"","labels":[],"limits":[]}
+{"id":"va0007","family":"va003","lang":"zh","case":"mixed","text":"老照片先修一张看看，原图单独存放。","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"va0008","family":"va003","lang":"zh","case":"counter","text":"老相册有六百张。这次不用出样片，整批做吧。","context":"","labels":[],"limits":["pilot"]}
+{"id":"va0009","family":"va003","lang":"zh","case":"negative","text":"照片上有个“试拍”水印，是什么功能加的？","context":"","labels":[],"limits":[]}
+{"id":"va0010","family":"va004","lang":"zh","case":"paraphrase","text":"给礼盒画个纸样，我得先折一个看看能不能装下杯子。","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0011","family":"va004","lang":"zh","case":"direct","text":"先做小样，合适再开工。","context":"礼盒要赶上下周的集市。","labels":["pilot"],"limits":[]}
+{"id":"va0012","family":"va004","lang":"zh","case":"quoted","text":"供应商的信里写着“先小批试产”，提取里面的动词。","context":"","labels":[],"limits":[]}
+{"id":"va0013","family":"va005","lang":"zh","case":"mixed","text":"导购培训先开个小班，顺便对比两套话术的反馈。","context":"","labels":["pilot","compare"],"limits":[]}
+{"id":"va0014","family":"va005","lang":"zh","case":"paraphrase","text":"要是培训只找一个班先探探反应，怎么安排？","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0015","family":"va005","lang":"zh","case":"counter","text":"不用再试点了，所有门店一起上。","context":"上次的培训只覆盖了前台。","labels":[],"limits":["pilot"]}
+{"id":"va0016","family":"va006","lang":"zh","case":"quoted","text":"小说里裁缝说“先缝一只袖子看看”。他是什么心情？","context":"","labels":[],"limits":[]}
+{"id":"va0017","family":"va006","lang":"zh","case":"paraphrase","text":"布不够浪费的，先用旧床单做件坯衣，版型合了再裁真丝。","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0018","family":"va006","lang":"zh","case":"mixed","text":"裙子先做小样再出全套图，中间你自己把握，不必等我。","context":"","labels":["pilot","handoff"],"limits":[]}
+{"id":"va0019","family":"va007","lang":"zh","case":"counter","text":"不抽几条试了，全部一次导完。","context":"导入这些老账单。","labels":[],"limits":["pilot"]}
+{"id":"va0020","family":"va007","lang":"zh","case":"negative","text":"导入预演早结束了，现在的进度条怎么是灰的？","context":"","labels":[],"limits":[]}
+{"id":"va0021","family":"va007","lang":"zh","case":"direct","text":"账单导入先试十条，没问题再跑剩下的。","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0022","family":"va008","lang":"en","case":"paraphrase","text":"Let's fly the new check-in routine past one cabin before camp-wide rollout.","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0023","family":"va008","lang":"en","case":"counter","text":"Roll out check-in to the whole camp in one go. No trial.","context":"","labels":[],"limits":["pilot"]}
+{"id":"va0024","family":"va008","lang":"en","case":"negative","text":"The campers finished a trial hike. Suggest a name for their team.","context":"","labels":[],"limits":[]}
+{"id":"va0025","family":"va009","lang":"en","case":"mixed","text":"Give me a three-line plan for piloting compost pickup on one street.","context":"","labels":["pilot","brevity"],"limits":[]}
+{"id":"va0026","family":"va009","lang":"en","case":"direct","text":"Set up a neighborhood compost service. Start with a small pilot before we expand.","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0027","family":"va009","lang":"en","case":"quoted","text":"Does “test it on one block first” sound bossy in a flyer?","context":"","labels":[],"limits":[]}
+{"id":"va0028","family":"va010","lang":"en","case":"counter","text":"Skip the test render and export every animation now.","context":"","labels":[],"limits":["pilot"]}
+{"id":"va0029","family":"va010","lang":"en","case":"paraphrase","text":"Can I see how it lands on five seconds before we commit?","context":"Those clips all need a soft glow.","labels":["pilot"],"limits":[]}
+{"id":"va0030","family":"va010","lang":"en","case":"mixed","text":"Make a proof of the opening shot in the style of my mood board before doing the rest.","context":"","labels":["pilot","reference"],"limits":[]}
+{"id":"va0031","family":"va011","lang":"en","case":"direct","text":"Try a few records before converting the entire catalog.","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0032","family":"va011","lang":"en","case":"quoted","text":"The spec says “pilot on one shelf.” What does shelf mean here?","context":"","labels":[],"limits":[]}
+{"id":"va0033","family":"va011","lang":"en","case":"paraphrase","text":"Dip a toe in with the poetry drawer first.","context":"Move the library cards to digital.","labels":["pilot"],"limits":[]}
+{"id":"va0034","family":"va012","lang":"en","case":"negative","text":"I used to be a pilot. Write a retirement party invitation.","context":"","labels":[],"limits":[]}
+{"id":"va0035","family":"va012","lang":"en","case":"mixed","text":"Trial the flight booking form with one team first and verify the reported error counts.","context":"","labels":["pilot","precision"],"limits":[]}
+{"id":"va0036","family":"va012","lang":"en","case":"counter","text":"Launch it everywhere, no beta period.","context":"Can we add seat choice to the booking form?","labels":[],"limits":["pilot"]}
+{"id":"va0037","family":"va013","lang":"en","case":"paraphrase","text":"I want to taste one dumpling before the filling goes into all sixty. Work that into the recipe.","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0038","family":"va013","lang":"en","case":"mixed","text":"Plan a test batch of jam and give me a reusable scaling chart.","context":"","labels":["pilot","reuse"],"limits":[]}
+{"id":"va0039","family":"va013","lang":"en","case":"quoted","text":"My aunt wrote “try half a batch first.” Fix the punctuation in her note.","context":"","labels":[],"limits":[]}
+{"id":"va0040","family":"va014","lang":"en","case":"direct","text":"Test the email theme on a single draft before applying it to the archive.","context":"","labels":["pilot"],"limits":[]}
+{"id":"va0041","family":"va014","lang":"en","case":"paraphrase","text":"Same drill as with the website, a tiny dry run before the big switch.","context":"Restyle the newsletter.","labels":["pilot"],"limits":[]}
+{"id":"va0042","family":"va014","lang":"en","case":"counter","text":"Forget about a sample issue. Apply the theme to the whole backlist.","context":"","labels":[],"limits":["pilot"]}
+{"id":"va0043","family":"va015","lang":"zh","case":"mixed","text":"把合租和独居的花销并排算一下，一张小表就够。","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"va0044","family":"va015","lang":"zh","case":"paraphrase","text":"搬出去住，自己租和找室友各得牺牲什么？","context":"","labels":["compare"],"limits":[]}
+{"id":"va0045","family":"va015","lang":"zh","case":"counter","text":"帮我拿个租房主意。别展开比较，直接选一种。","context":"","labels":[],"limits":["compare"]}
+{"id":"va0046","family":"va016","lang":"zh","case":"negative","text":"云台页面上的“对比度”是什么意思？","context":"","labels":[],"limits":[]}
+{"id":"va0047","family":"va016","lang":"zh","case":"direct","text":"对比手持云台和三脚架拍夜市的效果。","context":"","labels":["compare"],"limits":[]}
+{"id":"va0048","family":"va016","lang":"zh","case":"paraphrase","text":"上面那两件器材，各自在什么场合占优势？","context":"我想拍夜市摊位。","labels":["compare"],"limits":[]}
+{"id":"va0049","family":"va017","lang":"zh","case":"quoted","text":"推销员说“货比三家”，这句俗语是哪来的？","context":"","labels":[],"limits":[]}
+{"id":"va0050","family":"va017","lang":"zh","case":"mixed","text":"把三款洗衣机耗电量放一块比，数据要有出处。","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"va0051","family":"va017","lang":"zh","case":"counter","text":"不需要横评洗衣机，给我一个型号就好。","context":"","labels":[],"limits":["compare"]}
+{"id":"va0052","family":"va018","lang":"zh","case":"paraphrase","text":"沙发翻新和直接换掉，哪条路省钱，哪条省心？","context":"","labels":["compare"],"limits":[]}
+{"id":"va0053","family":"va018","lang":"zh","case":"direct","text":"做个新旧两套布局的优缺点对照。","context":"客厅要改造。","labels":["compare"],"limits":[]}
+{"id":"va0054","family":"va018","lang":"zh","case":"mixed","text":"参照我给的购置表版式，比较一下两款折叠床。","context":"","labels":["compare","reference"],"limits":[]}
+{"id":"va0055","family":"va019","lang":"zh","case":"counter","text":"只推荐一支，省掉竞品分析。","context":"新人学画画该买什么笔？","labels":[],"limits":["compare"]}
+{"id":"va0056","family":"va019","lang":"zh","case":"paraphrase","text":"从笔触和清理难度看，油画棒跟彩铅差在哪儿？","context":"","labels":["compare"],"limits":[]}
+{"id":"va0057","family":"va019","lang":"zh","case":"quoted","text":"课文中“把两幅画放在一起比较”是什么句式？","context":"","labels":[],"limits":[]}
+{"id":"va0058","family":"va020","lang":"zh","case":"mixed","text":"给我做个能反复用的场地评选表，顺带评评这两家。","context":"","labels":["compare","reuse"],"limits":[]}
+{"id":"va0059","family":"va020","lang":"zh","case":"negative","text":"比赛场地已经定了，请写入场须知。","context":"","labels":[],"limits":[]}
+{"id":"va0060","family":"va020","lang":"zh","case":"paraphrase","text":"露天草坪和室内大厅办婚礼，分别怕遇上什么麻烦？","context":"","labels":["compare"],"limits":[]}
+{"id":"va0061","family":"va021","lang":"zh","case":"direct","text":"比较两条骑行线路的爬升和路况。","context":"","labels":["compare"],"limits":[]}
+{"id":"va0062","family":"va021","lang":"zh","case":"counter","text":"给一条你认定的路线，不看其他选项。","context":"周日我想骑车去湖边。","labels":[],"limits":["compare"]}
+{"id":"va0063","family":"va021","lang":"zh","case":"quoted","text":"攻略说“先比较西线和东线”，这里的东线指哪一段？","context":"","labels":[],"limits":[]}
+{"id":"va0064","family":"va022","lang":"en","case":"direct","text":"Compare an overnight train with a morning flight for this trip.","context":"","labels":["compare"],"limits":[]}
+{"id":"va0065","family":"va022","lang":"en","case":"counter","text":"I need to get to the coast by noon. Just pick a route. Spare me the alternatives.","context":"","labels":[],"limits":["compare"]}
+{"id":"va0066","family":"va022","lang":"en","case":"paraphrase","text":"If I go by ferry instead of rail, what do I gain and what do I lose?","context":"","labels":["compare"],"limits":[]}
+{"id":"va0067","family":"va023","lang":"en","case":"mixed","text":"Check the published specs and put the two bike racks head to head.","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"va0068","family":"va023","lang":"en","case":"quoted","text":"A review says “compare the mounts first.” Is mounts a noun?","context":"","labels":[],"limits":[]}
+{"id":"va0069","family":"va023","lang":"en","case":"paraphrase","text":"How do they stack up in a low garage?","context":"We have a roof rack and a hitch rack in mind.","labels":["compare"],"limits":[]}
+{"id":"va0070","family":"va024","lang":"en","case":"negative","text":"My twins are always competing. Give them a cooperative game.","context":"","labels":[],"limits":[]}
+{"id":"va0071","family":"va024","lang":"en","case":"paraphrase","text":"Would a relay or a scavenger hunt be easier on shy kids, and why?","context":"","labels":["compare"],"limits":[]}
+{"id":"va0072","family":"va024","lang":"en","case":"mixed","text":"Run a small practice session and weigh the merits of both games afterward.","context":"","labels":["compare","pilot"],"limits":[]}
+{"id":"va0073","family":"va025","lang":"en","case":"counter","text":"Pick a paint finish for me without walking me through the options.","context":"","labels":[],"limits":["compare"]}
+{"id":"va0074","family":"va025","lang":"en","case":"direct","text":"Do the same comparison for kitchen cabinets.","context":"Compare satin and matte on a hallway wall.","labels":["compare"],"limits":[]}
+{"id":"va0075","family":"va025","lang":"en","case":"quoted","text":"Is “weigh your options” too formal for a paint ad?","context":"","labels":[],"limits":[]}
+{"id":"va0076","family":"va026","lang":"en","case":"paraphrase","text":"Walk me through where each of these endings shines and where it falls flat.","context":"","labels":["compare"],"limits":[]}
+{"id":"va0077","family":"va026","lang":"en","case":"mixed","text":"Give me two sentences on how the endings differ in tone.","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"va0078","family":"va026","lang":"en","case":"counter","text":"Name the strongest one, no breakdown by ending.","context":"I have four possible endings.","labels":[],"limits":["compare"]}
+{"id":"va0079","family":"va027","lang":"en","case":"quoted","text":"The worksheet says “contrast the two poems.” Translate that instruction into French.","context":"","labels":[],"limits":[]}
+{"id":"va0080","family":"va027","lang":"en","case":"paraphrase","text":"Where do the poets part company on the question of home?","context":"","labels":["compare"],"limits":[]}
+{"id":"va0081","family":"va027","lang":"en","case":"negative","text":"Explain the metaphor in the last stanza of the poem.","context":"","labels":[],"limits":[]}
+{"id":"va0082","family":"va028","lang":"en","case":"mixed","text":"Compare these logging libraries with extra weight on active maintainers.","context":"","labels":["compare","tools"],"limits":[]}
+{"id":"va0083","family":"va028","lang":"en","case":"counter","text":"No comparison chart or trade-off discussion this time.","context":"Choose a logging backend.","labels":[],"limits":["compare"]}
+{"id":"va0084","family":"va028","lang":"en","case":"direct","text":"Evaluate file logging versus a hosted log service side by side.","context":"","labels":["compare"],"limits":[]}
+{"id":"va0085","family":"va029","lang":"zh","case":"direct","text":"只改毕业感言里的错别字，其他地方别碰。","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0086","family":"va029","lang":"zh","case":"paraphrase","text":"病句扶一扶就行，得听着还是我。","context":"这份感言有点口语化。","labels":["preserve"],"limits":[]}
+{"id":"va0087","family":"va029","lang":"zh","case":"counter","text":"感言从头重写，结构也随你调。","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0088","family":"va030","lang":"zh","case":"quoted","text":"学生说“别碰我的开头”，怎么回应才礼貌？","context":"","labels":[],"limits":[]}
+{"id":"va0089","family":"va030","lang":"zh","case":"mixed","text":"论文保留一份原稿，正文只统一标点。","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"va0090","family":"va030","lang":"zh","case":"paraphrase","text":"除了脚注，其他地方原样交还给我。","context":"校对一下我的论文。","labels":["preserve"],"limits":[]}
+{"id":"va0091","family":"va031","lang":"zh","case":"counter","text":"简历不用沿着原来的框架走，彻底重构一下。","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0092","family":"va031","lang":"zh","case":"negative","text":"简历上“保留意见”怎么翻成英文？","context":"","labels":[],"limits":[]}
+{"id":"va0093","family":"va031","lang":"zh","case":"mixed","text":"简历简介压到八十字，只删重复内容。","context":"","labels":["preserve","brevity"],"limits":[]}
+{"id":"va0094","family":"va032","lang":"zh","case":"paraphrase","text":"海报上那行日期往上挪一点，剩下的都钉在原位。","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0095","family":"va032","lang":"zh","case":"counter","text":"之前说海报小改一下。现在放开做，整个画面重新排。","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0096","family":"va032","lang":"zh","case":"direct","text":"只换海报背景色，文字和图别动。","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0097","family":"va033","lang":"zh","case":"mixed","text":"核对校史上的年份，只纠正确实写错的数字。","context":"","labels":["preserve","precision"],"limits":[]}
+{"id":"va0098","family":"va033","lang":"zh","case":"quoted","text":"档案里写“维持原貌”，这是个什么概念？","context":"","labels":[],"limits":[]}
+{"id":"va0099","family":"va033","lang":"zh","case":"paraphrase","text":"老校长那段引语一个字也不能变。","context":"帮我润色校史。","labels":["preserve"],"limits":[]}
+{"id":"va0100","family":"va034","lang":"zh","case":"negative","text":"我的程序已经修过一次了，为什么还报错？","context":"","labels":[],"limits":[]}
+{"id":"va0101","family":"va034","lang":"zh","case":"paraphrase","text":"修好这个按钮就收工，别顺手收拾旁边的代码。","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0102","family":"va034","lang":"zh","case":"mixed","text":"只修按钮样式，做完自己跑完测试，不用问我。","context":"","labels":["preserve","handoff"],"limits":[]}
+{"id":"va0103","family":"va035","lang":"zh","case":"direct","text":"合唱谱只调整换气记号。","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0104","family":"va035","lang":"zh","case":"quoted","text":"指挥在谱上写着“不要改动旋律”，这话用意大利语怎么说？","context":"","labels":[],"limits":[]}
+{"id":"va0105","family":"va035","lang":"zh","case":"counter","text":"推翻原来的编排吧，声部也能重写。","context":"改编这首合唱曲。","labels":[],"limits":["preserve"]}
+{"id":"va0106","family":"va036","lang":"en","case":"paraphrase","text":"Dust off the grammar in this letter and leave my odd turns of phrase alone.","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0107","family":"va036","lang":"en","case":"mixed","text":"Cut the letter to a page using deletions only.","context":"","labels":["preserve","brevity"],"limits":[]}
+{"id":"va0108","family":"va036","lang":"en","case":"counter","text":"I changed my mind about polishing the letter. Rebuild it from the ground up.","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0109","family":"va037","lang":"en","case":"direct","text":"Only change the column widths in the budget.","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0110","family":"va037","lang":"en","case":"negative","text":"My spreadsheet keeps saving changes. Where is that setting?","context":"","labels":[],"limits":[]}
+{"id":"va0111","family":"va037","lang":"en","case":"paraphrase","text":"Fix the math and let everything else be.","context":"The totals look off in the budget.","labels":["preserve"],"limits":[]}
+{"id":"va0112","family":"va038","lang":"en","case":"quoted","text":"Our director wrote “keep the jokes intact.” Is intact spelled correctly?","context":"","labels":[],"limits":[]}
+{"id":"va0113","family":"va038","lang":"en","case":"counter","text":"Rewrite the comedy sketch completely, including the punch line.","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0114","family":"va038","lang":"en","case":"mixed","text":"Save the old sketch separately and change just the stage directions.","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"va0115","family":"va039","lang":"en","case":"paraphrase","text":"Touch up the fur and keep your hands off the rest.","context":"The cat looks a bit green in my photo.","labels":["preserve"],"limits":[]}
+{"id":"va0116","family":"va039","lang":"en","case":"direct","text":"Crop the photo without adjusting any colors.","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0117","family":"va039","lang":"en","case":"quoted","text":"What does a photographer mean by “keep the original framing”?","context":"","labels":[],"limits":[]}
+{"id":"va0118","family":"va040","lang":"en","case":"mixed","text":"Match the invitation sample's typeface but alter nothing else.","context":"","labels":["preserve","reference"],"limits":[]}
+{"id":"va0119","family":"va040","lang":"en","case":"counter","text":"Take a blank canvas approach, even the wording can go.","context":"I need a prettier invitation.","labels":[],"limits":["preserve"]}
+{"id":"va0120","family":"va040","lang":"en","case":"paraphrase","text":"That invitation just needs a nudge to the margins. Everything else stays put.","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0121","family":"va041","lang":"en","case":"mixed","text":"Fix only the broken navigation link and finish testing without waiting on me.","context":"","labels":["preserve","handoff"],"limits":[]}
+{"id":"va0122","family":"va041","lang":"en","case":"negative","text":"I fixed the footer yesterday. What does this warning mean?","context":"","labels":[],"limits":[]}
+{"id":"va0123","family":"va041","lang":"en","case":"paraphrase","text":"Keep the scope down to the footer this time too.","context":"Update my site.","labels":["preserve"],"limits":[]}
+{"id":"va0124","family":"va042","lang":"en","case":"quoted","text":"The singer said “leave the chorus alone.” What is the tone of that remark?","context":"","labels":[],"limits":[]}
+{"id":"va0125","family":"va042","lang":"en","case":"direct","text":"Edit only the second verse of this song.","context":"","labels":["preserve"],"limits":[]}
+{"id":"va0126","family":"va042","lang":"en","case":"counter","text":"Give the whole song a radical rewrite. Nothing is sacred.","context":"","labels":[],"limits":["preserve"]}
+{"id":"va0127","family":"va043","lang":"zh","case":"paraphrase","text":"义卖明天开场，帮我过一遍清单，看漏了哪摊事。","context":"","labels":["triage"],"limits":[]}
+{"id":"va0128","family":"va043","lang":"zh","case":"counter","text":"义卖表格有空白。不用盘点缺项，直接填好。","context":"","labels":[],"limits":["triage"]}
+{"id":"va0129","family":"va043","lang":"zh","case":"mixed","text":"用三行字写出开场前非解决不可的事。","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"va0130","family":"va044","lang":"zh","case":"negative","text":"实验里漏斗里的水怎么越来越慢？","context":"","labels":[],"limits":[]}
+{"id":"va0131","family":"va044","lang":"zh","case":"direct","text":"检查实验报告还缺哪些步骤。","context":"","labels":["triage"],"limits":[]}
+{"id":"va0132","family":"va044","lang":"zh","case":"quoted","text":"助教说“找出剩余漏洞”，这句话听着凶吗？","context":"","labels":[],"limits":[]}
+{"id":"va0133","family":"va045","lang":"zh","case":"mixed","text":"核实访谈记录里的数字，再指出投稿前最该补的证据。","context":"","labels":["triage","precision"],"limits":[]}
+{"id":"va0134","family":"va045","lang":"zh","case":"paraphrase","text":"如果只能补采访一次，哪个空白最值得填？","context":"看下这篇报道。","labels":["triage"],"limits":[]}
+{"id":"va0135","family":"va045","lang":"zh","case":"counter","text":"别先列报道的问题了，直接把稿子修好。","context":"","labels":[],"limits":["triage"]}
+{"id":"va0136","family":"va046","lang":"zh","case":"paraphrase","text":"换房交接的事办了大半，你看还有什么没着落？","context":"","labels":["triage"],"limits":[]}
+{"id":"va0137","family":"va046","lang":"zh","case":"direct","text":"先按紧急程度给没办完的事项排个序。","context":"帮我搬家。","labels":["triage"],"limits":[]}
+{"id":"va0138","family":"va046","lang":"zh","case":"quoted","text":"房东提到“查漏补缺”，帮我想个自然的英文说法。","context":"","labels":[],"limits":[]}
+{"id":"va0139","family":"va047","lang":"zh","case":"counter","text":"这张图有点乱，跳过诊断直接修图。","context":"","labels":[],"limits":["triage"]}
+{"id":"va0140","family":"va047","lang":"zh","case":"mixed","text":"先标出地图最影响阅读的地方，只改那些点。","context":"","labels":["triage","preserve"],"limits":[]}
+{"id":"va0141","family":"va047","lang":"zh","case":"paraphrase","text":"还有哪儿会让第一次来的人走错？","context":"地图改过两轮了。","labels":["triage"],"limits":[]}
+{"id":"va0142","family":"va048","lang":"zh","case":"quoted","text":"产品经理说“先排阻塞项”，阻塞项是什么意思？","context":"","labels":[],"limits":[]}
+{"id":"va0143","family":"va048","lang":"zh","case":"mixed","text":"找出剩下的上线障碍，能处理的都自己接着处理完。","context":"","labels":["triage","handoff"],"limits":[]}
+{"id":"va0144","family":"va048","lang":"zh","case":"negative","text":"上线前的问题都排完了，起个版本名吧。","context":"","labels":[],"limits":[]}
+{"id":"va0145","family":"va049","lang":"zh","case":"paraphrase","text":"最后一次彩排最该盯哪几个毛病？","context":"乐团明晚演出。","labels":["triage"],"limits":[]}
+{"id":"va0146","family":"va049","lang":"zh","case":"direct","text":"查一下演出流程还有哪些疏漏。","context":"","labels":["triage"],"limits":[]}
+{"id":"va0147","family":"va049","lang":"zh","case":"counter","text":"不必分析排练表的不足，直接改成能用的版本。","context":"","labels":[],"limits":["triage"]}
+{"id":"va0148","family":"va050","lang":"en","case":"direct","text":"Identify remaining gaps in our volunteer rota.","context":"","labels":["triage"],"limits":[]}
+{"id":"va0149","family":"va050","lang":"en","case":"paraphrase","text":"Where are we still exposed if someone calls out sick?","context":"We've filled most shifts.","labels":["triage"],"limits":[]}
+{"id":"va0150","family":"va050","lang":"en","case":"counter","text":"Skip the staffing review and fill the vacant slots directly.","context":"","labels":[],"limits":["triage"]}
+{"id":"va0151","family":"va051","lang":"en","case":"quoted","text":"My editor wrote “prioritize essential fixes.” Is that an imperative?","context":"","labels":[],"limits":[]}
+{"id":"va0152","family":"va051","lang":"en","case":"mixed","text":"In one paragraph, flag the biggest holes in my argument.","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"va0153","family":"va051","lang":"en","case":"paraphrase","text":"What could still sink it with a skeptical reader?","context":"I've revised the essay.","labels":["triage"],"limits":[]}
+{"id":"va0154","family":"va052","lang":"en","case":"negative","text":"The bakery is out of yeast. Suggest a flatbread recipe.","context":"","labels":[],"limits":[]}
+{"id":"va0155","family":"va052","lang":"en","case":"mixed","text":"Try the bakery order form on one order and flag any remaining blockers.","context":"","labels":["triage","pilot"],"limits":[]}
+{"id":"va0156","family":"va052","lang":"en","case":"counter","text":"No more diagnosing the checkout. Just patch it.","context":"","labels":[],"limits":["triage"]}
+{"id":"va0157","family":"va053","lang":"en","case":"paraphrase","text":"Which loose ends in this grant application could cost us eligibility?","context":"","labels":["triage"],"limits":[]}
+{"id":"va0158","family":"va053","lang":"en","case":"direct","text":"I'm nearly ready to submit the grant. List the must-fix issues in priority order.","context":"","labels":["triage"],"limits":[]}
+{"id":"va0159","family":"va053","lang":"en","case":"mixed","text":"Verify the grant totals and tell me where supporting records are still missing.","context":"","labels":["triage","precision"],"limits":[]}
+{"id":"va0160","family":"va054","lang":"en","case":"counter","text":"Go straight to fixing it without an audit.","context":"About that broken podcast feed.","labels":[],"limits":["triage"]}
+{"id":"va0161","family":"va054","lang":"en","case":"quoted","text":"Explain what “check for gaps” means in this audio editor's note.","context":"","labels":[],"limits":[]}
+{"id":"va0162","family":"va054","lang":"en","case":"paraphrase","text":"Is there anything left between this podcast and a clean release?","context":"","labels":["triage"],"limits":[]}
+{"id":"va0163","family":"va055","lang":"en","case":"mixed","text":"Find the remaining gaps in onboarding and turn them into a checklist for future hires.","context":"","labels":["triage","reuse"],"limits":[]}
+{"id":"va0164","family":"va055","lang":"en","case":"negative","text":"Our onboarding review is finished. Write a welcome toast.","context":"","labels":[],"limits":[]}
+{"id":"va0165","family":"va055","lang":"en","case":"direct","text":"Same exercise for offboarding, please.","context":"Prioritize unresolved onboarding issues.","labels":["triage"],"limits":[]}
+{"id":"va0166","family":"va056","lang":"en","case":"paraphrase","text":"The costume is nearly finished. What needs attention before dress rehearsal?","context":"","labels":["triage"],"limits":[]}
+{"id":"va0167","family":"va056","lang":"en","case":"quoted","text":"The tailor said “check what's missing.” Can you make that sound friendlier?","context":"","labels":[],"limits":[]}
+{"id":"va0168","family":"va056","lang":"en","case":"counter","text":"Don't assess the costume pattern first. Just correct the seams.","context":"","labels":[],"limits":["triage"]}
+{"id":"va0169","family":"va057","lang":"zh","case":"mixed","text":"核实这个节气的日期，一句话告诉我结论。","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"va0170","family":"va057","lang":"zh","case":"counter","text":"我在写节气童谣。节气日期不必查证，先用我的。","context":"","labels":[],"limits":["precision"]}
+{"id":"va0171","family":"va057","lang":"zh","case":"paraphrase","text":"老黄历里这句说法能追到哪本书哪一页？","context":"","labels":["precision"],"limits":[]}
+{"id":"va0172","family":"va058","lang":"zh","case":"quoted","text":"题干里“注明出处”用英文怎么表达？","context":"","labels":[],"limits":[]}
+{"id":"va0173","family":"va058","lang":"zh","case":"direct","text":"为每条博物馆展签附上文献来源。","context":"","labels":["precision"],"limits":[]}
+{"id":"va0174","family":"va058","lang":"zh","case":"paraphrase","text":"我想点进原始馆藏记录就能对上每件展品。","context":"帮我看看展签。","labels":["precision"],"limits":[]}
+{"id":"va0175","family":"va059","lang":"zh","case":"negative","text":"这张照片里的引号怎么朝向不一样？","context":"","labels":[],"limits":[]}
+{"id":"va0176","family":"va059","lang":"zh","case":"mixed","text":"对照这两版校歌歌词，查证哪版是首发的。","context":"","labels":["precision","compare"],"limits":[]}
+{"id":"va0177","family":"va059","lang":"zh","case":"counter","text":"校歌曲作者先照我给的写，不用核实。","context":"","labels":[],"limits":["precision"]}
+{"id":"va0178","family":"va060","lang":"zh","case":"paraphrase","text":"找份原始统计让我能自己复算。","context":"数据说客流涨了一倍。","labels":["precision"],"limits":[]}
+{"id":"va0179","family":"va060","lang":"zh","case":"direct","text":"逐项验证周报的百分比。","context":"","labels":["precision"],"limits":[]}
+{"id":"va0180","family":"va060","lang":"zh","case":"mixed","text":"复核周报数据，只改算错的格子。","context":"","labels":["precision","preserve"],"limits":[]}
+{"id":"va0181","family":"va061","lang":"zh","case":"quoted","text":"群里有人说“凡事要讲证据”，这算成语吗？","context":"","labels":[],"limits":[]}
+{"id":"va0182","family":"va061","lang":"zh","case":"paraphrase","text":"能翻到它最早见诸文字的地方吗？","context":"这个典故我讲给小朋友听。","labels":["precision"],"limits":[]}
+{"id":"va0183","family":"va061","lang":"zh","case":"counter","text":"先写童话，传说出处不需要考证。","context":"","labels":[],"limits":["precision"]}
+{"id":"va0184","family":"va062","lang":"zh","case":"mixed","text":"逐笔核对报销凭证，并存一份核对前的表。","context":"","labels":["precision","archive"],"limits":[]}
+{"id":"va0185","family":"va062","lang":"zh","case":"paraphrase","text":"每笔差额得能顺着发票号找回去。","context":"帮我查账。","labels":["precision"],"limits":[]}
+{"id":"va0186","family":"va062","lang":"zh","case":"negative","text":"凭证我已经核验过了，给文件夹取个名字。","context":"","labels":[],"limits":[]}
+{"id":"va0187","family":"va063","lang":"zh","case":"counter","text":"这段鸟鸣的物种不用确认，暂按麻雀处理。","context":"","labels":[],"limits":["precision"]}
+{"id":"va0188","family":"va063","lang":"zh","case":"quoted","text":"教材写“用证据支持结论”，这里的支持怎么解释？","context":"","labels":[],"limits":[]}
+{"id":"va0189","family":"va063","lang":"zh","case":"direct","text":"鸟类分布的说法请附可靠来源。","context":"帮我写观鸟笔记。","labels":["precision"],"limits":[]}
+{"id":"va0190","family":"va064","lang":"en","case":"paraphrase","text":"Can you trace that saying back to a printed edition I could pull off a shelf?","context":"","labels":["precision"],"limits":[]}
+{"id":"va0191","family":"va064","lang":"en","case":"direct","text":"Check whether this quotation is authentic.","context":"","labels":["precision"],"limits":[]}
+{"id":"va0192","family":"va064","lang":"en","case":"counter","text":"Put the quote on the bookmark. No need to fact-check the attribution.","context":"","labels":[],"limits":["precision"]}
+{"id":"va0193","family":"va065","lang":"en","case":"mixed","text":"Compare both attendance estimates and substantiate each with a primary source.","context":"","labels":["precision","compare"],"limits":[]}
+{"id":"va0194","family":"va065","lang":"en","case":"quoted","text":"My notes say “cite your sources.” How formal is that phrase?","context":"","labels":[],"limits":[]}
+{"id":"va0195","family":"va065","lang":"en","case":"paraphrase","text":"I need a paper trail for every figure.","context":"I'm putting the numbers on a poster.","labels":["precision"],"limits":[]}
+{"id":"va0196","family":"va066","lang":"en","case":"counter","text":"Use the supplied race times as is. You can skip verification.","context":"","labels":[],"limits":["precision"]}
+{"id":"va0197","family":"va066","lang":"en","case":"negative","text":"The runners verified their entries. Draft a starting announcement.","context":"","labels":[],"limits":[]}
+{"id":"va0198","family":"va066","lang":"en","case":"mixed","text":"Verify the course distance and report it in one line.","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"va0199","family":"va067","lang":"en","case":"direct","text":"Confirm the planet names against a published catalog.","context":"","labels":["precision"],"limits":[]}
+{"id":"va0200","family":"va067","lang":"en","case":"paraphrase","text":"Make it possible to look up every claim in the observatory records.","context":"Write captions for the telescope pictures.","labels":["precision"],"limits":[]}
+{"id":"va0201","family":"va067","lang":"en","case":"quoted","text":"Explain the term “verification” to a curious child.","context":"","labels":[],"limits":[]}
+{"id":"va0202","family":"va068","lang":"en","case":"paraphrase","text":"Could you show me exactly which lines in the minutes back that up?","context":"","labels":["precision"],"limits":[]}
+{"id":"va0203","family":"va068","lang":"en","case":"mixed","text":"Check the meeting dates against the calendar and correct only mistakes.","context":"","labels":["precision","preserve"],"limits":[]}
+{"id":"va0204","family":"va068","lang":"en","case":"counter","text":"Take everyone's account at face value, no checks needed.","context":"Please prepare the minutes.","labels":[],"limits":["precision"]}
+{"id":"va0205","family":"va069","lang":"en","case":"quoted","text":"Turn “provide documentary evidence” into plain English.","context":"","labels":[],"limits":[]}
+{"id":"va0206","family":"va069","lang":"en","case":"mixed","text":"Build a reusable fact sheet and include citations for its claims.","context":"","labels":["precision","reuse"],"limits":[]}
+{"id":"va0207","family":"va069","lang":"en","case":"paraphrase","text":"Can you pin that down with a publisher's record?","context":"The exhibition blurb mentions a first edition.","labels":["precision"],"limits":[]}
+{"id":"va0208","family":"va070","lang":"en","case":"negative","text":"My references are already checked. How do I indent a bibliography?","context":"","labels":[],"limits":[]}
+{"id":"va0209","family":"va070","lang":"en","case":"direct","text":"Independently verify the dates in my reading list.","context":"","labels":["precision"],"limits":[]}
+{"id":"va0210","family":"va070","lang":"en","case":"counter","text":"Skip source checks on this draft.","context":"I need a reading list for a fictional college.","labels":[],"limits":["precision"]}
+{"id":"va0211","family":"va071","lang":"zh","case":"direct","text":"把晨会内容压缩到五十字以内。","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0212","family":"va071","lang":"zh","case":"paraphrase","text":"晨会的事拣要紧的讲。","context":"我正在赶车。","labels":["brevity"],"limits":[]}
+{"id":"va0213","family":"va071","lang":"zh","case":"counter","text":"我要完整详细的晨会记录，细节也要。","context":"","labels":[],"limits":["brevity"]}
+{"id":"va0214","family":"va072","lang":"zh","case":"quoted","text":"客人留言“长话短说”，他是在催我吗？","context":"","labels":[],"limits":[]}
+{"id":"va0215","family":"va072","lang":"zh","case":"mixed","text":"简介缩到两行，只删赘词。","context":"","labels":["brevity","preserve"],"limits":[]}
+{"id":"va0216","family":"va072","lang":"zh","case":"paraphrase","text":"电梯上楼的工夫能念完就行。","context":"给画廊写简介。","labels":["brevity"],"limits":[]}
+{"id":"va0217","family":"va073","lang":"zh","case":"negative","text":"诗里的“短”指什么？","context":"","labels":[],"limits":[]}
+{"id":"va0218","family":"va073","lang":"zh","case":"mixed","text":"照例诗的语气写首四行短诗。","context":"","labels":["brevity","reference"],"limits":[]}
+{"id":"va0219","family":"va073","lang":"zh","case":"counter","text":"赏析这首诗，越细越好。","context":"","labels":[],"limits":["brevity"]}
+{"id":"va0220","family":"va074","lang":"zh","case":"paraphrase","text":"抓住核心说两句就够。","context":"讲讲潮汐。","labels":["brevity"],"limits":[]}
+{"id":"va0221","family":"va074","lang":"zh","case":"direct","text":"用一句话解释满月。","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0222","family":"va074","lang":"zh","case":"quoted","text":"“请简述月相”这题几分？","context":"","labels":[],"limits":[]}
+{"id":"va0223","family":"va075","lang":"zh","case":"mixed","text":"查实开放时间，一行答复。","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"va0224","family":"va075","lang":"zh","case":"counter","text":"介绍市集。请详细展开每个摊位的特色。","context":"","labels":[],"limits":["brevity"]}
+{"id":"va0225","family":"va075","lang":"zh","case":"paraphrase","text":"把市集新闻浓缩成手机推送那么长。","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0226","family":"va076","lang":"zh","case":"mixed","text":"做个每周能套用的百字周报模板。","context":"","labels":["brevity","reuse"],"limits":[]}
+{"id":"va0227","family":"va076","lang":"zh","case":"paraphrase","text":"给我能一眼扫完的版本。","context":"读读周报。","labels":["brevity"],"limits":[]}
+{"id":"va0228","family":"va076","lang":"zh","case":"negative","text":"周报里提到了摘要算法，是什么？","context":"","labels":[],"limits":[]}
+{"id":"va0229","family":"va077","lang":"zh","case":"quoted","text":"翻译“言简意赅”。","context":"","labels":[],"limits":[]}
+{"id":"va0230","family":"va077","lang":"zh","case":"direct","text":"菜谱只写三步，尽量简短。","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0231","family":"va077","lang":"zh","case":"counter","text":"每个细节都要讲透。","context":"教我做汤。","labels":[],"limits":["brevity"]}
+{"id":"va0232","family":"va078","lang":"en","case":"counter","text":"Tell the whole story of the race in rich detail.","context":"","labels":[],"limits":["brevity"]}
+{"id":"va0233","family":"va078","lang":"en","case":"direct","text":"Summarize the race in twenty words.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0234","family":"va078","lang":"en","case":"paraphrase","text":"Just the highlights, I'm boarding.","context":"Recap the race.","labels":["brevity"],"limits":[]}
+{"id":"va0235","family":"va079","lang":"en","case":"mixed","text":"Compare the two cameras in a single sentence.","context":"","labels":["brevity","compare"],"limits":[]}
+{"id":"va0236","family":"va079","lang":"en","case":"quoted","text":"Translate “keep it short” for the film crew.","context":"","labels":[],"limits":[]}
+{"id":"va0237","family":"va079","lang":"en","case":"paraphrase","text":"I need the film pitch to fit on a coaster.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0238","family":"va080","lang":"en","case":"negative","text":"Does shortbread contain bread?","context":"","labels":[],"limits":[]}
+{"id":"va0239","family":"va080","lang":"en","case":"paraphrase","text":"Give me the bare bones.","context":"Explain this recipe.","labels":["brevity"],"limits":[]}
+{"id":"va0240","family":"va080","lang":"en","case":"mixed","text":"Write a reusable recipe card template under sixty words.","context":"","labels":["brevity","reuse"],"limits":[]}
+{"id":"va0241","family":"va081","lang":"en","case":"quoted","text":"Is “be concise” a polite request?","context":"","labels":[],"limits":[]}
+{"id":"va0242","family":"va081","lang":"en","case":"counter","text":"Describe the castle. Cover each room in depth.","context":"","labels":[],"limits":["brevity"]}
+{"id":"va0243","family":"va081","lang":"en","case":"direct","text":"Write a short castle tour summary.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0244","family":"va082","lang":"en","case":"mixed","text":"Verify the score and give a one-line update.","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"va0245","family":"va082","lang":"en","case":"paraphrase","text":"Distill the match into a headline for me.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0246","family":"va082","lang":"en","case":"counter","text":"I want exhaustive play-by-play.","context":"Break down the match.","labels":[],"limits":["brevity"]}
+{"id":"va0247","family":"va083","lang":"en","case":"negative","text":"My talk was too short. Suggest warm-up exercises.","context":"","labels":[],"limits":[]}
+{"id":"va0248","family":"va083","lang":"en","case":"mixed","text":"Cut my talk to a minute by removing repetitions only.","context":"","labels":["brevity","preserve"],"limits":[]}
+{"id":"va0249","family":"va083","lang":"en","case":"paraphrase","text":"Give me the elevator version of my talk.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0250","family":"va084","lang":"en","case":"direct","text":"Keep the launch announcement under two sentences.","context":"","labels":["brevity"],"limits":[]}
+{"id":"va0251","family":"va084","lang":"en","case":"quoted","text":"Explain “in a nutshell” in this announcement.","context":"","labels":[],"limits":[]}
+{"id":"va0252","family":"va084","lang":"en","case":"counter","text":"Write a detailed account of every stage.","context":"We launched yesterday.","labels":[],"limits":["brevity"]}
+{"id":"va0253","family":"va085","lang":"zh","case":"direct","text":"模仿例信的语气写邀请函。","context":"","labels":["reference"],"limits":[]}
+{"id":"va0254","family":"va085","lang":"zh","case":"paraphrase","text":"让人一听就知道是同一个人写的。","context":"邀请函我给了旧稿。","labels":["reference"],"limits":[]}
+{"id":"va0255","family":"va085","lang":"zh","case":"counter","text":"邀请函换个全新风格，别照旧版。","context":"","labels":[],"limits":["reference"]}
+{"id":"va0256","family":"va086","lang":"zh","case":"quoted","text":"编辑留言“参考样刊”，怎么回？","context":"","labels":[],"limits":[]}
+{"id":"va0257","family":"va086","lang":"zh","case":"mixed","text":"仿照样刊写百字卷首语。","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"va0258","family":"va086","lang":"zh","case":"paraphrase","text":"跟上期摆一起，得像一套。","context":"给新刊排版。","labels":["reference"],"limits":[]}
+{"id":"va0259","family":"va087","lang":"zh","case":"negative","text":"样品已经寄到了，写收货回执。","context":"","labels":[],"limits":[]}
+{"id":"va0260","family":"va087","lang":"zh","case":"mixed","text":"只把包装字体改成样品那样。","context":"","labels":["reference","preserve"],"limits":[]}
+{"id":"va0261","family":"va087","lang":"zh","case":"counter","text":"包装走原创路线，不跟样品。","context":"","labels":[],"limits":["reference"]}
+{"id":"va0262","family":"va088","lang":"zh","case":"paraphrase","text":"新插画也要那股粗粝劲儿。","context":"看过那幅木刻吗？","labels":["reference"],"limits":[]}
+{"id":"va0263","family":"va088","lang":"zh","case":"direct","text":"按参考图的构图画海边。","context":"","labels":["reference"],"limits":[]}
+{"id":"va0264","family":"va088","lang":"zh","case":"quoted","text":"画师说“照着画”，英文怎么讲？","context":"","labels":[],"limits":[]}
+{"id":"va0265","family":"va089","lang":"zh","case":"mixed","text":"照示例课表布局做个可复用模板。","context":"","labels":["reference","reuse"],"limits":[]}
+{"id":"va0266","family":"va089","lang":"zh","case":"counter","text":"我传了旧课表。抛开那个样式，重新设计。","context":"","labels":[],"limits":["reference"]}
+{"id":"va0267","family":"va089","lang":"zh","case":"paraphrase","text":"能让新课表跟去年的看起来是一家的吗？","context":"","labels":["reference"],"limits":[]}
+{"id":"va0268","family":"va090","lang":"zh","case":"mixed","text":"沿用旧相册的排版，另存新版。","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"va0269","family":"va090","lang":"zh","case":"paraphrase","text":"翻页的节奏跟第一册走。","context":"这本相册要续一册。","labels":["reference"],"limits":[]}
+{"id":"va0270","family":"va090","lang":"zh","case":"negative","text":"相册里有张参考书的照片，猜猜书名。","context":"","labels":[],"limits":[]}
+{"id":"va0271","family":"va091","lang":"zh","case":"quoted","text":"“仿其笔法”什么意思？","context":"","labels":[],"limits":[]}
+{"id":"va0272","family":"va091","lang":"zh","case":"direct","text":"按上篇游记文风写续篇。","context":"","labels":["reference"],"limits":[]}
+{"id":"va0273","family":"va091","lang":"zh","case":"counter","text":"这次别模仿范文，换种腔调。","context":"再写一篇游记。","labels":[],"limits":["reference"]}
+{"id":"va0274","family":"va092","lang":"en","case":"paraphrase","text":"Make the new label look like a sibling of the sample.","context":"","labels":["reference"],"limits":[]}
+{"id":"va0275","family":"va092","lang":"en","case":"counter","text":"Ignore the sample and invent a fresh visual identity.","context":"","labels":[],"limits":["reference"]}
+{"id":"va0276","family":"va092","lang":"en","case":"direct","text":"Design a jam label. Match the layout of the peach label.","context":"","labels":["reference"],"limits":[]}
+{"id":"va0277","family":"va093","lang":"en","case":"quoted","text":"Does “follow the example” sound clear?","context":"","labels":[],"limits":[]}
+{"id":"va0278","family":"va093","lang":"en","case":"mixed","text":"Mirror the sample's cadence in a fifty-word bio.","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"va0279","family":"va093","lang":"en","case":"paraphrase","text":"Make it sound cut from the same cloth as theirs.","context":"Write my speaker bio.","labels":["reference"],"limits":[]}
+{"id":"va0280","family":"va094","lang":"en","case":"negative","text":"The reference desk closes early. Draft a sign.","context":"","labels":[],"limits":[]}
+{"id":"va0281","family":"va094","lang":"en","case":"mixed","text":"Turn the sample poster's layout into a reusable stencil.","context":"","labels":["reference","reuse"],"limits":[]}
+{"id":"va0282","family":"va094","lang":"en","case":"counter","text":"Give the poster a new look independent of the example.","context":"","labels":[],"limits":["reference"]}
+{"id":"va0283","family":"va095","lang":"en","case":"paraphrase","text":"Carry that same ink-and-wash feel into the new district.","context":"See the old map?","labels":["reference"],"limits":[]}
+{"id":"va0284","family":"va095","lang":"en","case":"direct","text":"Use the sample map's color scheme.","context":"","labels":["reference"],"limits":[]}
+{"id":"va0285","family":"va095","lang":"en","case":"quoted","text":"Translate “copy the map style.”","context":"","labels":[],"limits":[]}
+{"id":"va0286","family":"va096","lang":"en","case":"mixed","text":"Match the first menu's typography and keep both versions.","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"va0287","family":"va096","lang":"en","case":"counter","text":"Break away from the old design entirely.","context":"Make a dessert menu.","labels":[],"limits":["reference"]}
+{"id":"va0288","family":"va096","lang":"en","case":"paraphrase","text":"Make dessert feel like it belongs alongside that dinner menu.","context":"","labels":["reference"],"limits":[]}
+{"id":"va0289","family":"va097","lang":"en","case":"mixed","text":"Match the specimen's line spacing and leave everything else alone.","context":"","labels":["reference","preserve"],"limits":[]}
+{"id":"va0290","family":"va097","lang":"en","case":"paraphrase","text":"Echo the way its pages breathe.","context":"Here's a sample catalog.","labels":["reference"],"limits":[]}
+{"id":"va0291","family":"va097","lang":"en","case":"negative","text":"Catalog examples are in the drawer. Write a drawer label.","context":"","labels":[],"limits":[]}
+{"id":"va0292","family":"va098","lang":"en","case":"quoted","text":"The critic wrote “imitate the masters.” Explain the irony.","context":"","labels":[],"limits":[]}
+{"id":"va0293","family":"va098","lang":"en","case":"direct","text":"Model the sonnet after the example's rhythm.","context":"","labels":["reference"],"limits":[]}
+{"id":"va0294","family":"va098","lang":"en","case":"counter","text":"Find an original voice, no imitation.","context":"Write a sonnet.","labels":[],"limits":["reference"]}
+{"id":"va0295","family":"va099","lang":"zh","case":"direct","text":"做份可反复填写的值日表模板。","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0296","family":"va099","lang":"zh","case":"paraphrase","text":"下学期我换批名字还能直接用。","context":"这学期要排值日。","labels":["reuse"],"limits":[]}
+{"id":"va0297","family":"va099","lang":"zh","case":"counter","text":"只排本周一次，别做模板。","context":"","labels":[],"limits":["reuse"]}
+{"id":"va0298","family":"va100","lang":"zh","case":"quoted","text":"“一劳永逸”适合当广告语吗？","context":"","labels":[],"limits":[]}
+{"id":"va0299","family":"va100","lang":"zh","case":"mixed","text":"做个可套用的两句话催款短信模板。","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"va0300","family":"va100","lang":"zh","case":"paraphrase","text":"以后只换金额和日期就能发。","context":"写个催款短信。","labels":["reuse"],"limits":[]}
+{"id":"va0301","family":"va101","lang":"zh","case":"negative","text":"表格工具箱的图标怎么不见了？","context":"","labels":[],"limits":[]}
+{"id":"va0302","family":"va101","lang":"zh","case":"mixed","text":"用维护活跃的库做个通用拆表工具。","context":"","labels":["reuse","tools"],"limits":[]}
+{"id":"va0303","family":"va101","lang":"zh","case":"counter","text":"表拆这一次就行，不用抽象成工具。","context":"","labels":[],"limits":["reuse"]}
+{"id":"va0304","family":"va102","lang":"zh","case":"paraphrase","text":"帮我建个以后随时能回查的索引。","context":"这些读书笔记散得很。","labels":["reuse"],"limits":[]}
+{"id":"va0305","family":"va102","lang":"zh","case":"direct","text":"做个可长期复用的阅读记录模板。","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0306","family":"va102","lang":"zh","case":"quoted","text":"同学说“做个模板”，模板读几声？","context":"","labels":[],"limits":[]}
+{"id":"va0307","family":"va103","lang":"zh","case":"mixed","text":"做成每月可跑的对账脚本，保留旧版。","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"va0308","family":"va103","lang":"zh","case":"counter","text":"新账单下来了。单次处理就好，不用留通用脚本。","context":"","labels":[],"limits":["reuse"]}
+{"id":"va0309","family":"va103","lang":"zh","case":"paraphrase","text":"对账这活能不能让我以后拖个文件进去就完成？","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0310","family":"va104","lang":"zh","case":"mixed","text":"参考样图做一套通用封面母版。","context":"","labels":["reuse","reference"],"limits":[]}
+{"id":"va0311","family":"va104","lang":"zh","case":"paraphrase","text":"每周只填嘉宾名和主题就能出图。","context":"设计讲座封面。","labels":["reuse"],"limits":[]}
+{"id":"va0312","family":"va104","lang":"zh","case":"negative","text":"母版里的红框代表什么？","context":"","labels":[],"limits":[]}
+{"id":"va0313","family":"va105","lang":"zh","case":"quoted","text":"翻译“可重复使用的餐具”。","context":"","labels":[],"limits":[]}
+{"id":"va0314","family":"va105","lang":"zh","case":"direct","text":"写个能重复用的备菜清单模板。","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0315","family":"va105","lang":"zh","case":"counter","text":"只管这顿，不要通用方案。","context":"安排今晚备菜。","labels":[],"limits":["reuse"]}
+{"id":"va0316","family":"va106","lang":"en","case":"paraphrase","text":"Give me a birthday invite I can keep swapping names into.","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0317","family":"va106","lang":"en","case":"direct","text":"Build a reusable party invitation template.","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0318","family":"va106","lang":"en","case":"counter","text":"We're throwing a party. One bespoke invite only, no template.","context":"","labels":[],"limits":["reuse"]}
+{"id":"va0319","family":"va107","lang":"en","case":"mixed","text":"Prototype a reusable invoice generator on one invoice first.","context":"","labels":["reuse","pilot"],"limits":[]}
+{"id":"va0320","family":"va107","lang":"en","case":"quoted","text":"What does “reusable component” mean here?","context":"","labels":[],"limits":[]}
+{"id":"va0321","family":"va107","lang":"en","case":"paraphrase","text":"Set it up so next month I just enter hours.","context":"I bill clients monthly.","labels":["reuse"],"limits":[]}
+{"id":"va0322","family":"va108","lang":"en","case":"negative","text":"The library index is broken. Draft an outage notice.","context":"","labels":[],"limits":[]}
+{"id":"va0323","family":"va108","lang":"en","case":"mixed","text":"Make a searchable reference index for future classes and verify each source.","context":"","labels":["reuse","precision"],"limits":[]}
+{"id":"va0324","family":"va108","lang":"en","case":"counter","text":"Just answer today's question, no reference system.","context":"","labels":[],"limits":["reuse"]}
+{"id":"va0325","family":"va109","lang":"en","case":"paraphrase","text":"Can I get a shell I can fill with fresh questions each Friday?","context":"We have weekly quizzes.","labels":["reuse"],"limits":[]}
+{"id":"va0326","family":"va109","lang":"en","case":"direct","text":"Make a reusable quiz builder.","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0327","family":"va109","lang":"en","case":"quoted","text":"Explain “build a template” to my students.","context":"","labels":[],"limits":[]}
+{"id":"va0328","family":"va110","lang":"en","case":"mixed","text":"Use the sample layout for a reusable seed packet design.","context":"","labels":["reuse","reference"],"limits":[]}
+{"id":"va0329","family":"va110","lang":"en","case":"counter","text":"Only for these peas. Don't make a general template.","context":"Design a seed packet.","labels":[],"limits":["reuse"]}
+{"id":"va0330","family":"va110","lang":"en","case":"paraphrase","text":"I want to print packets for future crops by changing two fields.","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0331","family":"va111","lang":"en","case":"mixed","text":"Build a reusable audio converter and retain each original recording.","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"va0332","family":"va111","lang":"en","case":"paraphrase","text":"Make me something I can run whenever a new guest sends audio.","context":"Convert my interviews.","labels":["reuse"],"limits":[]}
+{"id":"va0333","family":"va111","lang":"en","case":"negative","text":"The audio tool is ready. Name the podcast.","context":"","labels":[],"limits":[]}
+{"id":"va0334","family":"va112","lang":"en","case":"quoted","text":"My coach says “make it reusable.” Rephrase that.","context":"","labels":[],"limits":[]}
+{"id":"va0335","family":"va112","lang":"en","case":"direct","text":"Create a reusable training log template.","context":"","labels":["reuse"],"limits":[]}
+{"id":"va0336","family":"va112","lang":"en","case":"counter","text":"This is a one-off, skip the tooling.","context":"Organize my run data.","labels":[],"limits":["reuse"]}
+{"id":"va0337","family":"va113","lang":"zh","case":"direct","text":"这批作业你自主批完，不用逐份问我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0338","family":"va113","lang":"zh","case":"paraphrase","text":"我回来时想看到全部做完，中途你拿主意。","context":"批改练习。","labels":["handoff"],"limits":[]}
+{"id":"va0339","family":"va113","lang":"zh","case":"counter","text":"每批完一份先等我确认。","context":"","labels":[],"limits":["handoff"]}
+{"id":"va0340","family":"va114","lang":"zh","case":"quoted","text":"老师说“自己决定”，怎么翻译？","context":"","labels":[],"limits":[]}
+{"id":"va0341","family":"va114","lang":"zh","case":"mixed","text":"先试剪一段，合适就自行剪完全集。","context":"","labels":["handoff","pilot"],"limits":[]}
+{"id":"va0342","family":"va114","lang":"zh","case":"paraphrase","text":"小事自己定，一路做到尾。","context":"处理这些录音。","labels":["handoff"],"limits":[]}
+{"id":"va0343","family":"va115","lang":"zh","case":"negative","text":"录音已经全部剪完，想个标题。","context":"","labels":[],"limits":[]}
+{"id":"va0344","family":"va115","lang":"zh","case":"mixed","text":"找出漏填的表格并自行补完，无需确认。","context":"","labels":["handoff","triage"],"limits":[]}
+{"id":"va0345","family":"va115","lang":"zh","case":"counter","text":"填表前请先问过我。","context":"","labels":[],"limits":["handoff"]}
+{"id":"va0346","family":"va116","lang":"zh","case":"paraphrase","text":"你全权做主直到布展方案完成。","context":"规划展览。","labels":["handoff"],"limits":[]}
+{"id":"va0347","family":"va116","lang":"zh","case":"direct","text":"自主完成展览设计，中间别停下来等我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0348","family":"va116","lang":"zh","case":"quoted","text":"策展人说“等我通知”，怎么回复？","context":"","labels":[],"limits":[]}
+{"id":"va0349","family":"va117","lang":"zh","case":"mixed","text":"自己把照片处理完，不必请示，留好原片。","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"va0350","family":"va117","lang":"zh","case":"counter","text":"修这组照片。每次调色前等我点头。","context":"","labels":[],"limits":["handoff"]}
+{"id":"va0351","family":"va117","lang":"zh","case":"paraphrase","text":"选片到排版你一手包办，我只看成品。","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0352","family":"va118","lang":"zh","case":"mixed","text":"只修索引，独立做到测试通过。","context":"","labels":["handoff","preserve"],"limits":[]}
+{"id":"va0353","family":"va118","lang":"zh","case":"paraphrase","text":"碰到岔路你自己选，别停工等我。","context":"整理代码。","labels":["handoff"],"limits":[]}
+{"id":"va0354","family":"va118","lang":"zh","case":"negative","text":"自动执行按钮为什么发灰？","context":"","labels":[],"limits":[]}
+{"id":"va0355","family":"va119","lang":"zh","case":"quoted","text":"手册上的“等待批准”指谁批准？","context":"","labels":[],"limits":[]}
+{"id":"va0356","family":"va119","lang":"zh","case":"direct","text":"自主完成行程规划，不用中途确认。","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0357","family":"va119","lang":"zh","case":"counter","text":"先等我同意再继续。","context":"安排周末郊游。","labels":[],"limits":["handoff"]}
+{"id":"va0358","family":"va120","lang":"en","case":"paraphrase","text":"Take the wheel on the newsletter and carry it through to a finished draft.","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0359","family":"va120","lang":"en","case":"counter","text":"Stop after the outline and wait for my approval.","context":"","labels":[],"limits":["handoff"]}
+{"id":"va0360","family":"va120","lang":"en","case":"direct","text":"Draft the newsletter. Proceed independently without checking in.","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0361","family":"va121","lang":"en","case":"mixed","text":"Finish the hundred-word blurb on your own without pausing.","context":"","labels":["handoff","brevity"],"limits":[]}
+{"id":"va0362","family":"va121","lang":"en","case":"quoted","text":"Translate “ask me first” for the editor.","context":"","labels":[],"limits":[]}
+{"id":"va0363","family":"va121","lang":"en","case":"paraphrase","text":"Use your judgment throughout. I'll see it at the finish.","context":"Polish the blurb.","labels":["handoff"],"limits":[]}
+{"id":"va0364","family":"va122","lang":"en","case":"negative","text":"The automatic timer stopped. Explain the display.","context":"","labels":[],"limits":[]}
+{"id":"va0365","family":"va122","lang":"en","case":"mixed","text":"Verify the timings and finish the schedule without consulting me.","context":"","labels":["handoff","precision"],"limits":[]}
+{"id":"va0366","family":"va122","lang":"en","case":"counter","text":"Ask before changing the timetable.","context":"","labels":[],"limits":["handoff"]}
+{"id":"va0367","family":"va123","lang":"en","case":"paraphrase","text":"Make every call yourself until it's ready.","context":"Prepare the workshop.","labels":["handoff"],"limits":[]}
+{"id":"va0368","family":"va123","lang":"en","case":"direct","text":"Complete the workshop slides autonomously.","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0369","family":"va123","lang":"en","case":"quoted","text":"What does “proceed independently” imply?","context":"","labels":[],"limits":[]}
+{"id":"va0370","family":"va124","lang":"en","case":"mixed","text":"Make a reusable form and complete it without waiting for input.","context":"","labels":["handoff","reuse"],"limits":[]}
+{"id":"va0371","family":"va124","lang":"en","case":"counter","text":"Check with me before proceeding.","context":"Design the form.","labels":[],"limits":["handoff"]}
+{"id":"va0372","family":"va124","lang":"en","case":"paraphrase","text":"You're in charge of the form from start to finish.","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0373","family":"va125","lang":"en","case":"mixed","text":"Archive the old build and handle the whole upgrade without check-ins.","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"va0374","family":"va125","lang":"en","case":"paraphrase","text":"Keep going on your own until everything works.","context":"Upgrade the package.","labels":["handoff"],"limits":[]}
+{"id":"va0375","family":"va125","lang":"en","case":"negative","text":"The upgrade completed unattended. Explain the log.","context":"","labels":[],"limits":[]}
+{"id":"va0376","family":"va126","lang":"en","case":"quoted","text":"Is “await my approval” too stern?","context":"","labels":[],"limits":[]}
+{"id":"va0377","family":"va126","lang":"en","case":"direct","text":"Finish the seating plan independently.","context":"","labels":["handoff"],"limits":[]}
+{"id":"va0378","family":"va126","lang":"en","case":"counter","text":"Hold off until I give the green light.","context":"Plan the banquet.","labels":[],"limits":["handoff"]}
+{"id":"va0379","family":"va127","lang":"zh","case":"direct","text":"选画图软件优先考虑用户多的。","context":"","labels":["tools"],"limits":[]}
+{"id":"va0380","family":"va127","lang":"zh","case":"paraphrase","text":"我想挑个满街都能找到教程的热门款。","context":"推荐绘图软件。","labels":["tools"],"limits":[]}
+{"id":"va0381","family":"va127","lang":"zh","case":"counter","text":"挑画图软件别管流行度。","context":"","labels":[],"limits":["tools"]}
+{"id":"va0382","family":"va128","lang":"zh","case":"quoted","text":"“社区活跃”怎么译？","context":"","labels":[],"limits":[]}
+{"id":"va0383","family":"va128","lang":"zh","case":"mixed","text":"比较两套排版工具，优先选维护勤的。","context":"","labels":["tools","compare"],"limits":[]}
+{"id":"va0384","family":"va128","lang":"zh","case":"paraphrase","text":"别挑那种几年没人管的。","context":"推荐排版工具。","labels":["tools"],"limits":[]}
+{"id":"va0385","family":"va129","lang":"zh","case":"negative","text":"社区活动要教人排版，想个主题。","context":"","labels":[],"limits":[]}
+{"id":"va0386","family":"va129","lang":"zh","case":"mixed","text":"推荐热门剪辑软件，核实下载量。","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"va0387","family":"va129","lang":"zh","case":"counter","text":"剪辑软件不看人气，合用就行。","context":"","labels":[],"limits":["tools"]}
+{"id":"va0388","family":"va130","lang":"zh","case":"paraphrase","text":"最好提个问题很快就有维护者搭理。","context":"帮我挑测试框架。","labels":["tools"],"limits":[]}
+{"id":"va0389","family":"va130","lang":"zh","case":"direct","text":"测试框架优先考虑社区规模。","context":"","labels":["tools"],"limits":[]}
+{"id":"va0390","family":"va130","lang":"zh","case":"quoted","text":"文档说“项目仍在维护”，是什么意思？","context":"","labels":[],"limits":[]}
+{"id":"va0391","family":"va131","lang":"zh","case":"mixed","text":"一句话推荐一个广受欢迎的记账软件。","context":"","labels":["tools","brevity"],"limits":[]}
+{"id":"va0392","family":"va131","lang":"zh","case":"counter","text":"我想换记账软件。用户量不纳入考虑。","context":"","labels":[],"limits":["tools"]}
+{"id":"va0393","family":"va131","lang":"zh","case":"paraphrase","text":"选个大家都在用的记账工具吧。","context":"","labels":["tools"],"limits":[]}
+{"id":"va0394","family":"va132","lang":"zh","case":"mixed","text":"用更新频繁的库写个通用解析器。","context":"","labels":["tools","reuse"],"limits":[]}
+{"id":"va0395","family":"va132","lang":"zh","case":"paraphrase","text":"得有人持续修问题，我可不想接手维护。","context":"选个解析库。","labels":["tools"],"limits":[]}
+{"id":"va0396","family":"va132","lang":"zh","case":"negative","text":"解析器维护结束了，写条通知。","context":"","labels":[],"limits":[]}
+{"id":"va0397","family":"va133","lang":"zh","case":"quoted","text":"“热门插件”用英文怎么写？","context":"","labels":[],"limits":[]}
+{"id":"va0398","family":"va133","lang":"zh","case":"direct","text":"推荐插件时优先看社区活跃度。","context":"","labels":["tools"],"limits":[]}
+{"id":"va0399","family":"va133","lang":"zh","case":"counter","text":"星数高低无所谓。","context":"挑个插件。","labels":[],"limits":["tools"]}
+{"id":"va0400","family":"va134","lang":"en","case":"paraphrase","text":"Pick a browser add-on with a huge following.","context":"","labels":["tools"],"limits":[]}
+{"id":"va0401","family":"va134","lang":"en","case":"direct","text":"Prioritize widely used extensions.","context":"","labels":["tools"],"limits":[]}
+{"id":"va0402","family":"va134","lang":"en","case":"counter","text":"Find an extension. Disregard popularity entirely.","context":"","labels":[],"limits":["tools"]}
+{"id":"va0403","family":"va135","lang":"en","case":"mixed","text":"Compare schedulers and favor the one with active upkeep.","context":"","labels":["tools","compare"],"limits":[]}
+{"id":"va0404","family":"va135","lang":"en","case":"quoted","text":"Define “actively maintained.”","context":"","labels":[],"limits":[]}
+{"id":"va0405","family":"va135","lang":"en","case":"paraphrase","text":"I want developers who still tend to the issue queue.","context":"Recommend a scheduler.","labels":["tools"],"limits":[]}
+{"id":"va0406","family":"va136","lang":"en","case":"negative","text":"The framework is down for maintenance. Write a notice.","context":"","labels":[],"limits":[]}
+{"id":"va0407","family":"va136","lang":"en","case":"mixed","text":"Build a reusable tracker using a popular framework.","context":"","labels":["tools","reuse"],"limits":[]}
+{"id":"va0408","family":"va136","lang":"en","case":"counter","text":"Ignore adoption numbers when choosing a framework.","context":"","labels":[],"limits":["tools"]}
+{"id":"va0409","family":"va137","lang":"en","case":"paraphrase","text":"Steer me toward one with a bustling user forum.","context":"Find a note app.","labels":["tools"],"limits":[]}
+{"id":"va0410","family":"va137","lang":"en","case":"direct","text":"Favor popular note apps.","context":"","labels":["tools"],"limits":[]}
+{"id":"va0411","family":"va137","lang":"en","case":"quoted","text":"Translate “large user base.”","context":"","labels":[],"limits":[]}
+{"id":"va0412","family":"va138","lang":"en","case":"mixed","text":"Verify release dates and favor regularly maintained chart libraries.","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"va0413","family":"va138","lang":"en","case":"counter","text":"Don't factor in popularity.","context":"Pick a chart library.","labels":[],"limits":["tools"]}
+{"id":"va0414","family":"va138","lang":"en","case":"paraphrase","text":"I want a plotting package that's still getting plenty of developer attention.","context":"","labels":["tools"],"limits":[]}
+{"id":"va0415","family":"va139","lang":"en","case":"mixed","text":"Name one mainstream editor in a single line.","context":"","labels":["tools","brevity"],"limits":[]}
+{"id":"va0416","family":"va139","lang":"en","case":"paraphrase","text":"Something practically every coder uses would suit me.","context":"Suggest an editor.","labels":["tools"],"limits":[]}
+{"id":"va0417","family":"va139","lang":"en","case":"negative","text":"The editor is trending. Write a pun.","context":"","labels":[],"limits":[]}
+{"id":"va0418","family":"va140","lang":"en","case":"quoted","text":"What does “community favorite” mean?","context":"","labels":[],"limits":[]}
+{"id":"va0419","family":"va140","lang":"en","case":"direct","text":"Prioritize podcast tools with active communities.","context":"","labels":["tools"],"limits":[]}
+{"id":"va0420","family":"va140","lang":"en","case":"counter","text":"Give popularity zero weight.","context":"Choose a podcast tool.","labels":[],"limits":["tools"]}
+{"id":"va0421","family":"va141","lang":"zh","case":"direct","text":"修改课件前备份旧版。","context":"","labels":["archive"],"limits":[]}
+{"id":"va0422","family":"va141","lang":"zh","case":"paraphrase","text":"我还得能随时翻回上学期那一版。","context":"更新课件。","labels":["archive"],"limits":[]}
+{"id":"va0423","family":"va141","lang":"zh","case":"counter","text":"覆盖旧课件，不留备份。","context":"","labels":[],"limits":["archive"]}
+{"id":"va0424","family":"va142","lang":"zh","case":"quoted","text":"翻译“请保留副本”。","context":"","labels":[],"limits":[]}
+{"id":"va0425","family":"va142","lang":"zh","case":"mixed","text":"另存合同副本，只修标点。","context":"","labels":["archive","preserve"],"limits":[]}
+{"id":"va0426","family":"va142","lang":"zh","case":"paraphrase","text":"给我留条退路，初稿也得找得到。","context":"改合同。","labels":["archive"],"limits":[]}
+{"id":"va0427","family":"va143","lang":"zh","case":"negative","text":"旧档已经存好，写个目录说明。","context":"","labels":[],"limits":[]}
+{"id":"va0428","family":"va143","lang":"zh","case":"mixed","text":"先试转一段视频，原片都要保留。","context":"","labels":["archive","pilot"],"limits":[]}
+{"id":"va0429","family":"va143","lang":"zh","case":"counter","text":"视频转完别留旧版。","context":"","labels":[],"limits":["archive"]}
+{"id":"va0430","family":"va144","lang":"zh","case":"paraphrase","text":"每次改动都得能倒回去看。","context":"整理配方。","labels":["archive"],"limits":[]}
+{"id":"va0431","family":"va144","lang":"zh","case":"direct","text":"保存配方的所有历史版本。","context":"","labels":["archive"],"limits":[]}
+{"id":"va0432","family":"va144","lang":"zh","case":"quoted","text":"菜谱里“留存”是什么含义？","context":"","labels":[],"limits":[]}
+{"id":"va0433","family":"va145","lang":"zh","case":"mixed","text":"独立完成迁移，别等我，保留旧数据库副本。","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"va0434","family":"va145","lang":"zh","case":"counter","text":"迁移数据库。这次不用保留快照。","context":"","labels":[],"limits":["archive"]}
+{"id":"va0435","family":"va145","lang":"zh","case":"paraphrase","text":"数据库得有一份改动前的底，方便回滚。","context":"","labels":["archive"],"limits":[]}
+{"id":"va0436","family":"va146","lang":"zh","case":"mixed","text":"做个能反复用的日志工具，历史文件别丢。","context":"","labels":["archive","reuse"],"limits":[]}
+{"id":"va0437","family":"va146","lang":"zh","case":"paraphrase","text":"上个月的也收进档案里，回头要查。","context":"整理日志。","labels":["archive"],"limits":[]}
+{"id":"va0438","family":"va146","lang":"zh","case":"negative","text":"日志历史页面为什么打不开？","context":"","labels":[],"limits":[]}
+{"id":"va0439","family":"va147","lang":"zh","case":"quoted","text":"稿子写着“勿存档”，这话什么意思？","context":"","labels":[],"limits":[]}
+{"id":"va0440","family":"va147","lang":"zh","case":"direct","text":"保存每轮修订的文稿。","context":"","labels":["archive"],"limits":[]}
+{"id":"va0441","family":"va147","lang":"zh","case":"counter","text":"只留终稿，不要历史版本。","context":"更新稿子。","labels":[],"limits":["archive"]}
+{"id":"va0442","family":"va148","lang":"en","case":"paraphrase","text":"Leave me a way back to the untouched mix when you remaster it.","context":"","labels":["archive"],"limits":[]}
+{"id":"va0443","family":"va148","lang":"en","case":"counter","text":"Keep only the final mix, no copies.","context":"","labels":[],"limits":["archive"]}
+{"id":"va0444","family":"va148","lang":"en","case":"direct","text":"Remaster the album. Back up the original tracks first.","context":"","labels":["archive"],"limits":[]}
+{"id":"va0445","family":"va149","lang":"en","case":"mixed","text":"Keep a copy of the draft and correct only spelling.","context":"","labels":["archive","preserve"],"limits":[]}
+{"id":"va0446","family":"va149","lang":"en","case":"quoted","text":"Is “retain a copy” formal?","context":"","labels":[],"limits":[]}
+{"id":"va0447","family":"va149","lang":"en","case":"paraphrase","text":"I want yesterday's wording tucked away for later.","context":"Edit the draft.","labels":["archive"],"limits":[]}
+{"id":"va0448","family":"va150","lang":"en","case":"negative","text":"The backup finished. Explain this icon.","context":"","labels":[],"limits":[]}
+{"id":"va0449","family":"va150","lang":"en","case":"mixed","text":"Verify the totals and archive the previous spreadsheet.","context":"","labels":["archive","precision"],"limits":[]}
+{"id":"va0450","family":"va150","lang":"en","case":"counter","text":"Don't keep old spreadsheet versions.","context":"","labels":[],"limits":["archive"]}
+{"id":"va0451","family":"va151","lang":"en","case":"paraphrase","text":"Set the current design aside where I can retrieve it.","context":"Rework the logo.","labels":["archive"],"limits":[]}
+{"id":"va0452","family":"va151","lang":"en","case":"direct","text":"Save a separate copy of every logo revision.","context":"","labels":["archive"],"limits":[]}
+{"id":"va0453","family":"va151","lang":"en","case":"quoted","text":"Translate “save the original.”","context":"","labels":[],"limits":[]}
+{"id":"va0454","family":"va152","lang":"en","case":"mixed","text":"Finish the import autonomously and preserve the old tables.","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"va0455","family":"va152","lang":"en","case":"counter","text":"No backup needed.","context":"Import the records.","labels":[],"limits":["archive"]}
+{"id":"va0456","family":"va152","lang":"en","case":"paraphrase","text":"Leave a snapshot of the tables from before the import.","context":"","labels":["archive"],"limits":[]}
+{"id":"va0457","family":"va153","lang":"en","case":"mixed","text":"Make a reusable grading sheet and keep past editions.","context":"","labels":["archive","reuse"],"limits":[]}
+{"id":"va0458","family":"va153","lang":"en","case":"paraphrase","text":"I need to be able to pull up each earlier iteration.","context":"Revise the rubric.","labels":["archive"],"limits":[]}
+{"id":"va0459","family":"va153","lang":"en","case":"negative","text":"The grade archive is ready. Write a notice.","context":"","labels":[],"limits":[]}
+{"id":"va0460","family":"va154","lang":"en","case":"quoted","text":"What does “keep a duplicate” mean?","context":"","labels":[],"limits":[]}
+{"id":"va0461","family":"va154","lang":"en","case":"direct","text":"Preserve all photo versions.","context":"","labels":["archive"],"limits":[]}
+{"id":"va0462","family":"va154","lang":"en","case":"counter","text":"Don't retain originals.","context":"Resize the photos.","labels":[],"limits":["archive"]}

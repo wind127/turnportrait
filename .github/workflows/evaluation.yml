@@ -35,3 +35,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -B -X utf8 -m unittest discover -s tests -v
       - run: python -B -X utf8 -m benchmark --split all --against baseline --check
+      - run: python -B -X utf8 -m benchmark.v4 --check

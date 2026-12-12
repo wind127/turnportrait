@@ -1,0 +1,528 @@
+{"id":"bl0001","family":"bl139","lang":"zh","case":"quoted","text":"访谈里“可以反复利用”指的是什么材料？","context":"","labels":[],"limits":[]}
+{"id":"bl0002","family":"bl162","lang":"en","case":"quoted","text":"What part of speech is “source” in “please source this claim”?","context":"","labels":[],"limits":[]}
+{"id":"bl0003","family":"bl059","lang":"zh","case":"mixed","text":"选个维护活跃的表单工具，先做一页试试再搭完。","context":"","labels":["tools","pilot"],"limits":[]}
+{"id":"bl0004","family":"bl096","lang":"zh","case":"negative","text":"在界面上加个“验证通过”的绿色提示。","context":"","labels":[],"limits":[]}
+{"id":"bl0005","family":"bl007","lang":"en","case":"mixed","text":"Try one package first, then roll out the build yourself if it passes. No check-ins.","context":"","labels":["handoff","pilot"],"limits":[]}
+{"id":"bl0006","family":"bl046","lang":"en","case":"mixed","text":"Touch only the title and keep it to four words.","context":"Polish my poem for the contest.","labels":["preserve","brevity"],"limits":[]}
+{"id":"bl0007","family":"bl077","lang":"zh","case":"quoted","text":"录音稿中有人说“先录个小样”，这句话是谁说的？","context":"","labels":[],"limits":[]}
+{"id":"bl0008","family":"bl141","lang":"en","case":"paraphrase","text":"Find a citation manager whose team still puts out updates like clockwork.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0009","family":"bl091","lang":"en","case":"negative","text":"Where did the practice footage go?","context":"","labels":[],"limits":[]}
+{"id":"bl0010","family":"bl095","lang":"en","case":"negative","text":"Center the station name over the blue tiles.","context":"","labels":[],"limits":[]}
+{"id":"bl0011","family":"bl045","lang":"en","case":"mixed","text":"Only touch the dialogue and give it the same cadence as that excerpt.","context":"Rewrite the kitchen scene.","labels":["reference","preserve"],"limits":[]}
+{"id":"bl0012","family":"bl119","lang":"en","case":"counter","text":"On second thought, overhaul the entire arrangement.","context":"Touch up the opening bars.","labels":[],"limits":["preserve"]}
+{"id":"bl0013","family":"bl130","lang":"en","case":"paraphrase","text":"I trust your judgment on the dinner menu. Carry on to the completed shopping list without me.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0014","family":"bl112","lang":"en","case":"quoted","text":"Does the phrase “critical issues remaining” sound too alarming for the status bar?","context":"","labels":[],"limits":[]}
+{"id":"bl0015","family":"bl054","lang":"zh","case":"counter","text":"这次临时用完就算，别抽象成通用方案。","context":"给发货写个长期通用流程。","labels":[],"limits":["reuse"]}
+{"id":"bl0016","family":"bl003","lang":"en","case":"mixed","text":"Give me a short outline in three bullets and build one working gauge as a proof of concept.","context":"","labels":["pilot","brevity"],"limits":[]}
+{"id":"bl0017","family":"bl155","lang":"zh","case":"counter","text":"地图框架有多少人用都无所谓，按加载速度挑。","context":"","labels":[],"limits":["tools"]}
+{"id":"bl0018","family":"bl012","lang":"en","case":"mixed","text":"Save the current page separately and match the visual style of my example.","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"bl0019","family":"bl048","lang":"zh","case":"paraphrase","text":"离能开课还差什么？","context":"我整理了一份志愿者培训方案。","labels":["triage"],"limits":[]}
+{"id":"bl0020","family":"bl035","lang":"zh","case":"paraphrase","text":"我希望日后查乐谱能按调号和作曲家直接找到，帮我建个索引。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0021","family":"bl067","lang":"en","case":"direct","text":"Handle the entire sound edit autonomously without checking in at every step.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0022","family":"bl094","lang":"en","case":"direct","text":"Build a reusable checklist for moving house.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0023","family":"bl165","lang":"en","case":"paraphrase","text":"How do the two school calendar proposals stack up on travel days and childcare?","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0024","family":"bl125","lang":"zh","case":"mixed","text":"全部排好你自己导出，中途不用确认，最后简短汇报。","context":"","labels":["handoff","brevity"],"limits":[]}
+{"id":"bl0025","family":"bl047","lang":"en","case":"quoted","text":"Translate the field note “run a pilot on a few receipts” into Spanish.","context":"","labels":[],"limits":[]}
+{"id":"bl0026","family":"bl017","lang":"en","case":"direct","text":"Change just the totals formula on the invoice and keep the layout.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0027","family":"bl050","lang":"zh","case":"counter","text":"现在无需比较，直接说该采用哪个定义。","context":"把三种定义的区别梳理出来。","labels":[],"limits":["compare"]}
+{"id":"bl0028","family":"bl081","lang":"zh","case":"counter","text":"接下来换个全新的笔调，不仿原文。","context":"用前一篇的口吻续写。","labels":[],"limits":["reference"]}
+{"id":"bl0029","family":"bl031","lang":"en","case":"paraphrase","text":"Write up the coaching drills as a playbook the next instructors can use too.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0030","family":"bl024","lang":"zh","case":"negative","text":"帮我给周报加个目录标题。","context":"","labels":[],"limits":[]}
+{"id":"bl0031","family":"bl131","lang":"zh","case":"negative","text":"旁白录音时房间回声太大怎么办？","context":"","labels":[],"limits":[]}
+{"id":"bl0032","family":"bl013","lang":"en","case":"paraphrase","text":"Set up a catalog so I can find any of these clay samples by firing temperature later.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0033","family":"bl063","lang":"zh","case":"counter","text":"现有菜谱不用拘着，从配料到做法全换一套。","context":"","labels":[],"limits":["preserve"]}
+{"id":"bl0034","family":"bl070","lang":"en","case":"counter","text":"Forget the comparison. Tell me which setup to buy.","context":"Give me a comparison of the overhead rig and the tripod.","labels":[],"limits":["compare"]}
+{"id":"bl0035","family":"bl090","lang":"zh","case":"paraphrase","text":"调色的取舍你看着办，我下次看就想看到整套照片完工。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0036","family":"bl086","lang":"en","case":"quoted","text":"A printer wrote “keep the art intact.” What does intact mean?","context":"","labels":[],"limits":[]}
+{"id":"bl0037","family":"bl139","lang":"zh","case":"paraphrase","text":"做一个之后换掉音频文件名就能再转录的命令行工具。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0038","family":"bl165","lang":"en","case":"counter","text":"Actually spare me the comparison and pick one.","context":"Walk me through each proposed calendar.","labels":[],"limits":["compare"]}
+{"id":"bl0039","family":"bl121","lang":"en","case":"negative","text":"Which player has the shortest commute to the venue?","context":"","labels":[],"limits":[]}
+{"id":"bl0040","family":"bl116","lang":"zh","case":"counter","text":"别对比了，告诉我该用哪个就行。","context":"比较一下本地缓存和远程缓存。","labels":[],"limits":["compare"]}
+{"id":"bl0041","family":"bl164","lang":"zh","case":"paraphrase","text":"要能翻回去看到每次修订前的状态，帮我处理一下合同草稿。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0042","family":"bl174","lang":"zh","case":"counter","text":"别做评估了，直接把有问题的段落改好。","context":"帮我列出申请书的薄弱环节。","labels":[],"limits":["triage"]}
+{"id":"bl0043","family":"bl122","lang":"zh","case":"direct","text":"视频转码库优先推荐星标多的。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0044","family":"bl010","lang":"en","case":"paraphrase","text":"Show me where the rival forecasts part company and what each gets right.","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0045","family":"bl097","lang":"en","case":"paraphrase","text":"I'd like the map to feel like a sibling of the hand-drawn one in my upload.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0046","family":"bl142","lang":"en","case":"counter","text":"I don't need the source sheet saved separately. Just keep the result.","context":"Keep both the cleaned sheet and the original.","labels":[],"limits":["archive"]}
+{"id":"bl0047","family":"bl030","lang":"en","case":"quoted","text":"Make the words “version history” accessible to screen readers.","context":"","labels":[],"limits":[]}
+{"id":"bl0048","family":"bl154","lang":"en","case":"quoted","text":"Make the line “check dates before travel” easier to spot on the poster.","context":"","labels":[],"limits":[]}
+{"id":"bl0049","family":"bl140","lang":"en","case":"quoted","text":"Where should I pause when reading “to cut a long story short”?","context":"","labels":[],"limits":[]}
+{"id":"bl0050","family":"bl026","lang":"en","case":"negative","text":"Turn these figures into a pie chart.","context":"","labels":[],"limits":[]}
+{"id":"bl0051","family":"bl098","lang":"en","case":"negative","text":"How can I make a backup singer more audible?","context":"","labels":[],"limits":[]}
+{"id":"bl0052","family":"bl105","lang":"zh","case":"counter","text":"人气不纳入考虑，能处理多轨就行。","context":"按社区规模选音频编辑器。","labels":[],"limits":["tools"]}
+{"id":"bl0053","family":"bl026","lang":"en","case":"paraphrase","text":"Where can I see the actual census table behind that percentage?","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0054","family":"bl069","lang":"zh","case":"paraphrase","text":"我怕笔记软件过两年就没人管了，挑个一直有人更新的吧。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0055","family":"bl158","lang":"zh","case":"quoted","text":"读书笔记里的“建立索引”属于哪一章？","context":"","labels":[],"limits":[]}
+{"id":"bl0056","family":"bl106","lang":"en","case":"mixed","text":"Try it with just the chess club and wait for my say before opening it up.","context":"Build a signup form for student societies.","labels":["pilot"],"limits":["handoff"]}
+{"id":"bl0057","family":"bl142","lang":"en","case":"direct","text":"Preserve the source spreadsheet in a separate file when cleaning the data.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0058","family":"bl152","lang":"zh","case":"counter","text":"我想学透，每一步为什么这么走都详细讲。","context":"用一句话说走法。","labels":[],"limits":["brevity"]}
+{"id":"bl0059","family":"bl147","lang":"zh","case":"mixed","text":"细讲树冠降温的机制，引用可查的论文，篇幅放开。","context":"","labels":["precision"],"limits":["brevity"]}
+{"id":"bl0060","family":"bl076","lang":"zh","case":"paraphrase","text":"先搬摄影这一架探探路，顺了再动其他架。","context":"帮我把资料库迁到新的分类体系。","labels":["pilot"],"limits":[]}
+{"id":"bl0061","family":"bl155","lang":"zh","case":"negative","text":"把热门景点标在地图上。","context":"","labels":[],"limits":[]}
+{"id":"bl0062","family":"bl168","lang":"en","case":"paraphrase","text":"Give me an index I can keep adding to and search by topic.","context":"Organize the archived talks.","labels":["reuse"],"limits":[]}
+{"id":"bl0063","family":"bl099","lang":"zh","case":"paraphrase","text":"这堆开会记录给我拎个要点就好。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0064","family":"bl078","lang":"zh","case":"mixed","text":"挑出会影响结论的硬伤，每点用原文数据佐证。","context":"看看我的实验设计。","labels":["triage","precision"],"limits":[]}
+{"id":"bl0065","family":"bl080","lang":"zh","case":"quoted","text":"信里说“像我这样写”，这句话显得强势吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0066","family":"bl006","lang":"zh","case":"mixed","text":"用厂家检测报告里的吸音数据比较这两种板材，标出出处。","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"bl0067","family":"bl156","lang":"zh","case":"paraphrase","text":"下次我只换个目录就能再跑，能把照片重命名做成这样的脚本吗？","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0068","family":"bl055","lang":"zh","case":"mixed","text":"推荐维护勤快的排版库，把最近发布记录的链接附上作证。","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"bl0069","family":"bl038","lang":"zh","case":"mixed","text":"每轮尺寸图都存下来，改图过程由你自己决定并做完。","context":"","labels":["archive","handoff"],"limits":[]}
+{"id":"bl0070","family":"bl138","lang":"zh","case":"mixed","text":"参照样张的排版搭一个可反复套用的通知模板。","context":"","labels":["reuse","reference"],"limits":[]}
+{"id":"bl0071","family":"bl044","lang":"en","case":"quoted","text":"Add “awaiting approval” to the list of status labels.","context":"","labels":[],"limits":[]}
+{"id":"bl0072","family":"bl105","lang":"zh","case":"mixed","text":"一句话推荐个还有人持续修问题的音频插件。","context":"","labels":["tools","brevity"],"limits":[]}
+{"id":"bl0073","family":"bl110","lang":"en","case":"quoted","text":"Is “most popular editor” a good headline for a poll?","context":"","labels":[],"limits":[]}
+{"id":"bl0074","family":"bl170","lang":"en","case":"counter","text":"Change course. Invent a completely different look for summer.","context":"Follow the spring issue's look.","labels":[],"limits":["reference"]}
+{"id":"bl0075","family":"bl089","lang":"zh","case":"counter","text":"别模仿截图，自己设计个全新布局。","context":"按截图画设置页。","labels":[],"limits":["reference"]}
+{"id":"bl0076","family":"bl008","lang":"en","case":"paraphrase","text":"I'd like the unprocessed weather files tucked away somewhere for later.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0077","family":"bl063","lang":"zh","case":"negative","text":"如何保存新鲜香菜？","context":"","labels":[],"limits":[]}
+{"id":"bl0078","family":"bl119","lang":"en","case":"negative","text":"How do I hold the violin steady?","context":"","labels":[],"limits":[]}
+{"id":"bl0079","family":"bl032","lang":"zh","case":"negative","text":"用我的客流表画条折线。","context":"","labels":[],"limits":[]}
+{"id":"bl0080","family":"bl045","lang":"en","case":"paraphrase","text":"Take your cue for the dialogue from the scene I pasted.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0081","family":"bl050","lang":"zh","case":"quoted","text":"把问卷里的“请比较降水差异”改成一道选择题。","context":"","labels":[],"limits":[]}
+{"id":"bl0082","family":"bl075","lang":"en","case":"mixed","text":"Try the route with two stops first and flag anything that would block a rollout.","context":"","labels":["pilot","triage"],"limits":[]}
+{"id":"bl0083","family":"bl076","lang":"zh","case":"negative","text":"找出书目里名字带“实验”的专辑。","context":"","labels":[],"limits":[]}
+{"id":"bl0084","family":"bl125","lang":"zh","case":"direct","text":"课程表从排课到导出你自己连续做完，不用中途问我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0085","family":"bl060","lang":"zh","case":"mixed","text":"沿用示例的图文布局，说明控制在六十字以内。","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"bl0086","family":"bl022","lang":"en","case":"quoted","text":"Reword the reviewer prompt “what's still missing?” for a formal audience.","context":"","labels":[],"limits":[]}
+{"id":"bl0087","family":"bl156","lang":"zh","case":"counter","text":"只管今天这批就好，不必做成工具。","context":"写一个通用的相片整理工具。","labels":[],"limits":["reuse"]}
+{"id":"bl0088","family":"bl051","lang":"zh","case":"quoted","text":"“横向对比一下”是客户的批注，帮我拟一句收到的回复。","context":"","labels":[],"limits":[]}
+{"id":"bl0089","family":"bl104","lang":"zh","case":"paraphrase","text":"这个动画分镜离能交给画师还差哪几步？","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0090","family":"bl039","lang":"en","case":"direct","text":"Design a meeting agenda template I can reuse.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0091","family":"bl033","lang":"zh","case":"mixed","text":"照上周的文风写排练简报，不超过一百字。","context":"","labels":["brevity","reference"],"limits":[]}
+{"id":"bl0092","family":"bl155","lang":"zh","case":"paraphrase","text":"选地图框架就选大家项目里都在用的那种。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0093","family":"bl108","lang":"zh","case":"quoted","text":"扉页写着“先试印再开机”，这句给我改成英文。","context":"","labels":[],"limits":[]}
+{"id":"bl0094","family":"bl158","lang":"zh","case":"direct","text":"给读书会设计一套长期可用的讨论卡模板。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0095","family":"bl161","lang":"en","case":"paraphrase","text":"Don't stop at each chapter for a thumbs up. Bring me the finished audiobook.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0096","family":"bl136","lang":"en","case":"direct","text":"Keep a backup of the floor plan before adding the new lift.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0097","family":"bl074","lang":"zh","case":"mixed","text":"仓库租和买各自划算在哪，展开算给我看，别简写。","context":"","labels":["compare"],"limits":["brevity"]}
+{"id":"bl0098","family":"bl142","lang":"en","case":"quoted","text":"What does “save as copy” mean in this menu?","context":"","labels":[],"limits":[]}
+{"id":"bl0099","family":"bl074","lang":"zh","case":"paraphrase","text":"那改成排练厅呢？把两个方向的利弊摊开给我看。","context":"我在考虑拿旧仓库开剧场。","labels":["compare"],"limits":[]}
+{"id":"bl0100","family":"bl128","lang":"en","case":"direct","text":"Match the layout of the scorecard in the attachment.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0101","family":"bl095","lang":"en","case":"paraphrase","text":"We need a mural for the station. How about taking a single tile all the way to final color first to see if it works?","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0102","family":"bl042","lang":"en","case":"direct","text":"Check the equation by substituting the answer back in.","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0103","family":"bl175","lang":"en","case":"counter","text":"Forget install numbers. Judge it on keyboard support.","context":"Choose the most installed extension.","labels":[],"limits":["tools"]}
+{"id":"bl0104","family":"bl049","lang":"zh","case":"direct","text":"核实一下馆藏说明里的年代，附上可靠出处。","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0105","family":"bl061","lang":"en","case":"paraphrase","text":"Could you package the image resizing steps so I can run them again on any folder?","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0106","family":"bl032","lang":"zh","case":"counter","text":"这版只是排版用，不用核实数字。","context":"查证年报里的客流。","labels":[],"limits":["precision"]}
+{"id":"bl0107","family":"bl081","lang":"zh","case":"direct","text":"学一下范文里的叙事节奏，写个雨夜故事。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0108","family":"bl111","lang":"zh","case":"quoted","text":"店员说“先找遗漏”，这四个字换种委婉说法。","context":"","labels":[],"limits":[]}
+{"id":"bl0109","family":"bl114","lang":"en","case":"quoted","text":"Classify the note “no edits beyond punctuation” by sentiment.","context":"","labels":[],"limits":[]}
+{"id":"bl0110","family":"bl025","lang":"zh","case":"mixed","text":"一句话点出曲子的创作年份，附可查出处。","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"bl0111","family":"bl019","lang":"zh","case":"counter","text":"这稿推翻重写吧，章节安排也重新来。","context":"给论文做些小修。","labels":[],"limits":["preserve"]}
+{"id":"bl0112","family":"bl072","lang":"zh","case":"negative","text":"菜谱里的“冷藏保存”指多少度？","context":"","labels":[],"limits":[]}
+{"id":"bl0113","family":"bl064","lang":"zh","case":"quoted","text":"把“请留底”换成适合印在表格上的说法。","context":"","labels":[],"limits":[]}
+{"id":"bl0114","family":"bl011","lang":"zh","case":"counter","text":"旧的不用留，最终配色一份就好。","context":"新旧配色都收好。","labels":[],"limits":["archive"]}
+{"id":"bl0115","family":"bl044","lang":"en","case":"direct","text":"Decide on the color scheme yourself and finish the whole site without pausing.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0116","family":"bl082","lang":"en","case":"counter","text":"Actually grade the whole stack right away without a sample run.","context":"Let's use a handful of essays for calibration.","labels":[],"limits":["pilot"]}
+{"id":"bl0117","family":"bl105","lang":"zh","case":"direct","text":"找个下载量靠前的音频剪辑工具给我。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0118","family":"bl041","lang":"en","case":"paraphrase","text":"Could we get our feet wet with the opening scene before we commit to animating all six?","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0119","family":"bl160","lang":"zh","case":"quoted","text":"用户留言“不要改界面”属于哪种反馈？","context":"","labels":[],"limits":[]}
+{"id":"bl0120","family":"bl158","lang":"zh","case":"counter","text":"只需要这本书用的卡片，不用顾及复用。","context":"做一套通用讨论卡。","labels":[],"limits":["reuse"]}
+{"id":"bl0121","family":"bl171","lang":"en","case":"mixed","text":"Pick a widely used font manager and give it a test drive with three fonts before loading the collection.","context":"","labels":["tools","pilot"],"limits":[]}
+{"id":"bl0122","family":"bl099","lang":"zh","case":"quoted","text":"把纪要里的“小结”移到决议后面。","context":"","labels":[],"limits":[]}
+{"id":"bl0123","family":"bl064","lang":"zh","case":"mixed","text":"先留个原版，只调整周五的排练时间。","context":"","labels":["archive","preserve"],"limits":[]}
+{"id":"bl0124","family":"bl137","lang":"en","case":"quoted","text":"The agenda has an item called “compare lease terms.” Move it to the end.","context":"","labels":[],"limits":[]}
+{"id":"bl0125","family":"bl127","lang":"zh","case":"mixed","text":"只动标题，按这张例图的字形处理。","context":"帮我改博物馆展签。","labels":["reference","preserve"],"limits":[]}
+{"id":"bl0126","family":"bl009","lang":"en","case":"counter","text":"No need to consult the source text. Polish the translation as supplied.","context":"","labels":[],"limits":["precision"]}
+{"id":"bl0127","family":"bl111","lang":"zh","case":"mixed","text":"两张备货单对照一下，各自还漏了哪些必备食材？","context":"","labels":["triage","compare"],"limits":[]}
+{"id":"bl0128","family":"bl161","lang":"en","case":"quoted","text":"A chapter ends with “wait for my signal.” What mood does that create?","context":"","labels":[],"limits":[]}
+{"id":"bl0129","family":"bl094","lang":"en","case":"quoted","text":"My checklist has a line called “make a template.” Add a checkbox beside it.","context":"","labels":[],"limits":[]}
+{"id":"bl0130","family":"bl035","lang":"zh","case":"quoted","text":"歌词里“反复用同一把钥匙”是什么修辞？","context":"","labels":[],"limits":[]}
+{"id":"bl0131","family":"bl028","lang":"zh","case":"counter","text":"别列各种住宿选项了，直接给我你的首选。","context":"","labels":[],"limits":["compare"]}
+{"id":"bl0132","family":"bl103","lang":"en","case":"mixed","text":"Test the check-in process on a single booth first and flag anything that would hold up opening day.","context":"","labels":["triage","pilot"],"limits":[]}
+{"id":"bl0133","family":"bl083","lang":"zh","case":"negative","text":"餐厅的试营业菜单上加一个素食标记。","context":"","labels":[],"limits":[]}
+{"id":"bl0134","family":"bl040","lang":"zh","case":"negative","text":"播客封面要用多大尺寸？","context":"","labels":[],"limits":[]}
+{"id":"bl0135","family":"bl083","lang":"zh","case":"counter","text":"改主意了，不用试版，六家店一起做。","context":"帮我给一家分店做电子菜单试版。","labels":[],"limits":["pilot"]}
+{"id":"bl0136","family":"bl151","lang":"en","case":"mixed","text":"Hold on to the old slides and style the new deck after my sample.","context":"","labels":["archive","reference"],"limits":[]}
+{"id":"bl0137","family":"bl052","lang":"en","case":"mixed","text":"Identify the remaining scheduling blockers, then handle them all without asking me at each step.","context":"","labels":["handoff","triage"],"limits":[]}
+{"id":"bl0138","family":"bl169","lang":"en","case":"mixed","text":"Try the patch on one fixture before the full suite. Confine the edit to the constructor.","context":"","labels":["preserve","pilot"],"limits":[]}
+{"id":"bl0139","family":"bl109","lang":"en","case":"paraphrase","text":"The seating chart is yours to sort out. Use your judgment and come back with the finished plan.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0140","family":"bl151","lang":"en","case":"counter","text":"Overwrite it directly with no backup.","context":"Make a backup of the old deck.","labels":[],"limits":["archive"]}
+{"id":"bl0141","family":"bl057","lang":"zh","case":"counter","text":"省掉原型阶段吧，直接实现整套选座功能。","context":"先画订票流程草图。","labels":[],"limits":["pilot"]}
+{"id":"bl0142","family":"bl096","lang":"zh","case":"counter","text":"不用验证能否运行，先给伪代码。","context":"","labels":[],"limits":["precision"]}
+{"id":"bl0143","family":"bl124","lang":"en","case":"direct","text":"Find the missing pieces in our choir rehearsal plan.","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0144","family":"bl140","lang":"en","case":"mixed","text":"Cut the opening to twenty words. Keep the rest untouched.","context":"Help polish the keynote.","labels":["brevity","preserve"],"limits":[]}
+{"id":"bl0145","family":"bl100","lang":"en","case":"negative","text":"What does a comparative literature panel cover?","context":"","labels":[],"limits":[]}
+{"id":"bl0146","family":"bl027","lang":"zh","case":"paraphrase","text":"这套刺绣图案先落到一块边角料上看看啊，别急着铺满整条裙子。","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0147","family":"bl124","lang":"en","case":"counter","text":"Don't do a review. Just fix the scheduling clashes.","context":"Rank the problems in our rehearsal schedule.","labels":[],"limits":["triage"]}
+{"id":"bl0148","family":"bl092","lang":"zh","case":"negative","text":"给电梯门画个开门图标。","context":"","labels":[],"limits":[]}
+{"id":"bl0149","family":"bl042","lang":"en","case":"counter","text":"Drop the verification step and just solve it.","context":"Verify my answer to the quadratic.","labels":[],"limits":["precision"]}
+{"id":"bl0150","family":"bl010","lang":"en","case":"mixed","text":"Now weigh one against the other and tell me which gaps must be closed before we order flour.","context":"Read the demand forecasts for the bakery.","labels":["compare","triage"],"limits":[]}
+{"id":"bl0151","family":"bl070","lang":"en","case":"direct","text":"Assess the relative merits of the two camera angles for a cooking lesson.","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0152","family":"bl149","lang":"en","case":"paraphrase","text":"Let me get back to any earlier cut of the documentary after your edits.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0153","family":"bl129","lang":"en","case":"mixed","text":"Compare these trackers and give the edge to the one with more users.","context":"","labels":["tools","compare"],"limits":[]}
+{"id":"bl0154","family":"bl160","lang":"zh","case":"mixed","text":"找出预约页最影响使用的问题，但动手时只碰按钮颜色。","context":"","labels":["preserve","triage"],"limits":[]}
+{"id":"bl0155","family":"bl016","lang":"zh","case":"paraphrase","text":"门头颜色可以调，除此之外照旧。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0156","family":"bl034","lang":"zh","case":"quoted","text":"“请等待确认”这行提示语怎么更亲切？","context":"","labels":[],"limits":[]}
+{"id":"bl0157","family":"bl012","lang":"en","case":"negative","text":"Why is my screenshot grainy?","context":"","labels":[],"limits":[]}
+{"id":"bl0158","family":"bl149","lang":"en","case":"negative","text":"How do I crop a documentary for a vertical screen?","context":"","labels":[],"limits":[]}
+{"id":"bl0159","family":"bl011","lang":"zh","case":"direct","text":"重做配色时请保留原始色板的副本。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0160","family":"bl087","lang":"en","case":"paraphrase","text":"What's the gist of this landlord's newsletter?","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0161","family":"bl008","lang":"en","case":"mixed","text":"Keep the raw data and validate the totals against the station logs.","context":"","labels":["archive","precision"],"limits":[]}
+{"id":"bl0162","family":"bl119","lang":"en","case":"paraphrase","text":"The violin entrance is the only thing up for adjustment in this score.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0163","family":"bl102","lang":"zh","case":"paraphrase","text":"妈妈那段加一句祝福就好，别处一个字都别挪。","context":"帮我润一下婚礼致辞。","labels":["preserve"],"limits":[]}
+{"id":"bl0164","family":"bl013","lang":"en","case":"mixed","text":"Build a searchable glaze index for future batches and keep a backup of the old cards.","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"bl0165","family":"bl001","lang":"en","case":"paraphrase","text":"Would a trellis or a fence give these vines a better start? Take me through both.","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0166","family":"bl065","lang":"en","case":"paraphrase","text":"Which rough edges in the album really stand between us and release?","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0167","family":"bl055","lang":"zh","case":"paraphrase","text":"帮我挑一个问问题容易找到一大群同行解答的排版包。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0168","family":"bl115","lang":"zh","case":"quoted","text":"校样上红字写着“其它别动”，帮我辨认旁边签的是什么字。","context":"","labels":[],"limits":[]}
+{"id":"bl0169","family":"bl066","lang":"zh","case":"paraphrase","text":"有没有办法让一个班先体验下新排课规则，合适了再推到全校？","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0170","family":"bl146","lang":"en","case":"mixed","text":"Compare the two narration styles after trying each on a single exhibit as a pilot.","context":"","labels":["compare","pilot"],"limits":[]}
+{"id":"bl0171","family":"bl053","lang":"en","case":"direct","text":"Style the race bibs after the example I uploaded.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0172","family":"bl027","lang":"zh","case":"counter","text":"跳过打样，直接把所有尺码的裁片图出齐。","context":"","labels":[],"limits":["pilot"]}
+{"id":"bl0173","family":"bl153","lang":"zh","case":"counter","text":"实验过程从头到尾细讲，省略版我看不懂。","context":"","labels":[],"limits":["brevity"]}
+{"id":"bl0174","family":"bl137","lang":"en","case":"mixed","text":"Weigh both kiln leases against each other using figures you can trace to the contracts. Give page numbers.","context":"","labels":["compare","precision"],"limits":[]}
+{"id":"bl0175","family":"bl113","lang":"en","case":"direct","text":"Give preference to backup utilities with active maintainers.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0176","family":"bl087","lang":"en","case":"mixed","text":"In two lines, tell me what still needs fixing in the lobby.","context":"","labels":["brevity","triage"],"limits":[]}
+{"id":"bl0177","family":"bl059","lang":"zh","case":"negative","text":"怎么提高问卷参与度？","context":"","labels":[],"limits":[]}
+{"id":"bl0178","family":"bl176","lang":"en","case":"counter","text":"Let's have a long, detailed description of the whole scene.","context":"Draft a tiny caption for this photo.","labels":[],"limits":["brevity"]}
+{"id":"bl0179","family":"bl066","lang":"zh","case":"mixed","text":"先做一周的模拟课表给我看，我点头了你再排整学期。","context":"","labels":["pilot"],"limits":["handoff"]}
+{"id":"bl0180","family":"bl129","lang":"en","case":"quoted","text":"What does “actively maintained” mean in a project description?","context":"","labels":[],"limits":[]}
+{"id":"bl0181","family":"bl054","lang":"zh","case":"mixed","text":"找出发货流程还有哪些缺口，再做成以后每单能勾的清单。","context":"","labels":["reuse","triage"],"limits":[]}
+{"id":"bl0182","family":"bl098","lang":"en","case":"counter","text":"Keep only the mastered track. No need to retain the earlier mixes.","context":"","labels":[],"limits":["archive"]}
+{"id":"bl0183","family":"bl103","lang":"en","case":"negative","text":"Design a sign for the lost and found.","context":"","labels":[],"limits":[]}
+{"id":"bl0184","family":"bl113","lang":"en","case":"quoted","text":"In the FAQ, should “maintenance” be capitalized?","context":"","labels":[],"limits":[]}
+{"id":"bl0185","family":"bl145","lang":"en","case":"paraphrase","text":"Which records establish that opening year?","context":"Tell me about the first ice cream factories.","labels":["precision"],"limits":[]}
+{"id":"bl0186","family":"bl134","lang":"en","case":"counter","text":"Forget the generator, I only want a single finished certificate.","context":"Build a certificate generator.","labels":[],"limits":["reuse"]}
+{"id":"bl0187","family":"bl049","lang":"zh","case":"mixed","text":"用一行字答我这件瓷器的年代，带来源链接。","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"bl0188","family":"bl138","lang":"zh","case":"paraphrase","text":"最好做成以后每场换时间和嘉宾就能用的格式。","context":"帮忙整理讲座通知。","labels":["reuse"],"limits":[]}
+{"id":"bl0189","family":"bl057","lang":"zh","case":"mixed","text":"先各搭一个最小可用的座位图，再比一下两种交互哪个顺手。","context":"","labels":["pilot","compare"],"limits":[]}
+{"id":"bl0190","family":"bl079","lang":"zh","case":"quoted","text":"搬家公司问“哪些得优先处理”，这句怎么回比较礼貌？","context":"","labels":[],"limits":[]}
+{"id":"bl0191","family":"bl122","lang":"zh","case":"quoted","text":"教程里写“优先选热门库”，帮我把这句改成疑问句。","context":"","labels":[],"limits":[]}
+{"id":"bl0192","family":"bl108","lang":"zh","case":"mixed","text":"整批纠偏前先拿目录页打个样，原始扫描也单独存一份。","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"bl0193","family":"bl042","lang":"en","case":"mixed","text":"Confirm my arithmetic, changing nothing except any wrong signs.","context":"","labels":["precision","preserve"],"limits":[]}
+{"id":"bl0194","family":"bl073","lang":"zh","case":"direct","text":"只在导出函数里修复空行问题，其他代码不要碰。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0195","family":"bl092","lang":"zh","case":"paraphrase","text":"我的电梯只坐两层，帮我把这个点子压成一句能讲完的话。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0196","family":"bl161","lang":"en","case":"mixed","text":"See it all the way through on your own, then send me a two-line recap here.","context":"Prepare my audiobook.","labels":["handoff","brevity"],"limits":[]}
+{"id":"bl0197","family":"bl135","lang":"zh","case":"direct","text":"展览开幕前还有哪些必须补的东西？","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0198","family":"bl141","lang":"en","case":"mixed","text":"Pick a citation app with a large community and build a reusable note template.","context":"Help me manage reading notes.","labels":["tools","reuse"],"limits":[]}
+{"id":"bl0199","family":"bl025","lang":"zh","case":"counter","text":"请详细分析每一次变奏的处理。","context":"简单介绍下变奏。","labels":[],"limits":["brevity"]}
+{"id":"bl0200","family":"bl153","lang":"zh","case":"negative","text":"把实验样品的短边标出来。","context":"","labels":[],"limits":[]}
+{"id":"bl0201","family":"bl051","lang":"zh","case":"paraphrase","text":"这三个字标哪个缩成头像还认得出来？放一排说说差异。","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0202","family":"bl072","lang":"zh","case":"mixed","text":"把原始菜谱归档，新版按我给的样刊排版。","context":"","labels":["archive","reference"],"limits":[]}
+{"id":"bl0203","family":"bl144","lang":"zh","case":"mixed","text":"每份原稿都备份好，然后你全程自主整理到完工。","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"bl0204","family":"bl013","lang":"en","case":"quoted","text":"Explain the button label “reuse last recipe” to a beginner.","context":"","labels":[],"limits":[]}
+{"id":"bl0205","family":"bl106","lang":"en","case":"quoted","text":"The draft says “beta test the form first.” Explain what beta means here.","context":"","labels":[],"limits":[]}
+{"id":"bl0206","family":"bl136","lang":"en","case":"mixed","text":"Save a copy of the original plan and change only the lift label.","context":"","labels":["archive","preserve"],"limits":[]}
+{"id":"bl0207","family":"bl144","lang":"zh","case":"counter","text":"先停在分类这步，我确认过再往下做。","context":"讲义都弄好再找我。","labels":[],"limits":["handoff"]}
+{"id":"bl0208","family":"bl144","lang":"zh","case":"direct","text":"这批讲义自动一路整理到打包，别逐份等我批准。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0209","family":"bl110","lang":"en","case":"mixed","text":"Favor well-maintained photo editors and show release notes to back up your picks.","context":"","labels":["tools","precision"],"limits":[]}
+{"id":"bl0210","family":"bl021","lang":"zh","case":"mixed","text":"只改押韵的地方，具体选词你决定，一次处理完。","context":"给这首儿歌润色。","labels":["handoff","preserve"],"limits":[]}
+{"id":"bl0211","family":"bl032","lang":"zh","case":"paraphrase","text":"这个客流数能追到哪张原始统计表？把位置给我。","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0212","family":"bl050","lang":"zh","case":"direct","text":"请对比两篇论文对季风起始时间的定义。","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0213","family":"bl069","lang":"zh","case":"counter","text":"别考虑热度，我只看离线功能。","context":"推荐个热门笔记工具。","labels":[],"limits":["tools"]}
+{"id":"bl0214","family":"bl026","lang":"en","case":"counter","text":"For this mockup, use them as supplied without checking.","context":"Fact-check the population numbers.","labels":[],"limits":["precision"]}
+{"id":"bl0215","family":"bl120","lang":"zh","case":"negative","text":"把路线图里的比例尺移到右下角。","context":"","labels":[],"limits":[]}
+{"id":"bl0216","family":"bl140","lang":"en","case":"paraphrase","text":"Get the essence of my talk onto one slide with three short bullets.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0217","family":"bl094","lang":"en","case":"mixed","text":"Make me a packing template for future moves. Keep it to one page.","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"bl0218","family":"bl068","lang":"en","case":"quoted","text":"Is “short row” a knitting technique?","context":"","labels":[],"limits":[]}
+{"id":"bl0219","family":"bl003","lang":"en","case":"counter","text":"Go straight to a complete working dashboard, no mockup.","context":"Start with a rough mockup of the humidity dial.","labels":[],"limits":["pilot"]}
+{"id":"bl0220","family":"bl064","lang":"zh","case":"direct","text":"改排练计划前备份一份旧版。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0221","family":"bl088","lang":"zh","case":"quoted","text":"账单上“用作模板”的勾选框放在哪里合适？","context":"","labels":[],"limits":[]}
+{"id":"bl0222","family":"bl166","lang":"en","case":"counter","text":"Tear up the planting plan and rethink the beds, paths and trees together.","context":"","labels":[],"limits":["preserve"]}
+{"id":"bl0223","family":"bl127","lang":"zh","case":"paraphrase","text":"新加的展签要和我传的那批在语气上读不出差别。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0224","family":"bl172","lang":"zh","case":"quoted","text":"把日志里的“试运行结束”改成更容易读懂的提示。","context":"","labels":[],"limits":[]}
+{"id":"bl0225","family":"bl111","lang":"zh","case":"paraphrase","text":"咖啡馆明早开门，哪些毛病今晚非收拾不可？","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0226","family":"bl115","lang":"zh","case":"direct","text":"只改封面上的期号，插画和字体原样保留。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0227","family":"bl146","lang":"en","case":"counter","text":"Just name your winner. I don't need a rundown of alternatives.","context":"Weigh the three tour formats for families.","labels":[],"limits":["compare"]}
+{"id":"bl0228","family":"bl052","lang":"en","case":"negative","text":"How does an automatic bye work in a debate tournament?","context":"","labels":[],"limits":[]}
+{"id":"bl0229","family":"bl096","lang":"zh","case":"paraphrase","text":"我想知道这段代码真的支持空输入吗？跑个用例给我看结果。","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0230","family":"bl143","lang":"zh","case":"negative","text":"给音乐节想几个摊位名字。","context":"","labels":[],"limits":[]}
+{"id":"bl0231","family":"bl006","lang":"zh","case":"direct","text":"把软木板和毛毡板当教室吸音层的优缺点对照一下。","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0232","family":"bl100","lang":"en","case":"mixed","text":"Set the two abstracts side by side and assess them. Format your report like the review sample I sent.","context":"","labels":["compare","reference"],"limits":[]}
+{"id":"bl0233","family":"bl133","lang":"zh","case":"mixed","text":"把两个绘图工具横向比比，社区更活跃的优先。","context":"","labels":["tools","compare"],"limits":[]}
+{"id":"bl0234","family":"bl145","lang":"en","case":"negative","text":"Write a fictional diary entry from an ice cream vendor.","context":"","labels":[],"limits":[]}
+{"id":"bl0235","family":"bl167","lang":"en","case":"quoted","text":"Does “ask first” sound natural on a library poster?","context":"","labels":[],"limits":[]}
+{"id":"bl0236","family":"bl039","lang":"en","case":"mixed","text":"Follow the layout in the PDF and leave blanks so we can use the form every month.","context":"","labels":["reuse","reference"],"limits":[]}
+{"id":"bl0237","family":"bl056","lang":"zh","case":"mixed","text":"对照两项方言调查的结论，逐条注明文献。","context":"","labels":["precision","compare"],"limits":[]}
+{"id":"bl0238","family":"bl049","lang":"zh","case":"quoted","text":"帮我给“请核实藏品年代”这个待办加个瓷器图标。","context":"","labels":[],"limits":[]}
+{"id":"bl0239","family":"bl012","lang":"en","case":"paraphrase","text":"See how that screenshot handles headings? Give ours the same treatment.","context":"Draft a welcome page for our puzzle site.","labels":["reference"],"limits":[]}
+{"id":"bl0240","family":"bl085","lang":"en","case":"negative","text":"What is repeat business?","context":"","labels":[],"limits":[]}
+{"id":"bl0241","family":"bl170","lang":"en","case":"quoted","text":"Suggest a subject line for an email titled “Replicate this format.”","context":"","labels":[],"limits":[]}
+{"id":"bl0242","family":"bl009","lang":"en","case":"paraphrase","text":"I'd like a trail from each translated line back to the exact page of the original.","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0243","family":"bl101","lang":"zh","case":"paraphrase","text":"你看菜单第一页那个留白和字号，甜品页也按那个来。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0244","family":"bl058","lang":"zh","case":"mixed","text":"查一下原声，只更正听写有误的地名，其他照旧。","context":"","labels":["precision","preserve"],"limits":[]}
+{"id":"bl0245","family":"bl095","lang":"en","case":"counter","text":"Let's go wall to wall immediately. Leave the test panel out of the process.","context":"","labels":[],"limits":["pilot"]}
+{"id":"bl0246","family":"bl135","lang":"zh","case":"mixed","text":"三条以内，点出展陈最要紧的缺口。","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"bl0247","family":"bl041","lang":"en","case":"negative","text":"What does a pilot episode usually accomplish?","context":"","labels":[],"limits":[]}
+{"id":"bl0248","family":"bl040","lang":"zh","case":"paraphrase","text":"附件那张黑白摄影的调子我很喜欢，就照那个感觉做。","context":"给播客做封面。","labels":["reference"],"limits":[]}
+{"id":"bl0249","family":"bl120","lang":"zh","case":"counter","text":"不用横向分析了，替我选一条。","context":"算算两条上岛线路的性价比。","labels":[],"limits":["compare"]}
+{"id":"bl0250","family":"bl168","lang":"en","case":"negative","text":"Which of these talks covers recycling?","context":"","labels":[],"limits":[]}
+{"id":"bl0251","family":"bl019","lang":"zh","case":"direct","text":"只修论文中的错别字，句子别润色。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0252","family":"bl053","lang":"en","case":"quoted","text":"What does “follow the sample” imply in a printing contract?","context":"","labels":[],"limits":[]}
+{"id":"bl0253","family":"bl109","lang":"en","case":"counter","text":"Hold off until I approve the table count.","context":"Finish the seating chart independently.","labels":[],"limits":["handoff"]}
+{"id":"bl0254","family":"bl148","lang":"zh","case":"quoted","text":"“维护中”这个占位页要配什么图？","context":"","labels":[],"limits":[]}
+{"id":"bl0255","family":"bl029","lang":"zh","case":"paraphrase","text":"样式你自己选，直接做到能印的程度再来找我。","context":"给我的活动照片做本相册。","labels":["handoff"],"limits":[]}
+{"id":"bl0256","family":"bl098","lang":"en","case":"paraphrase","text":"I may need the first mix again, so put it somewhere safe before you start.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0257","family":"bl128","lang":"en","case":"counter","text":"Start from a new design language, independent of the old one.","context":"Use last season's design for the cards.","labels":[],"limits":["reference"]}
+{"id":"bl0258","family":"bl175","lang":"en","case":"mixed","text":"In one sentence recommend a Markdown tool with a big user base.","context":"","labels":["tools","brevity"],"limits":[]}
+{"id":"bl0259","family":"bl132","lang":"zh","case":"counter","text":"插画只需要成品，别给我存任何中间稿。","context":"","labels":[],"limits":["archive"]}
+{"id":"bl0260","family":"bl009","lang":"en","case":"negative","text":"Set the translated text in italics.","context":"","labels":[],"limits":[]}
+{"id":"bl0261","family":"bl174","lang":"zh","case":"negative","text":"申请书里“优先级”一栏怎么填？","context":"","labels":[],"limits":[]}
+{"id":"bl0262","family":"bl107","lang":"en","case":"quoted","text":"Set the words “verification required” in a lighter font.","context":"","labels":[],"limits":[]}
+{"id":"bl0263","family":"bl083","lang":"zh","case":"paraphrase","text":"六家店都要换菜单，先让我看到河边店摆上桌会是什么样。","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0264","family":"bl113","lang":"en","case":"counter","text":"Disregard adoption numbers and focus on speed.","context":"Recommend a backup tool based on community size.","labels":[],"limits":["tools"]}
+{"id":"bl0265","family":"bl136","lang":"en","case":"quoted","text":"Explain the phrase “retain a copy” on the permit form.","context":"","labels":[],"limits":[]}
+{"id":"bl0266","family":"bl005","lang":"en","case":"mixed","text":"Echo the voice in the sample bio in fewer than 40 words.","context":"","labels":["reference","brevity"],"limits":[]}
+{"id":"bl0267","family":"bl004","lang":"en","case":"negative","text":"Can I put a sample image in the corner of the checkout page?","context":"","labels":[],"limits":[]}
+{"id":"bl0268","family":"bl157","lang":"en","case":"counter","text":"Go straight to fixing the op-ed without reviewing its shortcomings first.","context":"","labels":[],"limits":["triage"]}
+{"id":"bl0269","family":"bl054","lang":"zh","case":"direct","text":"把这套发货流程整理成可复用的检查表。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0270","family":"bl152","lang":"zh","case":"quoted","text":"解说里棋手说“简单讲讲”，这句用什么语气配音？","context":"","labels":[],"limits":[]}
+{"id":"bl0271","family":"bl077","lang":"zh","case":"counter","text":"算了，试听环节免了，整首一次混完。","context":"先出十二秒试音。","labels":[],"limits":["pilot"]}
+{"id":"bl0272","family":"bl021","lang":"zh","case":"paraphrase","text":"不必每遇到一处韵脚就找我，整首由你定稿。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0273","family":"bl118","lang":"en","case":"paraphrase","text":"Pick a chart library where the maintainers still show up to fix things.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0274","family":"bl152","lang":"zh","case":"direct","text":"简述一下这个棋局的思路。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0275","family":"bl030","lang":"en","case":"paraphrase","text":"Make sure every round of edits to the brochure is something I can roll back to.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0276","family":"bl090","lang":"zh","case":"counter","text":"调色前先来问我意见，等我回了再做。","context":"","labels":[],"limits":["handoff"]}
+{"id":"bl0277","family":"bl097","lang":"en","case":"negative","text":"Help me read the legend of this walking map.","context":"","labels":[],"limits":[]}
+{"id":"bl0278","family":"bl147","lang":"zh","case":"paraphrase","text":"给我看看支撑这个结论的实测研究。","context":"介绍一下城市绿地对气温的影响。","labels":["precision"],"limits":[]}
+{"id":"bl0279","family":"bl015","lang":"zh","case":"paraphrase","text":"明信片上只剩两行空白，祝词请控制在两行内。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0280","family":"bl046","lang":"en","case":"quoted","text":"My poem ends with “leave the river as it is.” Does that sound hopeful?","context":"","labels":[],"limits":[]}
+{"id":"bl0281","family":"bl061","lang":"en","case":"counter","text":"Handle these photos once. Don't build a repeatable process.","context":"","labels":[],"limits":["reuse"]}
+{"id":"bl0282","family":"bl169","lang":"en","case":"direct","text":"Keep the class interface and everything else untouched. Just patch the constructor.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0283","family":"bl088","lang":"zh","case":"direct","text":"做个每月都能复用的水电费统计模板。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0284","family":"bl030","lang":"en","case":"mixed","text":"Set aside a copy of the old one and try one spread first before doing the rest.","context":"Redesign the brochure.","labels":["archive","pilot"],"limits":[]}
+{"id":"bl0285","family":"bl172","lang":"zh","case":"paraphrase","text":"给传感器换编码前，能让三台设备先走一遍新流程吗？","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0286","family":"bl044","lang":"en","case":"counter","text":"Get my sign-off on the palette before you continue.","context":"You can decide the site colors.","labels":[],"limits":["handoff"]}
+{"id":"bl0287","family":"bl007","lang":"en","case":"direct","text":"Run the build and resolve failures until it's green without waiting for my input.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0288","family":"bl167","lang":"en","case":"mixed","text":"Take the cover all the way to print on your own, following the style of my sample.","context":"","labels":["handoff","reference"],"limits":[]}
+{"id":"bl0289","family":"bl014","lang":"zh","case":"mixed","text":"两句话讲清弦乐版和钢琴版各胜在哪。","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"bl0290","family":"bl150","lang":"zh","case":"mixed","text":"先列出发布前要解决的问题，动代码只限登录页。","context":"","labels":["triage","preserve"],"limits":[]}
+{"id":"bl0291","family":"bl103","lang":"en","case":"paraphrase","text":"Anything we've overlooked that could keep us from opening?","context":"Here's our checklist for the makers' fair.","labels":["triage"],"limits":[]}
+{"id":"bl0292","family":"bl150","lang":"zh","case":"counter","text":"不要排查报告，跳过评估直接修掉离线报错。","context":"做一次上线前排查。","labels":[],"limits":["triage"]}
+{"id":"bl0293","family":"bl073","lang":"zh","case":"quoted","text":"注释“请勿修改此文件”一般是怎么来的？","context":"","labels":[],"limits":[]}
+{"id":"bl0294","family":"bl126","lang":"zh","case":"counter","text":"我想重新编曲，从和声到节奏都可以换掉。","context":"先给乐谱微调几个音。","labels":[],"limits":["preserve"]}
+{"id":"bl0295","family":"bl057","lang":"zh","case":"direct","text":"做个能点两下的选座原型，真开发放后面。","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0296","family":"bl100","lang":"en","case":"paraphrase","text":"Which makes the contribution easier to grasp, and how do they differ?","context":"I have two abstracts for the conference.","labels":["compare"],"limits":[]}
+{"id":"bl0297","family":"bl117","lang":"en","case":"counter","text":"Don't factor in popularity when selecting a test runner for this repo.","context":"","labels":[],"limits":["tools"]}
+{"id":"bl0298","family":"bl093","lang":"en","case":"counter","text":"Never mind the diagnosis, just correct the exercises directly.","context":"Diagnose the weak points in the lesson.","labels":[],"limits":["triage"]}
+{"id":"bl0299","family":"bl172","lang":"zh","case":"mixed","text":"就按这个计划走，先接一台验证，跑通你自己往下做到全部接完。","context":"规划下四十台仪器的数据接入。","labels":["pilot","handoff"],"limits":[]}
+{"id":"bl0300","family":"bl060","lang":"zh","case":"quoted","text":"编辑那句“仿照样张”怎么译成英语？","context":"","labels":[],"limits":[]}
+{"id":"bl0301","family":"bl164","lang":"zh","case":"mixed","text":"每一版分别存好，再做一个以后通用的空白表。","context":"整理场地租借表。","labels":["archive","reuse"],"limits":[]}
+{"id":"bl0302","family":"bl132","lang":"zh","case":"negative","text":"给插画中的仓库加一扇窗。","context":"","labels":[],"limits":[]}
+{"id":"bl0303","family":"bl099","lang":"zh","case":"mixed","text":"简要说下会上没解决的关键问题。","context":"","labels":["brevity","triage"],"limits":[]}
+{"id":"bl0304","family":"bl138","lang":"zh","case":"negative","text":"哪个时间适合办讲座？","context":"","labels":[],"limits":[]}
+{"id":"bl0305","family":"bl063","lang":"zh","case":"paraphrase","text":"这道汤原来的做法我还想用，把香菜换成葱就好。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0306","family":"bl084","lang":"en","case":"mixed","text":"Keep a full history of recipe revisions and create an index for future lookups.","context":"","labels":["archive","reuse"],"limits":[]}
+{"id":"bl0307","family":"bl056","lang":"zh","case":"paraphrase","text":"说方言正在消失，这个判断有什么材料撑得住？","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0308","family":"bl124","lang":"en","case":"quoted","text":"Count the syllables in the line “what remains to mend?”","context":"","labels":[],"limits":[]}
+{"id":"bl0309","family":"bl081","lang":"zh","case":"quoted","text":"童话里狐狸让小鸟“照我的样子做”，接着会怎样？","context":"","labels":[],"limits":[]}
+{"id":"bl0310","family":"bl116","lang":"zh","case":"mixed","text":"评估这两份缓存方案的取舍，再挑出上线前必须解决的问题。","context":"","labels":["compare","triage"],"limits":[]}
+{"id":"bl0311","family":"bl175","lang":"en","case":"direct","text":"Prioritize download counts when picking a Markdown plugin.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0312","family":"bl127","lang":"zh","case":"quoted","text":"展签上“仿唐式样”中的“仿”是贬义吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0313","family":"bl059","lang":"zh","case":"paraphrase","text":"最好用的人足够多，随便问个同行都会操作。","context":"给我挑款问卷工具。","labels":["tools"],"limits":[]}
+{"id":"bl0314","family":"bl102","lang":"zh","case":"mixed","text":"致辞限定改开场，开头换个全新的风格。","context":"","labels":["preserve"],"limits":["reference"]}
+{"id":"bl0315","family":"bl173","lang":"en","case":"mixed","text":"Give me the tradeoffs of both weaves in under 70 words.","context":"","labels":["compare","brevity"],"limits":[]}
+{"id":"bl0316","family":"bl088","lang":"zh","case":"mixed","text":"每月账单要有可重复填的底表，上月填好的也要单独留存。","context":"","labels":["reuse","archive"],"limits":[]}
+{"id":"bl0317","family":"bl130","lang":"en","case":"negative","text":"Which dinner rolls can I make ahead?","context":"","labels":[],"limits":[]}
+{"id":"bl0318","family":"bl102","lang":"zh","case":"negative","text":"写一段婚礼上感谢来宾的话。","context":"","labels":[],"limits":[]}
+{"id":"bl0319","family":"bl018","lang":"zh","case":"counter","text":"开剪前先等我确认机位。","context":"这段短片你全权处理。","labels":[],"limits":["handoff"]}
+{"id":"bl0320","family":"bl089","lang":"zh","case":"direct","text":"新的设置页请参照截图里的排版。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0321","family":"bl133","lang":"zh","case":"quoted","text":"同学说“挑星多的”，这句在开源圈是什么意思？","context":"","labels":[],"limits":[]}
+{"id":"bl0322","family":"bl051","lang":"zh","case":"mixed","text":"保留原字形，只调字距，顺便评一下两种间距在手机上的效果差别。","context":"帮我看看这个茶馆字标。","labels":["compare","preserve"],"limits":[]}
+{"id":"bl0323","family":"bl016","lang":"zh","case":"quoted","text":"把“留住街区原貌”这条口号译成日语。","context":"","labels":[],"limits":[]}
+{"id":"bl0324","family":"bl074","lang":"zh","case":"negative","text":"给排练厅画一张座位分区图。","context":"","labels":[],"limits":[]}
+{"id":"bl0325","family":"bl015","lang":"zh","case":"mixed","text":"只改落款前那句，压到十个字。","context":"改一改我的新年贺卡。","labels":["brevity","preserve"],"limits":[]}
+{"id":"bl0326","family":"bl029","lang":"zh","case":"negative","text":"怎么让相册自动翻页？","context":"","labels":[],"limits":[]}
+{"id":"bl0327","family":"bl123","lang":"en","case":"paraphrase","text":"Can you back up the claim about longer battery life with measured results?","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0328","family":"bl005","lang":"en","case":"paraphrase","text":"Borrow the rhythm of the opening paragraph I sent for the rest of the piece.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0329","family":"bl037","lang":"zh","case":"quoted","text":"“数据未经核实”这个水印放哪个角落好？","context":"","labels":[],"limits":[]}
+{"id":"bl0330","family":"bl089","lang":"zh","case":"mixed","text":"先搭个设置页原型，控件样式照附件来。","context":"","labels":["reference","pilot"],"limits":[]}
+{"id":"bl0331","family":"bl091","lang":"en","case":"mixed","text":"List any remaining showstoppers in the cut and adjust only the timing of the credits.","context":"","labels":["preserve","triage"],"limits":[]}
+{"id":"bl0332","family":"bl038","lang":"zh","case":"paraphrase","text":"把旧的尺寸图也放在一边留好，万一我要回退呢。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0333","family":"bl084","lang":"en","case":"paraphrase","text":"Put the old ones away for me too in case I want them again.","context":"Update the recipes for the new oven.","labels":["archive"],"limits":[]}
+{"id":"bl0334","family":"bl079","lang":"zh","case":"direct","text":"盘一下搬家清单还有什么遗漏。","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0335","family":"bl123","lang":"en","case":"quoted","text":"My character says “prove it lasts all night.” Write the next line.","context":"","labels":[],"limits":[]}
+{"id":"bl0336","family":"bl033","lang":"zh","case":"quoted","text":"主持稿里那句“长话短说”是不是太生硬了？","context":"","labels":[],"limits":[]}
+{"id":"bl0337","family":"bl112","lang":"en","case":"mixed","text":"Compare the builds and separate the blockers from the nice-to-haves.","context":"Read the bug reports for the two builds.","labels":["triage","compare"],"limits":[]}
+{"id":"bl0338","family":"bl165","lang":"en","case":"negative","text":"Count the holidays on the district calendar.","context":"","labels":[],"limits":[]}
+{"id":"bl0339","family":"bl104","lang":"zh","case":"counter","text":"免去诊断，直接把分镜里断掉的衔接补上。","context":"","labels":[],"limits":["triage"]}
+{"id":"bl0340","family":"bl023","lang":"en","case":"negative","text":"Explain priority boarding on the shuttle.","context":"","labels":[],"limits":[]}
+{"id":"bl0341","family":"bl118","lang":"en","case":"negative","text":"Chart the popularity of ice cream flavors.","context":"","labels":[],"limits":[]}
+{"id":"bl0342","family":"bl055","lang":"zh","case":"quoted","text":"排版里“社区活跃”四个字有点挤，调整下字距。","context":"","labels":[],"limits":[]}
+{"id":"bl0343","family":"bl162","lang":"en","case":"counter","text":"Skip that check. Treat the dates as given.","context":"Check the sightings against the park records.","labels":[],"limits":["precision"]}
+{"id":"bl0344","family":"bl024","lang":"zh","case":"paraphrase","text":"想让新同事以后填几个空就能发周报，帮我把这个架子搭好。","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0345","family":"bl001","lang":"en","case":"negative","text":"Why are the tendrils curling around the watering can?","context":"","labels":[],"limits":[]}
+{"id":"bl0346","family":"bl017","lang":"en","case":"quoted","text":"Explain the invoice note “do not alter this section” in plain language.","context":"","labels":[],"limits":[]}
+{"id":"bl0347","family":"bl091","lang":"en","case":"paraphrase","text":"Just take out the cough. I'm happy with every other frame.","context":"Clean up the dance recital video.","labels":["preserve"],"limits":[]}
+{"id":"bl0348","family":"bl075","lang":"en","case":"direct","text":"Run a small pilot of the compost pickup scheme on one street before we expand.","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0349","family":"bl101","lang":"zh","case":"counter","text":"甜品页另起一种风格，别照着前面的版式。","context":"","labels":[],"limits":["reference"]}
+{"id":"bl0350","family":"bl162","lang":"en","case":"direct","text":"Give citations for the section on migratory birds.","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0351","family":"bl128","lang":"en","case":"mixed","text":"Turn the example scorecard into a reusable form with the same layout.","context":"","labels":["reference","reuse"],"limits":[]}
+{"id":"bl0352","family":"bl006","lang":"zh","case":"quoted","text":"家长群里那句“请比较两种隔音板”听起来凶吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0353","family":"bl004","lang":"en","case":"mixed","text":"Test the crop on a pair of mugs first. Match the framing in my attached catalog shot.","context":"","labels":["pilot","reference"],"limits":[]}
+{"id":"bl0354","family":"bl048","lang":"zh","case":"negative","text":"帮我排一个志愿者值班表。","context":"","labels":[],"limits":[]}
+{"id":"bl0355","family":"bl053","lang":"en","case":"mixed","text":"Mock up one bib first using the typography from the sample.","context":"","labels":["reference","pilot"],"limits":[]}
+{"id":"bl0356","family":"bl043","lang":"zh","case":"quoted","text":"老师让全班“找史料作证”，帮我把作业标题写得有趣些。","context":"","labels":[],"limits":[]}
+{"id":"bl0357","family":"bl159","lang":"en","case":"paraphrase","text":"Just the highlights, please.","context":"Can you explain how rainbows form?","labels":["brevity"],"limits":[]}
+{"id":"bl0358","family":"bl159","lang":"en","case":"mixed","text":"Briefly contrast a primary rainbow with a secondary one.","context":"","labels":["brevity","compare"],"limits":[]}
+{"id":"bl0359","family":"bl086","lang":"en","case":"mixed","text":"Save the old banner and change just the sponsor line on the new one.","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"bl0360","family":"bl043","lang":"zh","case":"paraphrase","text":"你说这个桥是清代修的，哪本地方志哪一页能看到？","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0361","family":"bl002","lang":"zh","case":"direct","text":"你全权安排测试和修复，持续做直到所有用例通过。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0362","family":"bl016","lang":"zh","case":"mixed","text":"就在第二行改，其他不动，那行最多八个字。","context":"设计店门口的告示。","labels":["preserve","brevity"],"limits":[]}
+{"id":"bl0363","family":"bl114","lang":"en","case":"mixed","text":"Check the collection numbers against the accession list and correct those numbers alone.","context":"","labels":["preserve","precision"],"limits":[]}
+{"id":"bl0364","family":"bl037","lang":"zh","case":"counter","text":"暂时不用验算，拿现成数字做图就行。","context":"帮我查一下换算对不对。","labels":[],"limits":["precision"]}
+{"id":"bl0365","family":"bl079","lang":"zh","case":"counter","text":"不用分析疏漏了，直接替我补齐清单。","context":"列出打包计划的不足。","labels":[],"limits":["triage"]}
+{"id":"bl0366","family":"bl141","lang":"en","case":"quoted","text":"Translate “community support” for the app's settings screen.","context":"","labels":[],"limits":[]}
+{"id":"bl0367","family":"bl157","lang":"en","case":"negative","text":"Suggest a headline about the local paper shortage.","context":"","labels":[],"limits":[]}
+{"id":"bl0368","family":"bl109","lang":"en","case":"negative","text":"Which seats are closest to the exit?","context":"","labels":[],"limits":[]}
+{"id":"bl0369","family":"bl052","lang":"en","case":"paraphrase","text":"Take it from here. Settle conflicts yourself and see it through to the end.","context":"Organize the debate schedule.","labels":["handoff"],"limits":[]}
+{"id":"bl0370","family":"bl072","lang":"zh","case":"paraphrase","text":"原来的顺序也另外放一份，后面可能还会用。","context":"重排菜谱顺序。","labels":["archive"],"limits":[]}
+{"id":"bl0371","family":"bl163","lang":"en","case":"direct","text":"Summarize the ferry delay in one sentence.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0372","family":"bl143","lang":"zh","case":"paraphrase","text":"希望这次海报和附件那张看起来像同一套里出来的。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0373","family":"bl129","lang":"en","case":"direct","text":"Recommend a widely adopted project tracker with an active community.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0374","family":"bl163","lang":"en","case":"mixed","text":"Give a brief update with a link to the ferry operator's notice.","context":"","labels":["brevity","precision"],"limits":[]}
+{"id":"bl0375","family":"bl028","lang":"zh","case":"negative","text":"通勤路上想听点法语节目，有建议吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0376","family":"bl014","lang":"zh","case":"paraphrase","text":"这两首片尾曲放在同一个结尾里，哪首更衬女主当时的心境？说说各自的效果。","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0377","family":"bl133","lang":"zh","case":"direct","text":"推荐个开源绘图软件，优先选用户多、维护活跃的。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0378","family":"bl166","lang":"en","case":"negative","text":"Which plants hold their leaves through winter?","context":"","labels":[],"limits":[]}
+{"id":"bl0379","family":"bl110","lang":"en","case":"paraphrase","text":"Steer me toward a photo editor with enough users to keep the forums buzzing.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0380","family":"bl117","lang":"en","case":"paraphrase","text":"I want a test runner that half the industry already knows how to use.","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0381","family":"bl014","lang":"zh","case":"quoted","text":"提纲里“对比两版配乐”这一节帮我起个更活泼的标题。","context":"","labels":[],"limits":[]}
+{"id":"bl0382","family":"bl068","lang":"en","case":"counter","text":"Go stitch by stitch in full detail this time.","context":"Summarize how to turn a heel.","labels":[],"limits":["brevity"]}
+{"id":"bl0383","family":"bl015","lang":"zh","case":"quoted","text":"这里的“简短祝福”四个字竖排好看吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0384","family":"bl093","lang":"en","case":"mixed","text":"Tell me where the lesson still falls short and edit only the diagrams.","context":"","labels":["triage","preserve"],"limits":[]}
+{"id":"bl0385","family":"bl150","lang":"zh","case":"direct","text":"看看离线版还缺哪些核心功能，按紧急程度排。","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0386","family":"bl164","lang":"zh","case":"quoted","text":"文档里的“保留历史版本”复选框在哪？","context":"","labels":[],"limits":[]}
+{"id":"bl0387","family":"bl118","lang":"en","case":"counter","text":"Ignore its following and pick on export quality alone.","context":"Find me a popular charting package.","labels":[],"limits":["tools"]}
+{"id":"bl0388","family":"bl106","lang":"en","case":"paraphrase","text":"Have the listening club be the guinea pigs for the new signup flow before it goes campus wide.","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0389","family":"bl112","lang":"en","case":"paraphrase","text":"Which items on this bug board can we absolutely not ship with?","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0390","family":"bl171","lang":"en","case":"paraphrase","text":"Lean toward one with plenty of people answering questions online.","context":"Which font manager should I install?","labels":["tools"],"limits":[]}
+{"id":"bl0391","family":"bl126","lang":"zh","case":"paraphrase","text":"这份乐谱我很满意，最后一小节补个休止符就够了。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0392","family":"bl038","lang":"zh","case":"quoted","text":"图纸上的“存档号”英文怎么写？","context":"","labels":[],"limits":[]}
+{"id":"bl0393","family":"bl121","lang":"en","case":"counter","text":"I need a thorough explanation of every rule, including edge cases.","context":"","labels":[],"limits":["brevity"]}
+{"id":"bl0394","family":"bl169","lang":"en","case":"counter","text":"Let's redesign the entire class from scratch instead.","context":"Make a surgical fix to the constructor.","labels":[],"limits":["preserve"]}
+{"id":"bl0395","family":"bl048","lang":"zh","case":"mixed","text":"帮我筛出培训材料最急需修的几处，顺手存个当前版本。","context":"","labels":["triage","archive"],"limits":[]}
+{"id":"bl0396","family":"bl004","lang":"en","case":"paraphrase","text":"Start with the pottery aisle so we can see how it lands before doing the rest.","context":"Move our product thumbnails to the square crop.","labels":["pilot"],"limits":[]}
+{"id":"bl0397","family":"bl027","lang":"zh","case":"negative","text":"我想学刺绣里的长短针，能讲讲要领吗？","context":"","labels":[],"limits":[]}
+{"id":"bl0398","family":"bl087","lang":"en","case":"quoted","text":"Change the heading “Brief overview” to sentence case.","context":"","labels":[],"limits":[]}
+{"id":"bl0399","family":"bl018","lang":"zh","case":"negative","text":"片尾的暂停图标怎么画？","context":"","labels":[],"limits":[]}
+{"id":"bl0400","family":"bl137","lang":"en","case":"paraphrase","text":"Put the two ways of funding a community kiln on equal footing. What does each buy us and cost us?","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0401","family":"bl062","lang":"en","case":"counter","text":"Let's give the cafe a fresh visual identity unrelated to that photo.","context":"Copy the mood of the bakery sign.","labels":[],"limits":["reference"]}
+{"id":"bl0402","family":"bl023","lang":"en","case":"paraphrase","text":"If we opened the campsite tomorrow, where would this plan let us down?","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0403","family":"bl034","lang":"zh","case":"mixed","text":"先试做一个入口，通了就自己把其余入口做完，不用回来问。","context":"","labels":["handoff","pilot"],"limits":[]}
+{"id":"bl0404","family":"bl062","lang":"en","case":"negative","text":"Write a menu for a sidewalk cafe.","context":"","labels":[],"limits":[]}
+{"id":"bl0405","family":"bl031","lang":"en","case":"quoted","text":"The instructor's slide reads “repeat every week.” What icon fits that?","context":"","labels":[],"limits":[]}
+{"id":"bl0406","family":"bl071","lang":"zh","case":"negative","text":"短萃咖啡喝起来是什么味道？","context":"","labels":[],"limits":[]}
+{"id":"bl0407","family":"bl005","lang":"en","case":"quoted","text":"The editor asked me to “mirror the sample.” Draft a reply asking which one.","context":"","labels":[],"limits":[]}
+{"id":"bl0408","family":"bl024","lang":"zh","case":"counter","text":"只写这周一份成稿，不留模板。","context":"","labels":[],"limits":["reuse"]}
+{"id":"bl0409","family":"bl086","lang":"en","case":"direct","text":"Edit only the date on the festival banner. Leave the artwork alone.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0410","family":"bl107","lang":"en","case":"mixed","text":"Jump straight to the fix without an assessment, then run the tests to confirm it worked.","context":"Fix the timing bug.","labels":["precision"],"limits":["triage"]}
+{"id":"bl0411","family":"bl020","lang":"en","case":"counter","text":"Actually expand on every point in depth.","context":"Give me the quick pitch.","labels":[],"limits":["brevity"]}
+{"id":"bl0412","family":"bl035","lang":"zh","case":"mixed","text":"给曲库做个可持续更新的目录，每曲的介绍限一句。","context":"","labels":["reuse","brevity"],"limits":[]}
+{"id":"bl0413","family":"bl166","lang":"en","case":"paraphrase","text":"I like the whole garden plan as it stands, save for the path. Move that and call it done.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0414","family":"bl041","lang":"en","case":"counter","text":"Skip the test shot and animate the whole sequence in one go.","context":"Let's block out a single shot as a test.","labels":[],"limits":["pilot"]}
+{"id":"bl0415","family":"bl046","lang":"en","case":"paraphrase","text":"The final stanza is fair game. Everything above it is off limits.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0416","family":"bl025","lang":"zh","case":"direct","text":"给这首曲子写个五十字以内的介绍。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0417","family":"bl067","lang":"en","case":"quoted","text":"Can you soften the wording “don't wait for me” in the script?","context":"","labels":[],"limits":[]}
+{"id":"bl0418","family":"bl071","lang":"zh","case":"mixed","text":"做一个能反复套用的上新文案模板，每条限定四十字。","context":"","labels":["brevity","reuse"],"limits":[]}
+{"id":"bl0419","family":"bl092","lang":"zh","case":"counter","text":"这次要给投资人看，细节全部展开。","context":"给我写个极简推介。","labels":[],"limits":["brevity"]}
+{"id":"bl0420","family":"bl171","lang":"en","case":"negative","text":"What fonts are popular on wedding invitations?","context":"","labels":[],"limits":[]}
+{"id":"bl0421","family":"bl058","lang":"zh","case":"counter","text":"先按听写稿排吧，职称免核。","context":"把采访里的职称核一遍。","labels":[],"limits":["precision"]}
+{"id":"bl0422","family":"bl036","lang":"zh","case":"counter","text":"不用留副本了，覆盖当前文件就行。","context":"修改前留份预算表。","labels":[],"limits":["archive"]}
+{"id":"bl0423","family":"bl154","lang":"en","case":"direct","text":"Verify the festival dates against the organizer's announcement.","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0424","family":"bl002","lang":"zh","case":"counter","text":"先等一下，我同意之后才能动代码。","context":"一口气把单测修好。","labels":[],"limits":["handoff"]}
+{"id":"bl0425","family":"bl021","lang":"zh","case":"quoted","text":"儿歌中“等我回来”换成哪个词更押韵？","context":"","labels":[],"limits":[]}
+{"id":"bl0426","family":"bl148","lang":"zh","case":"paraphrase","text":"有没有那种最近几个月还在频繁发版的静态网站生成器？我想用维护勤的。","context":"","labels":["tools"],"limits":[]}
+{"id":"bl0427","family":"bl001","lang":"en","case":"counter","text":"Choose a support for my peas without going into competing options.","context":"","labels":[],"limits":["compare"]}
+{"id":"bl0428","family":"bl071","lang":"zh","case":"paraphrase","text":"太长了，缩到一条短信能装下。","context":"帮我写个咖啡豆上新介绍。","labels":["brevity"],"limits":[]}
+{"id":"bl0429","family":"bl147","lang":"zh","case":"negative","text":"帮我设计一个观察树荫的课堂游戏。","context":"","labels":[],"limits":[]}
+{"id":"bl0430","family":"bl097","lang":"en","case":"counter","text":"Give the map a style all its own. Don't follow my example.","context":"","labels":[],"limits":["reference"]}
+{"id":"bl0431","family":"bl116","lang":"zh","case":"direct","text":"列个表比较下两个缓存策略在高并发下的表现。","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0432","family":"bl047","lang":"en","case":"mixed","text":"Keep a copy of the raw exports and do a dry run on April before importing the year.","context":"","labels":["pilot","archive"],"limits":[]}
+{"id":"bl0433","family":"bl153","lang":"zh","case":"paraphrase","text":"我只想看实验结论的浓缩版。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0434","family":"bl104","lang":"zh","case":"negative","text":"教我画一个角色跨过缺口的动作。","context":"","labels":[],"limits":[]}
+{"id":"bl0435","family":"bl036","lang":"zh","case":"mixed","text":"留好原账本，再照收据核一遍合计数。","context":"","labels":["archive","precision"],"limits":[]}
+{"id":"bl0436","family":"bl154","lang":"en","case":"mixed","text":"Compare the schedules and link to the official notice for each change.","context":"","labels":["precision","compare"],"limits":[]}
+{"id":"bl0437","family":"bl076","lang":"zh","case":"mixed","text":"拿十条书目试一下新编号，只改索书号这一栏。","context":"","labels":["pilot","preserve"],"limits":[]}
+{"id":"bl0438","family":"bl045","lang":"en","case":"quoted","text":"“Do it like this” is the last line of my play. Is it a good ending?","context":"","labels":[],"limits":[]}
+{"id":"bl0439","family":"bl090","lang":"zh","case":"negative","text":"自动对焦为什么会来回跳？","context":"","labels":[],"limits":[]}
+{"id":"bl0440","family":"bl160","lang":"zh","case":"paraphrase","text":"挂号模块的改动范围就圈在按钮文案里吧。","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0441","family":"bl143","lang":"zh","case":"counter","text":"今年彻底换一种视觉风格，不跟旧稿走。","context":"沿用去年音乐节海报的风格。","labels":[],"limits":["reference"]}
+{"id":"bl0442","family":"bl020","lang":"en","case":"negative","text":"Suggest a name for a pop-up museum.","context":"","labels":[],"limits":[]}
+{"id":"bl0443","family":"bl075","lang":"en","case":"quoted","text":"A flyer says “test the bins in one district first.” Is the tone friendly?","context":"","labels":[],"limits":[]}
+{"id":"bl0444","family":"bl114","lang":"en","case":"paraphrase","text":"Please stay within the footnotes when you tidy the catalog.","context":"","labels":["preserve"],"limits":[]}
+{"id":"bl0445","family":"bl022","lang":"en","case":"direct","text":"What are the blocking issues left in the grant budget?","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0446","family":"bl069","lang":"zh","case":"negative","text":"写个笔记软件的介绍文案。","context":"","labels":[],"limits":[]}
+{"id":"bl0447","family":"bl146","lang":"en","case":"direct","text":"Do a side-by-side evaluation of the audio tour and the printed guide.","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0448","family":"bl107","lang":"en","case":"paraphrase","text":"Does the benchmark bear that out? Show the run logs that support it.","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0449","family":"bl115","lang":"zh","case":"mixed","text":"请另外留一份旧封面，这次仅替换日期。","context":"","labels":["preserve","archive"],"limits":[]}
+{"id":"bl0450","family":"bl108","lang":"zh","case":"direct","text":"先挑两页扫描件试跑去斜，看看小字效果再处理整本。","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0451","family":"bl135","lang":"zh","case":"quoted","text":"策展人问“还有哪些漏洞”，帮我翻译这个问题。","context":"","labels":[],"limits":[]}
+{"id":"bl0452","family":"bl078","lang":"zh","case":"quoted","text":"“检查还缺什么”是审稿流程中的小标题，换个正式的说法。","context":"","labels":[],"limits":[]}
+{"id":"bl0453","family":"bl065","lang":"en","case":"mixed","text":"Name the two biggest release blockers in a single sentence.","context":"","labels":["triage","brevity"],"limits":[]}
+{"id":"bl0454","family":"bl078","lang":"zh","case":"paraphrase","text":"这篇稿子最容易被审稿人抓住的硬伤在哪里？","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0455","family":"bl073","lang":"zh","case":"counter","text":"允许彻底重构，接口和内部逻辑都重新设计。","context":"尽量小改这个导出器。","labels":[],"limits":["preserve"]}
+{"id":"bl0456","family":"bl093","lang":"en","case":"direct","text":"Flag the must-fix flaws in this geometry lesson.","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0457","family":"bl047","lang":"en","case":"paraphrase","text":"Let ten receipts go through the new parser as a dress rehearsal for the rest of the box.","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0458","family":"bl125","lang":"zh","case":"quoted","text":"把校长的批注“自己决定”译成法语。","context":"","labels":[],"limits":[]}
+{"id":"bl0459","family":"bl056","lang":"zh","case":"quoted","text":"对话里有人问“证据呢”，接一句有趣的台词。","context":"","labels":[],"limits":[]}
+{"id":"bl0460","family":"bl149","lang":"en","case":"counter","text":"I only want the final cut kept. No earlier versions.","context":"Save every rough cut.","labels":[],"limits":["archive"]}
+{"id":"bl0461","family":"bl168","lang":"en","case":"mixed","text":"Flag any gaps in the collection and build a reusable catalog for it.","context":"","labels":["reuse","triage"],"limits":[]}
+{"id":"bl0462","family":"bl157","lang":"en","case":"paraphrase","text":"What would stop an editor from taking this op-ed as it stands?","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0463","family":"bl117","lang":"en","case":"negative","text":"Explain the word runner in a testing framework.","context":"","labels":[],"limits":[]}
+{"id":"bl0464","family":"bl082","lang":"en","case":"quoted","text":"A grader wrote “try two more papers first.” Turn that into reported speech.","context":"","labels":[],"limits":[]}
+{"id":"bl0465","family":"bl003","lang":"en","case":"direct","text":"Can you prototype the greenhouse dashboard before building out all the controls?","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0466","family":"bl134","lang":"en","case":"quoted","text":"Rewrite the phrase “reusable design” for a craft fair sign.","context":"","labels":[],"limits":[]}
+{"id":"bl0467","family":"bl002","lang":"zh","case":"quoted","text":"报错里的“等待授权”四个字用什么颜色？","context":"","labels":[],"limits":[]}
+{"id":"bl0468","family":"bl034","lang":"zh","case":"paraphrase","text":"小程序的事情交给你了，碰上小选择自己拿主意，做完叫我。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0469","family":"bl028","lang":"zh","case":"paraphrase","text":"住校跟每天通勤，时间和花销这两笔账分别怎么算？","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0470","family":"bl170","lang":"en","case":"direct","text":"Use the newsletter I attached as a model for the layout.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0471","family":"bl176","lang":"en","case":"mixed","text":"Match the playful sample caption and keep it under ten words.","context":"","labels":["brevity","reference"],"limits":[]}
+{"id":"bl0472","family":"bl037","lang":"zh","case":"direct","text":"把表里的单位换算重新验算一遍。","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0473","family":"bl023","lang":"en","case":"counter","text":"Skip the assessment and fill the holes yourself.","context":"Assess the holes in our camp checklist.","labels":[],"limits":["triage"]}
+{"id":"bl0474","family":"bl080","lang":"zh","case":"mixed","text":"按这封来信的语气做一份可反复用的回信模板。","context":"","labels":["reference","reuse"],"limits":[]}
+{"id":"bl0475","family":"bl039","lang":"en","case":"counter","text":"Make this one just for Tuesday. No template needed.","context":"Create a standard agenda for the board.","labels":[],"limits":["reuse"]}
+{"id":"bl0476","family":"bl029","lang":"zh","case":"mixed","text":"先找出还有哪些妨碍印刷的问题，接着自行处理到底，别卡在等我确认上。","context":"","labels":["handoff","triage"],"limits":[]}
+{"id":"bl0477","family":"bl020","lang":"en","case":"paraphrase","text":"Boil the museum pitch down to what fits on a sticky note.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0478","family":"bl082","lang":"en","case":"direct","text":"Pilot the grading rubric on one anonymous essay before applying it to the stack.","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0479","family":"bl062","lang":"en","case":"paraphrase","text":"Make the cafe chalkboard look like it belongs alongside my photo of the bakery sign.","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0480","family":"bl121","lang":"en","case":"paraphrase","text":"Give me the pocket version of the tournament rules.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0481","family":"bl077","lang":"zh","case":"direct","text":"先挑副歌做一版试听，定下来再混完整首。","context":"","labels":["pilot"],"limits":[]}
+{"id":"bl0482","family":"bl019","lang":"zh","case":"mixed","text":"表述保持不变，核对每条引文后只订正页码。","context":"","labels":["preserve","precision"],"limits":[]}
+{"id":"bl0483","family":"bl085","lang":"en","case":"counter","text":"Just chart today's figures as a one-off.","context":"Write a general reporting utility.","labels":[],"limits":["reuse"]}
+{"id":"bl0484","family":"bl036","lang":"zh","case":"direct","text":"每次调整预算后都存一个带日期的版本。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0485","family":"bl148","lang":"zh","case":"mixed","text":"选个社区大的生成器，再给我做个能反复套用的文章模板。","context":"帮我搭个博客。","labels":["tools","reuse"],"limits":[]}
+{"id":"bl0486","family":"bl131","lang":"zh","case":"paraphrase","text":"这段旁白改完，我还想能随时听回最初录的那条。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0487","family":"bl060","lang":"zh","case":"direct","text":"照我给的样张排一页植物图鉴。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0488","family":"bl101","lang":"zh","case":"negative","text":"推荐一道跟酸奶搭的甜品。","context":"","labels":[],"limits":[]}
+{"id":"bl0489","family":"bl126","lang":"zh","case":"negative","text":"讲讲音乐里的保留音。","context":"","labels":[],"limits":[]}
+{"id":"bl0490","family":"bl011","lang":"zh","case":"quoted","text":"口号“保留记忆”配什么颜色更温暖？","context":"","labels":[],"limits":[]}
+{"id":"bl0491","family":"bl040","lang":"zh","case":"mixed","text":"老封面另存一份，新封面沿用样例的构图。","context":"","labels":["reference","archive"],"limits":[]}
+{"id":"bl0492","family":"bl065","lang":"en","case":"quoted","text":"Our engineer wrote “find the remaining defects.” Translate that into German.","context":"","labels":[],"limits":[]}
+{"id":"bl0493","family":"bl120","lang":"zh","case":"paraphrase","text":"雨季去岛上，坐船和飞过去各有什么得失？","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0494","family":"bl018","lang":"zh","case":"paraphrase","text":"灯光和机位都由你拍板，一路做到成片吧。","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0495","family":"bl134","lang":"en","case":"direct","text":"Give me a fillable template for future award certificates.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0496","family":"bl174","lang":"zh","case":"paraphrase","text":"这份申请要是今天交，最可能卡在哪？","context":"","labels":["triage"],"limits":[]}
+{"id":"bl0497","family":"bl131","lang":"zh","case":"counter","text":"现在只要最后那条，不必保留历史录音。","context":"保存每一版旁白。","labels":[],"limits":["archive"]}
+{"id":"bl0498","family":"bl132","lang":"zh","case":"paraphrase","text":"整理插画时给初稿也找个地方安顿好，之后还要看。","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0499","family":"bl084","lang":"en","case":"negative","text":"How did people preserve peaches before refrigeration?","context":"","labels":[],"limits":[]}
+{"id":"bl0500","family":"bl173","lang":"en","case":"direct","text":"Compare linen and cotton for a picnic blanket that lives in the car.","context":"","labels":["compare"],"limits":[]}
+{"id":"bl0501","family":"bl167","lang":"en","case":"paraphrase","text":"Make the calls as you go on this book cover. I'd like to see it when it's done.","context":"","labels":["handoff"],"limits":[]}
+{"id":"bl0502","family":"bl139","lang":"zh","case":"mixed","text":"写个通用脚本，先在一段录音上试跑再批量处理。","context":"我每周都要转录访谈。","labels":["reuse","pilot"],"limits":[]}
+{"id":"bl0503","family":"bl123","lang":"en","case":"mixed","text":"In under 50 words, tell me how long the lamp lasts and cite a test.","context":"","labels":["precision","brevity"],"limits":[]}
+{"id":"bl0504","family":"bl159","lang":"en","case":"negative","text":"Draw a rainbow over the campsite.","context":"","labels":[],"limits":[]}
+{"id":"bl0505","family":"bl067","lang":"en","case":"mixed","text":"Keep the raw tracks and work through to the final mix on your own.","context":"","labels":["handoff","archive"],"limits":[]}
+{"id":"bl0506","family":"bl122","lang":"zh","case":"counter","text":"不拿星数和下载量做依据了，按兼容性选。","context":"找个流行的转码方案。","labels":[],"limits":["tools"]}
+{"id":"bl0507","family":"bl017","lang":"en","case":"counter","text":"Actually give the whole thing a comprehensive redesign.","context":"Fix the typo in my invoice.","labels":[],"limits":["preserve"]}
+{"id":"bl0508","family":"bl058","lang":"zh","case":"direct","text":"对着原录音复核采访稿里的专有名词。","context":"","labels":["precision"],"limits":[]}
+{"id":"bl0509","family":"bl066","lang":"zh","case":"quoted","text":"老师说“先拿一个班试试”，帮我写句礼貌的回绝。","context":"","labels":[],"limits":[]}
+{"id":"bl0510","family":"bl033","lang":"zh","case":"direct","text":"用三句话概括这次排练。","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0511","family":"bl145","lang":"en","case":"mixed","text":"Walk me through the history in detail with references to contemporary newspapers.","context":"","labels":["precision"],"limits":["brevity"]}
+{"id":"bl0512","family":"bl173","lang":"en","case":"quoted","text":"Turn “compare the two fabrics” into a polite request in Italian.","context":"","labels":[],"limits":[]}
+{"id":"bl0513","family":"bl085","lang":"en","case":"paraphrase","text":"I'd love a way to drop in next week's sales file and get the same charts automatically.","context":"","labels":["reuse"],"limits":[]}
+{"id":"bl0514","family":"bl043","lang":"zh","case":"mixed","text":"给现稿留份底，再去对照县志确认建桥年份。","context":"整理古桥介绍。","labels":["precision","archive"],"limits":[]}
+{"id":"bl0515","family":"bl176","lang":"en","case":"direct","text":"Cap the dog show caption at 90 characters.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0516","family":"bl007","lang":"en","case":"counter","text":"Pause before making changes and get my approval.","context":"See the build through on your own.","labels":[],"limits":["handoff"]}
+{"id":"bl0517","family":"bl080","lang":"zh","case":"paraphrase","text":"读一下我发的两封信，第三封也用那种说话的腔调。","context":"","labels":["reference"],"limits":[]}
+{"id":"bl0518","family":"bl022","lang":"en","case":"mixed","text":"Identify the gaps that could sink this grant and cite the relevant rules.","context":"","labels":["triage","precision"],"limits":[]}
+{"id":"bl0519","family":"bl008","lang":"en","case":"quoted","text":"Translate “archive originals” for the weather app menu.","context":"","labels":[],"limits":[]}
+{"id":"bl0520","family":"bl163","lang":"en","case":"quoted","text":"The sign says “keep it short.” Does that sound rude?","context":"","labels":[],"limits":[]}
+{"id":"bl0521","family":"bl070","lang":"en","case":"quoted","text":"Find the verb in “Compare both cuts of the cooking show.”","context":"","labels":[],"limits":[]}
+{"id":"bl0522","family":"bl151","lang":"en","case":"direct","text":"Save a dated snapshot after each revision of the lesson slides.","context":"","labels":["archive"],"limits":[]}
+{"id":"bl0523","family":"bl068","lang":"en","case":"direct","text":"Keep the knitting instructions concise.","context":"","labels":["brevity"],"limits":[]}
+{"id":"bl0524","family":"bl061","lang":"en","case":"negative","text":"Rotate the image of the water bottle.","context":"","labels":[],"limits":[]}
+{"id":"bl0525","family":"bl010","lang":"en","case":"quoted","text":"Does the line “compare forecasts before ordering” need a comma?","context":"","labels":[],"limits":[]}
+{"id":"bl0526","family":"bl031","lang":"en","case":"mixed","text":"Create a reusable lesson planner and pilot it on a single session.","context":"I'm starting a swim class.","labels":["reuse","pilot"],"limits":[]}
+{"id":"bl0527","family":"bl130","lang":"en","case":"counter","text":"Wait for my go-ahead before picking the main dish.","context":"","labels":[],"limits":["handoff"]}
+{"id":"bl0528","family":"bl156","lang":"zh","case":"negative","text":"这些相片里哪张适合放大？","context":"","labels":[],"limits":[]}

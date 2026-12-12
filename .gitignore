@@ -20,6 +20,17 @@
 !benchmark/README.md
 !benchmark/RESULTS.md
 !benchmark/results.json
+!benchmark/v4/
+!benchmark/v4/*.py
+!benchmark/v4/train.jsonl
+!benchmark/v4/validation.jsonl
+!benchmark/v4/blind.jsonl
+!benchmark/v4/challenge.jsonl
+!benchmark/v4/splits.json
+!benchmark/v4/results.json
+!benchmark/v4/README.md
+!benchmark/v4/predictions/
+!benchmark/v4/predictions/*.json
 !.github/
 !.github/workflows/
 !.github/workflows/evaluation.yml

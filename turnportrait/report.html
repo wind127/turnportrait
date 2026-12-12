@@ -159,15 +159,18 @@ function chart(root,c,mini){
 function quote(parent,r){
   const line=add(parent,"div",undefined,"quote");
   add(line,"small",fmt(r.time)+"　"+r.source+"　#"+r.ref);
+  if(r.method)add(line,"small",({rule:"直接匹配",vector:"整句语义推断 · 请复核",context:"联系同一会话的上一条请求"})[r.method]);
+  if(r.previous)add(line,"small","上文 #"+r.previous.ref+"　"+r.previous.quote);
   if(r.review){
     const label={unclear:"依据不足",unrelated:"可能无关",supports:"支持该建议"};
     const flag=add(line,"small","本机模型意见　"+label[r.review]);
     if(r.review!=="supports")flag.style.color="var(--warm)";
   }
   const q=add(line,"blockquote");
-  q.append((r.start?"…":"")+r.quote.slice(0,r.index));
+  const pos=Array.from(r.quote).slice(0,r.index).join("").length;
+  q.append((r.start?"…":"")+r.quote.slice(0,pos));
   add(q,"mark",r.match);
-  q.append(r.quote.slice(r.index+r.match.length)+(r.trailing?"…":""));
+  q.append(r.quote.slice(pos+r.match.length)+(r.trailing?"…":""));
 }
 function options(){
   const mode=get("filter").value;
@@ -299,17 +302,25 @@ if(p.phrases.length){
 }
 const volume=section("themes","记录分布","按记录中的日期归类。没有记录的月份不显示。");
 for(const [month,n] of Object.entries(p.months))metric(volume,month,n,n+" 条",Math.max(...Object.values(p.months)));
+if(p.pending.length){
+  const box=section("input","待复核 · "+p.pending.length+" 条","这些推断只保留在此处，未计入建议、复现次数或导出内容。");
+  for(const item of p.pending){
+    const more=add(box,"details");
+    add(more,"summary",item.title+"（"+(item.side==="labels"?"正向":"反向")+"）　"+item.why);
+    quote(more,item.evidence);
+  }
+}
 const origin=section("input","纳入范围","下表列出清理后可用的用户请求数，时间按 UTC"+(a.offset>=0?"+":"")+a.offset+" 统计。");
 table(origin,a.sources);
 add(origin,"h3","读取和筛选");
 const names={files:"文件",input:"读取到的请求",bad_time:"无有效时间",duplicate_id:"重复编号",no_request:"无可用文字",generated_or_meta:"计划或系统模板",context_blocks:"清除的上下文块",after_cutoff:"晚于截止时间",subagent_files:"跳过的子代理文件",attachment_wrappers:"附件包装",excluded_messages:"忽略的非用户内容",invalid_json:"无效 JSON",nontext_messages:"非文本消息",file_errors:"文件读取失败",linked_paths:"跳过的链接",invalid_records:"无效记录"};
 table(origin,Object.fromEntries(Object.entries(a.records).map(([k,v])=>[names[k]||k,v])));
 add(origin,"p","不同计数可能重叠。来源文件名不会显示，基础遮盖可能遗漏隐私。","quiet");
-const method=section("input","如何阅读这份档案","这些候选是按中英文表达规则提取的协作建议。每一项都可以点开核对。");
+const method=section("input","如何阅读这份档案",p.engine==="hybrid"?"使用中英文规则和本机语义模型。整句标记代表模型推断，请结合原文确认。":"使用中英文规则和明确的上下文指代。每一项都可以点开核对。");
 for(const text of [
   "复现需要至少两个会话、两个不同日期和两种归一化表述。跨周复现还需至少三个会话，首尾相隔七天。其余归入局部线索。",
   "同一请求在同一建议中最多计一次。数字、章节序号和标点的差异会被弱化。反向线索来自另一组表达，可能对应不同阶段。",
-  p.covered+" 条不同请求命中了建议规则。其余请求仍参与对话脉络统计。",
+  p.covered+" 条不同请求提供了建议依据。其余请求仍参与对话脉络统计。",
   p.indirect+" 条可能在改写指令的请求只参与话题与活动统计。引用经过遮盖和截取，完整清理文本可按编号查阅 evidence.jsonl。",
   a.reviewed?"本机模型对 "+p.flagged.length+" 组匹配有疑问。筛选「模型存疑」可以查看对应建议。所有匹配都保留在原处。":"此报告未使用模型复查。"])add(method,"p",text);
 add(method,"p","语料 SHA-256　"+a.fingerprint,"quiet");

@@ -9,6 +9,7 @@ from .corpus import collect
 from .output import guard, verify, write
 from .readers import KINDS
 from .reviewer import review
+from .screen import profile
 
 
 def source(spec):
@@ -29,6 +30,8 @@ def parser():
         cmd.add_argument("--out", required=True, type=Path, metavar="PRIVATE_DIRECTORY")
         cmd.add_argument("--utc-offset", type=int, default=0, metavar="HOURS")
         cmd.add_argument("--until", help="Inclusive ISO time, UTC if no offset is given")
+        cmd.add_argument("--encoder", type=Path, help="Local directory with pinned tokenizer and E5 ONNX files")
+        cmd.add_argument("--train", type=Path, help="Labeled synthetic JSONL to use with --encoder")
         if name == "build":
             cmd.add_argument("--review-port", type=int, help="Optional local model at 127.0.0.1")
             cmd.add_argument("--model", default="local")
@@ -46,7 +49,7 @@ def main(argv=None):
         events, audit = collect(args.source, args.utc_offset, args.until)
         count = audit["records"]
         if args.action == "verify":
-            n = verify(out, events, audit)
+            n = verify(out, events, audit, profile(events, args.train, args.encoder))
             print(f"Verified {n} requests and all report files.")
             return 0
         errors = {k: count[k] for k in ("file_errors", "archive_errors", "invalid_json",
@@ -56,11 +59,12 @@ def main(argv=None):
             print("Input warnings", errors, file=sys.stderr)
             if not args.allow_partial:
                 raise ValueError("Resolve input errors or explicitly use --allow-partial")
+        decisions = profile(events, args.train, args.encoder)
         votes = {}
         if args.review_port is not None:
             print("Sending candidate excerpts to your loopback server.", file=sys.stderr)
-            votes = review(events, args.review_port, args.model)
-        write(out, events, audit, votes)
+            votes = review(events, args.review_port, args.model, decisions)
+        write(out, events, audit, votes, decisions)
         print(f"Kept {len(events)} of {count['input']} requests. Open report.html in the private directory.")
         return 0
     except (OSError, ValueError, HTTPException, TypeError, KeyError) as exc:

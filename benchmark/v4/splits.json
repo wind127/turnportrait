@@ -1,0 +1,345 @@
+{
+  "blind": {
+    "cases": {
+      "counter": 88,
+      "direct": 66,
+      "mixed": 110,
+      "negative": 66,
+      "paraphrase": 110,
+      "quoted": 88
+    },
+    "context": 110,
+    "families": 176,
+    "labels": {
+      "archive": 38,
+      "brevity": 43,
+      "compare": 34,
+      "handoff": 28,
+      "pilot": 38,
+      "precision": 38,
+      "preserve": 39,
+      "reference": 35,
+      "reuse": 33,
+      "tools": 26,
+      "triage": 37
+    },
+    "lang": {
+      "en": 264,
+      "zh": 264
+    },
+    "limits": {
+      "archive": 8,
+      "brevity": 11,
+      "compare": 8,
+      "handoff": 10,
+      "pilot": 8,
+      "precision": 8,
+      "preserve": 8,
+      "reference": 9,
+      "reuse": 8,
+      "tools": 8,
+      "triage": 9
+    },
+    "n": 528,
+    "sample": {
+      "cases": {
+        "counter": 40,
+        "direct": 19,
+        "mixed": 39,
+        "negative": 27,
+        "paraphrase": 24,
+        "quoted": 27
+      },
+      "context": 44,
+      "families": 176,
+      "labels": {
+        "archive": 11,
+        "brevity": 16,
+        "compare": 8,
+        "handoff": 8,
+        "pilot": 12,
+        "precision": 8,
+        "preserve": 15,
+        "reference": 10,
+        "reuse": 12,
+        "tools": 8,
+        "triage": 13
+      },
+      "lang": {
+        "en": 88,
+        "zh": 88
+      },
+      "limits": {
+        "archive": 6,
+        "brevity": 3,
+        "compare": 5,
+        "handoff": 2,
+        "pilot": 5,
+        "precision": 2,
+        "preserve": 2,
+        "reference": 3,
+        "reuse": 4,
+        "tools": 5,
+        "triage": 3
+      },
+      "n": 176
+    },
+    "sha256": "2339092f13087d2c17be48b84185c747ff207c51dde9c75e0dc05bca74641211"
+  },
+  "challenge": {
+    "cases": {
+      "counter": 28,
+      "direct": 21,
+      "mixed": 27,
+      "negative": 73,
+      "paraphrase": 31,
+      "quoted": 20
+    },
+    "context": 37,
+    "families": 40,
+    "labels": {
+      "archive": 7,
+      "brevity": 9,
+      "compare": 8,
+      "handoff": 7,
+      "pilot": 7,
+      "precision": 9,
+      "preserve": 7,
+      "reference": 8,
+      "reuse": 7,
+      "tools": 6,
+      "triage": 8
+    },
+    "lang": {
+      "en": 100,
+      "zh": 100
+    },
+    "limits": {
+      "archive": 4,
+      "brevity": 6,
+      "compare": 5,
+      "handoff": 8,
+      "pilot": 4,
+      "precision": 4,
+      "preserve": 5,
+      "reference": 4,
+      "reuse": 4,
+      "tools": 4,
+      "triage": 4
+    },
+    "n": 200,
+    "sample": {
+      "cases": {
+        "counter": 7,
+        "direct": 5,
+        "mixed": 6,
+        "negative": 12,
+        "paraphrase": 7,
+        "quoted": 3
+      },
+      "context": 7,
+      "families": 40,
+      "labels": {
+        "brevity": 4,
+        "compare": 3,
+        "handoff": 1,
+        "pilot": 2,
+        "precision": 2,
+        "preserve": 1,
+        "reference": 4,
+        "reuse": 1,
+        "tools": 2,
+        "triage": 2
+      },
+      "lang": {
+        "en": 20,
+        "zh": 20
+      },
+      "limits": {
+        "brevity": 1,
+        "handoff": 1,
+        "precision": 1,
+        "preserve": 1,
+        "reference": 3,
+        "reuse": 2,
+        "tools": 1
+      },
+      "n": 40
+    },
+    "sha256": "ed31721c56b680a51acd04f8df3a69228d09956db1364654912623d5f2bae89e"
+  },
+  "train": {
+    "cases": {
+      "counter": 220,
+      "direct": 165,
+      "mixed": 132,
+      "negative": 147,
+      "paraphrase": 275,
+      "quoted": 73
+    },
+    "context": 294,
+    "families": 220,
+    "labels": {
+      "archive": 75,
+      "brevity": 87,
+      "compare": 49,
+      "handoff": 93,
+      "pilot": 48,
+      "precision": 69,
+      "preserve": 47,
+      "reference": 48,
+      "reuse": 49,
+      "tools": 48,
+      "triage": 48
+    },
+    "lang": {
+      "en": 506,
+      "zh": 506
+    },
+    "limits": {
+      "archive": 23,
+      "brevity": 25,
+      "compare": 23,
+      "handoff": 25,
+      "pilot": 24,
+      "precision": 23,
+      "preserve": 25,
+      "reference": 24,
+      "reuse": 23,
+      "tools": 24,
+      "triage": 24
+    },
+    "n": 1012,
+    "sample": {
+      "cases": {
+        "counter": 49,
+        "direct": 39,
+        "mixed": 30,
+        "negative": 35,
+        "paraphrase": 52,
+        "quoted": 15
+      },
+      "context": 60,
+      "families": 220,
+      "labels": {
+        "archive": 17,
+        "brevity": 16,
+        "compare": 9,
+        "handoff": 20,
+        "pilot": 10,
+        "precision": 16,
+        "preserve": 7,
+        "reference": 14,
+        "reuse": 12,
+        "tools": 9,
+        "triage": 9
+      },
+      "lang": {
+        "en": 110,
+        "zh": 110
+      },
+      "limits": {
+        "archive": 6,
+        "brevity": 4,
+        "compare": 7,
+        "handoff": 8,
+        "pilot": 8,
+        "precision": 5,
+        "preserve": 6,
+        "reference": 2,
+        "reuse": 5,
+        "tools": 5,
+        "triage": 5
+      },
+      "n": 220
+    },
+    "sha256": "ec17e27cab7b9867c2b43cc53c91b6665520b5441cddc731a4b2644ebee87d39"
+  },
+  "validation": {
+    "cases": {
+      "counter": 88,
+      "direct": 66,
+      "mixed": 88,
+      "negative": 44,
+      "paraphrase": 110,
+      "quoted": 66
+    },
+    "context": 101,
+    "families": 154,
+    "labels": {
+      "archive": 34,
+      "brevity": 39,
+      "compare": 30,
+      "handoff": 30,
+      "pilot": 29,
+      "precision": 37,
+      "preserve": 35,
+      "reference": 30,
+      "reuse": 37,
+      "tools": 26,
+      "triage": 25
+    },
+    "lang": {
+      "en": 231,
+      "zh": 231
+    },
+    "limits": {
+      "archive": 8,
+      "brevity": 8,
+      "compare": 8,
+      "handoff": 8,
+      "pilot": 8,
+      "precision": 8,
+      "preserve": 8,
+      "reference": 8,
+      "reuse": 8,
+      "tools": 8,
+      "triage": 8
+    },
+    "n": 462,
+    "sample": {
+      "cases": {
+        "counter": 37,
+        "direct": 20,
+        "mixed": 32,
+        "negative": 11,
+        "paraphrase": 34,
+        "quoted": 20
+      },
+      "context": 31,
+      "families": 154,
+      "labels": {
+        "archive": 10,
+        "brevity": 11,
+        "compare": 12,
+        "handoff": 11,
+        "pilot": 9,
+        "precision": 13,
+        "preserve": 10,
+        "reference": 9,
+        "reuse": 16,
+        "tools": 8,
+        "triage": 9
+      },
+      "lang": {
+        "en": 77,
+        "zh": 77
+      },
+      "limits": {
+        "archive": 3,
+        "brevity": 6,
+        "compare": 1,
+        "handoff": 4,
+        "pilot": 3,
+        "precision": 3,
+        "preserve": 5,
+        "reference": 4,
+        "reuse": 2,
+        "tools": 4,
+        "triage": 2
+      },
+      "n": 154
+    },
+    "sha256": "a5ffe9ebd68d2dd4e637c0534b8ee25736d43e7f8dedd5d42f8dfac902a1f74e"
+  }
+}

@@ -34,6 +34,9 @@ def markdown(p):
                       f"适用场景为{c['scope']}。{c['boundary']}", "",
                       f"{c['level']}，共 {len(c['support'])} 条，分布在 {c['sessions']} 个会话和 "
                       f"{c['days']} 天。归一化后有 {c['shapes']} 种表述。", ""])
+        if a.get("reviewed"):
+            flagged = sum(r["key"] == c["key"] for r in p["flagged"])
+            lines.extend([f"本机模型对 {flagged} 条匹配存疑，详见交互报告。", ""])
         for key, prefix in [("support", "依据"), ("limits", "另一个情境")]:
             for r in c[key][:3]:
                 lines.extend([f"- {prefix}　{r['time']}　{r['source']}　`{r['ref']}`",

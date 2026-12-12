@@ -67,6 +67,11 @@ SIGNALS = (
            r"without (?:stopping|checking in)|run unattended",
            r"先别|等我确认|先给我看|供我审|先不要|等我同意|wait for (?:me|approval)|ask first",
            "过去的授权不能转移到新的任务，也不包含未授权的外部操作。"),
+    Signal("tools", "筛选工具时关注社区活跃度", "列出候选的社区关注度和最近维护情况，再用实际任务检验是否合适。",
+           "工具与开源项目选型", r"(?:优先|参考|关注|看重).{0,14}(?:star\b|星标|更新频率|活跃度)|"
+           r"(?:stars?|星标).{0,7}(?:多|高|优先|排名)|recently maintained|most starred",
+           r"不看星标|不考虑热度|ignore (?:the )?stars",
+           "热度只能帮助初筛，无法替代对功能、许可和维护状态的核查。"),
     Signal("archive", "留下可回看的版本或来源", "交付时附上版本差异和原始材料的位置。",
            "归档与回溯", r"版本对比|各个版本|版本记录|保存.{0,12}(?:副本|版本)|原文在哪里|"
            r"按时间顺序|历史记录|version history|keep a copy|show the diff|changelog",
@@ -177,17 +182,16 @@ def variety(entries):
 def analyze(events, audit, votes=None):
     votes = votes or {}
     cards = []
-    excluded = []
-    for rule, hits, limits in candidates(events):
-        kept = []
-        for h in hits:
-            opinion = votes.get(rule.key + "/" + h["ref"], "unchecked")
-            if opinion in ("unclear", "unrelated"):
-                excluded.append(dict(key=rule.key, ref=h["ref"], reason=opinion))
-            else:
-                kept.append(h)
-        if not kept:
-            continue
+    flagged = []
+    coverage = set()
+    for rule, kept, limits in candidates(events):
+        for h in kept:
+            coverage.add(h["ref"])
+            if votes:
+                opinion = votes[rule.key + "/" + h["ref"]]
+                h["review"] = opinion
+                if opinion != "supports":
+                    flagged.append(dict(key=rule.key, ref=h["ref"], reason=opinion))
         days = sorted({h["time"] for h in kept})
         span = (date.fromisoformat(days[-1]) - date.fromisoformat(days[0])).days
         sessions = len({h["session"] for h in kept})
@@ -203,11 +207,11 @@ def analyze(events, audit, votes=None):
         card["contexts"] = {k: sum(bool(re.search(pattern, e["text"], re.I))
                                    for e in events if e["ref"] in relevant)
                             for k, pattern in TOPICS.items()}
-        card["signature"] = digest(card)
+        card["signature"] = digest(rule.key, rule.advice, sorted(relevant))
         cards.append(card)
     cards.sort(key=lambda c: (c["level"] == "局部线索", -c["days"], -c["sessions"]))
-    return dict(schema=1, audit=audit, sessions=len({e["session"] for e in events}),
+    return dict(schema=2, audit=audit, covered=len(coverage), sessions=len({e["session"] for e in events}),
                 days=len({e["time"][:10] for e in events}), first=events[0]["time"][:10],
-                last=events[-1]["time"][:10], cards=cards, excluded=excluded,
+                last=events[-1]["time"][:10], cards=cards, flagged=flagged,
                 indirect=sum(bool(INDIRECT.search(e["text"])) for e in events),
                 **timeline(events))

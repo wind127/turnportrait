@@ -70,14 +70,25 @@ class Workflow(unittest.TestCase):
         with self.assertRaises(ValueError):
             guard(self.directory / "deep" / "out")
 
+    def test_disagreement_keeps_both_sides(self):
+        events, audit = self.data((1, "a", "只改地图标题"), (2, "b", "重写整份说明"))
+        ref = events[0]["ref"]
+        result = analyze(events, audit, {"preserve/" + ref: "unrelated"})
+        card, = result["cards"]
+        self.assertEqual(card["support"][0]["ref"], ref)
+        self.assertEqual(card["limits"][0]["ref"], events[1]["ref"])
+        self.assertEqual(len(result["flagged"]), 1)
+
     def test_review_cannot_invent_evidence(self):
         events, audit = self.data((1, "a", "Please compare the harvests"))
         self.assertEqual(len(list(candidates(events))), 1)
         with patch("turnportrait.reviewer.ask", return_value=["unclear"]):
             votes = review(events, 8000, "local")
         result = analyze(events, audit, votes)
-        self.assertEqual(len(result["excluded"]), 1)
-        self.assertEqual(result["cards"], [])
+        self.assertEqual(len(result["flagged"]), 1)
+        self.assertEqual(result["cards"][0]["support"][0]["review"], "unclear")
+        self.assertEqual(result["covered"], 1)
+        self.assertEqual(result["cards"][0]["signature"], analyze(events, audit)["cards"][0]["signature"])
         out = self.directory / "model"
         write(out, events, audit, votes)
         verify(out, events, audit)

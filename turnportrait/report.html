@@ -106,7 +106,7 @@ nav button{padding:13px 3px 10px}
 <div class="intro"><div><h1>我如何与 AI 协作</h1><p class="sub" id="summary"></p></div><div class="date" id="period"></div></div>
 <section id="profile" class="grid">
 <div class="column">
-<div class="switch"><span id="count"></span><select id="filter" aria-label="筛选建议"><option value="all">全部建议</option><option value="multi">跨日复现</option><option value="once">局部线索</option><option value="open">待判断</option><option value="keep">已选中</option><option value="skip">已忽略</option></select></div>
+<div class="switch"><span id="count"></span><select id="filter" aria-label="筛选建议"><option value="all">全部建议</option><option value="flag">模型存疑</option><option value="multi">跨日复现</option><option value="once">局部线索</option><option value="open">待判断</option><option value="keep">已选中</option><option value="skip">已忽略</option></select></div>
 <div id="list"></div></div>
 <article class="paper" id="detail" aria-live="polite"></article>
 </section>
@@ -159,6 +159,11 @@ function chart(root,c,mini){
 function quote(parent,r){
   const line=add(parent,"div",undefined,"quote");
   add(line,"small",fmt(r.time)+"　"+r.source+"　#"+r.ref);
+  if(r.review){
+    const label={unclear:"依据不足",unrelated:"可能无关",supports:"支持该建议"};
+    const flag=add(line,"small","本机模型意见　"+label[r.review]);
+    if(r.review!=="supports")flag.style.color="var(--warm)";
+  }
   const q=add(line,"blockquote");
   q.append((r.start?"…":"")+r.quote.slice(0,r.index));
   add(q,"mark",r.match);
@@ -168,7 +173,7 @@ function options(){
   const mode=get("filter").value;
   return p.cards.filter(c=>{
     const state=decisions.get(c.key)||"open";
-    return mode==="all"||mode===state||mode==="multi"&&c.level!=="局部线索"||mode==="once"&&c.level==="局部线索";
+    return mode==="all"||(mode==="flag"&&p.flagged.some(f=>f.key===c.key))||mode===state||mode==="multi"&&c.level!=="局部线索"||mode==="once"&&c.level==="局部线索";
   });
 }
 function repaint(){
@@ -237,6 +242,7 @@ function repaint(){
   if(cards.length>1)btn(actions,"下一条",()=>{active=cards[(cards.indexOf(c)+1)%cards.length].key;repaint();get("detail").scrollIntoView({block:"start"})});
   add(d,"div","再次点击可取消选择。导出的 Markdown 只含建议与适用范围。","note");
 }
+if(!a.reviewed)get("filter").querySelector('[value="flag"]').remove();
 get("filter").onchange=repaint;
 get("save").onclick=()=>{
   const picked=p.cards.filter(c=>decisions.get(c.key)==="keep");
@@ -303,8 +309,9 @@ const method=section("input","如何阅读这份档案","这些候选是按中�
 for(const text of [
   "复现需要至少两个会话、两个不同日期和两种归一化表述。跨周复现还需至少三个会话，首尾相隔七天。其余归入局部线索。",
   "同一请求在同一建议中最多计一次。数字、章节序号和标点的差异会被弱化。反向线索来自另一组表达，可能对应不同阶段。",
+  p.covered+" 条不同请求命中了建议规则。其余请求仍参与对话脉络统计。",
   p.indirect+" 条可能在改写指令的请求只参与话题与活动统计。引用经过遮盖和截取，完整清理文本可按编号查阅 evidence.jsonl。",
-  a.reviewed?"本地模型做了第二轮筛选，暂缓 "+p.excluded.length+" 组匹配。模型只提供筛选意见，不能新增建议。":"此报告没有使用模型筛选。"])add(method,"p",text);
+  a.reviewed?"本机模型对 "+p.flagged.length+" 组匹配有疑问。筛选「模型存疑」可以查看对应建议。所有匹配都保留在原处。":"此报告未使用模型复查。"])add(method,"p",text);
 add(method,"p","语料 SHA-256　"+a.fingerprint,"quiet");
 repaint();
 </script>

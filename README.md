@@ -1,48 +1,28 @@
 # TurnPortrait
 
-从自己的 AI 对话里找出反复出现的协作要求。点击建议查看引文、日期、适用范围和相反的要求，最后只导出愿意保留的部分。
+**把反复告诉 AI 的要求，整理成下一次可以直接用的协作说明。**
 
-**Python 3.10+ · 默认仅需标准库 · 本机离线分析 · MIT**
+你经常要 AI 列出选项，有时却只想听一句结论。TurnPortrait 在本机分析你选定的会话，把两种情境放在一起。逐条看原话，改成自己认同的说法，只导出你选中的建议到 Markdown。
 
-![模拟社区果园用户的协作报告](examples/preview.png)
+[试跑果园示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测) · [English](#english-quick-start)
 
-## v0.5.0
-
-报告支持采纳、改写、忽略和撤销。也可以直接标注某条请求被误读或遗漏，允许系统在后续相似表达中沿用这条纠正。所有反馈均由本人选择并保存在本机。默认只判断当前材料，不开启学习。
-
-[从果园示例开始](#先看一个例子) · [保存与复用反馈](#让下一份报告记住你的反馈) · [评测方法与结果](benchmark/v5/README.md) · [逐条预测](benchmark/v5/results.json)
-
-本轮新增 940 条多轮合成请求和 324 条反馈模拟记录。独立确认集有 240 条，正向 F1 在规则版从 0.405 到 0.430，混合版从 0.689 到 0.696。两个差值的 95% 区间均包含零。混合版误报率由 9.1% 降到 7.6%，规则版由 3.0% 升到 3.8%。不同批次的场景难度不同，请在同一批请求上比较版本。
-
-在专门构造的反馈模拟里，直接标注纠正了 62 项历史错误。开启复用后，56 次后续匹配中有 55 次改善，1 次没有变化。这组例子用于检查学习和撤销逻辑，不能代表真实用户的收益。
-
-## v0.4.0 历史评测
-
-v0.4.0 开始区分「照旧」与「这次不用照旧」，并在报告里同时展示当前请求和上一条依据。程序仅在同会话的明确回指中沿用上文，归档和执行授权均不继承。对简短的间接表达，可以启用本地混合分类器。每条证据会注明直接匹配、联系上文或整句语义推断。
-
-[中英文评测与模型对照](benchmark/v4/README.md)　[逐项得分](benchmark/v4/results.json)　[原始预测](benchmark/v4/predictions)
-
-新增 2,002 条合成请求，按 550 个场景分组。另用 200 条独立请求检验复核分流。默认模式使用规则，混合模式需要额外模型文件。安装主程序不会安装模型或访问会话。
-
-在独立编写的 528 条盲测中，正向 F1 从 v0.3.0 的 0.566 提升至当时规则的 0.710，混合分类器分流前为 0.854。混合方案精确率 88.9%、召回率 82.3%，间接表达 F1 为 0.858。最终档案把部分易误判结果放入待复核区，在同一批请求上计入档案的正向 F1 为 0.840。分流规则和追加独立测试见评测说明。这些是合成请求的分类指标，无法衡量人格或身份判断。
-
-## v0.3.0 历史评测
-
-[完整结果](benchmark/RESULTS.md)　[评测方法与复跑命令](benchmark/README.md)　[机器可读数据](benchmark/results.json)
-
-350 条中英文合成请求分为开发、首轮留出和追加盲测三组。在最后的 108 条盲测中，正向要求的微平均 F1 由 0.241 提高到 0.676，反向要求由 0.276 提高到 0.818。正向精确率为 90.7%，召回率为 53.8%。间接表达还有较多漏检。
-
-```sh
-python -m benchmark --split all --check
-```
+![社区果园合成示例中，四次方案比较请求按日期排列，可逐条核对依据和例外](examples/preview.png)
 
 ## 先看一个例子
 
-果园志愿者在几次筹备活动时都要求比较方案，也有一次急着开会，只想听结论。报告会把两类请求放在一起。这样你可以决定，下一次是想看不同方案的成本，还是只要一句建议。
+[虚构的社区果园记录](examples/orchard.jsonl)里，志愿者在 4 次会话中要求比较方案。3 月 15 日的两条请求尤其值得放在一起看。
 
-仓库中的果园记录完全虚构。克隆后进入项目目录，运行下面两行。输出目录必须尚不存在，且位于 Git 工作区之外。
+> 对比一下两家果篮供应商，按单价、配送距离和可回收性排序。
+>
+> 这次只给结论，大家在等开会。
+
+报告把两句话放在同一条建议下。你可以把建议改写成 **「选方案时列出影响选择的差异，赶着开会时只给结论。」** 这条说明是否导出，由你决定。
+
+用 Python 3.10+ 即可离线生成报告，默认只需标准库。输出目录必须尚不存在，且位于 Git 工作区之外。
 
 ```sh
+git clone https://github.com/wind127/turnportrait.git
+cd turnportrait
 python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orchard-private
 python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-private
 ```
@@ -140,9 +120,41 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 
 链接、部分路径、常见令牌等会做基础遮盖。报告仍可能含有姓名、商业信息及其他敏感内容，全部输出均需私下保管。应用不加密目录，不更新任何助手的记忆。
 
+## 版本与评测
+
+### v0.5.0
+
+报告支持采纳、改写、忽略和撤销。也可以直接标注某条请求被误读或遗漏，允许系统在后续相似表达中沿用这条纠正。所有反馈均由本人选择并保存在本机。默认只判断当前材料，不开启学习。
+
+[从果园示例开始](#先看一个例子) · [保存与复用反馈](#让下一份报告记住你的反馈) · [评测方法与结果](benchmark/v5/README.md) · [逐条预测](benchmark/v5/results.json)
+
+本轮新增 940 条多轮合成请求和 324 条反馈模拟记录。独立确认集有 240 条，正向 F1 在规则版从 0.405 到 0.430，混合版从 0.689 到 0.696。两个差值的 95% 区间均包含零。混合版误报率由 9.1% 降到 7.6%，规则版由 3.0% 升到 3.8%。不同批次的场景难度不同，请在同一批请求上比较版本。
+
+在专门构造的反馈模拟里，直接标注纠正了 62 项历史错误。开启复用后，56 次后续匹配中有 55 次改善，1 次没有变化。这组例子用于检查学习和撤销逻辑，不能代表真实用户的收益。
+
+### v0.4.0 历史评测
+
+v0.4.0 开始区分「照旧」与「这次不用照旧」，并在报告里同时展示当前请求和上一条依据。程序仅在同会话的明确回指中沿用上文，归档和执行授权均不继承。对简短的间接表达，可以启用本地混合分类器。每条证据会注明直接匹配、联系上文或整句语义推断。
+
+[中英文评测与模型对照](benchmark/v4/README.md)　[逐项得分](benchmark/v4/results.json)　[原始预测](benchmark/v4/predictions)
+
+新增 2,002 条合成请求，按 550 个场景分组。另用 200 条独立请求检验复核分流。默认模式使用规则，混合模式需要额外模型文件。安装主程序不会安装模型或访问会话。
+
+在独立编写的 528 条盲测中，正向 F1 从 v0.3.0 的 0.566 提升至当时规则的 0.710，混合分类器分流前为 0.854。混合方案精确率 88.9%、召回率 82.3%，间接表达 F1 为 0.858。最终档案把部分易误判结果放入待复核区，在同一批请求上计入档案的正向 F1 为 0.840。分流规则和追加独立测试见评测说明。这些是合成请求的分类指标，无法衡量人格或身份判断。
+
+### v0.3.0 历史评测
+
+[完整结果](benchmark/RESULTS.md)　[评测方法与复跑命令](benchmark/README.md)　[机器可读数据](benchmark/results.json)
+
+350 条中英文合成请求分为开发、首轮留出和追加盲测三组。在最后的 108 条盲测中，正向要求的微平均 F1 由 0.241 提高到 0.676，反向要求由 0.276 提高到 0.818。正向精确率为 90.7%，召回率为 53.8%。间接表达还有较多漏检。
+
+```sh
+python -m benchmark --split all --check
+```
+
 ## English quick start
 
-TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the two commands in the orchard example with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
+TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the [orchard example](#先看一个例子) with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
 
 Use **保存反馈** to save private choices and evidence corrections. Pass the file to a fresh build with `--feedback path/to/feedback.json`. Sharing an example with later similar requests is opt-in. [Session evaluation](benchmark/v5/README.md) includes the initial trial, independent confirmation and a chronological feedback simulation. Use `python -m benchmark.v5 --check` for offline replay.
 

@@ -1,24 +1,28 @@
 # TurnPortrait
 
-**把反复告诉 AI 的要求，整理成下一次可以直接用的协作说明。**
+**你让 AI 比较了四次方案。第五次，它该直接给结论吗？**
 
-你经常要 AI 列出选项，有时却只想听一句结论。TurnPortrait 在本机分析你选定的会话，把两种情境放在一起。逐条看原话，改成自己认同的说法，只导出你选中的建议到 Markdown。
+每换一个 AI 助手，都得重写一遍协作说明？TurnPortrait 离线阅读你选定的记录，把反复提过的要求和例外放在一起。你可以逐句核对、补上条件，只把认可的建议导出为 Markdown。
 
-[试跑果园示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测) · [English](#english-quick-start)
+[一键部署](#一键部署-prompt) · [手动试跑](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测) · [English](#english-quick-start)
 
-![社区果园合成示例中，四次方案比较请求按日期排列，可逐条核对依据和例外](examples/preview.png)
+[![虚构果园的协作档案，17 条请求来自 6 次会话，其中 4 次要求比较方案](examples/preview.png)](examples/orchard.jsonl)
+
+[果园志愿者](examples/orchard.jsonl)先说「对比一下两家果篮供应商」，紧接着又说「这次只给结论，大家在等开会」。两条请求都保留下来，你就能把建议改成下面这句。
+
+> 选方案时列出影响选择的差异，**赶着开会时只给结论。**
+
+## 一键部署 Prompt
+
+复制给能操作本机终端的 AI 助手。仅用仓库里的虚构记录。
+
+```text
+本机运行 https://github.com/wind127/turnportrait，只用果园示例在 Git 仓库外新建报告目录，verify 通过后给我 report.html 路径。
+```
 
 ## 先看一个例子
 
-[虚构的社区果园记录](examples/orchard.jsonl)里，志愿者在 4 次会话中要求比较方案。3 月 15 日的两条请求尤其值得放在一起看。
-
-> 对比一下两家果篮供应商，按单价、配送距离和可回收性排序。
->
-> 这次只给结论，大家在等开会。
-
-报告把两句话放在同一条建议下。你可以把建议改写成 **「选方案时列出影响选择的差异，赶着开会时只给结论。」** 这条说明是否导出，由你决定。
-
-用 Python 3.10+ 即可离线生成报告，默认只需标准库。输出目录必须尚不存在，且位于 Git 工作区之外。
+只需 Git 和 Python 3.10+，无需安装依赖或下载模型。请从 Git 工作区外开始，确保 `orchard-private` 尚不存在。
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
@@ -27,7 +31,7 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orch
 python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-private
 ```
 
-双击 `../orchard-private/report.html`。选一条建议，检查原句和不同情境，再点「保留这条建议」。「导出已选建议」生成 Markdown，仅含选中的建议、适用范围和边界。若不启用 JavaScript，可直接阅读 `profile.md`。
+看到 `Verified 17 requests and all report files.` 后，双击 `../orchard-private/report.html`。打开「用可比较的结果做选择」，核对 3 月 15 日的两条请求，再选「改写建议」或「保留这条建议」。点「导出已选建议」可下载仅含已选建议、适用范围和边界的 Markdown。禁用 JavaScript 时可直接阅读 `profile.md`。
 
 ## 让下一份报告记住你的反馈
 
@@ -154,7 +158,15 @@ python -m benchmark --split all --check
 
 ## English quick start
 
-TurnPortrait builds an offline collaboration profile from user messages. Each suggestion includes source excerpts, scope and possible counterexamples. The interface is Chinese and the rules cover Chinese and English. Run the [orchard example](#先看一个例子) with Python 3.10 or later. Open `report.html` locally. Keep the entire output folder private. A local model is optional.
+If you keep rewriting instructions for different AI assistants, TurnPortrait turns selected chats into an offline guide. Check each suggestion against your requests and exceptions, then export only what you choose. The interface is Chinese and the rules cover Chinese and English.
+
+**One-click setup prompt** for an assistant with terminal access
+
+```text
+Run https://github.com/wind127/turnportrait locally on the orchard sample only. Build outside Git in a new folder, verify and give me the report.html path.
+```
+
+Or use [the commands above](#先看一个例子) with Git and Python 3.10+. You should see 17 verified requests. Open `report.html` locally and keep the entire output folder private. A local model is optional.
 
 Use **保存反馈** to save private choices and evidence corrections. Pass the file to a fresh build with `--feedback path/to/feedback.json`. Sharing an example with later similar requests is opt-in. [Session evaluation](benchmark/v5/README.md) includes the initial trial, independent confirmation and a chronological feedback simulation. Use `python -m benchmark.v5 --check` for offline replay.
 

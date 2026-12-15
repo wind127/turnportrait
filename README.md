@@ -4,7 +4,7 @@
 
 每换一个 AI 助手，都得重写一遍协作说明？TurnPortrait 离线阅读你选定的记录，把反复提过的要求和例外放在一起。你可以逐句核对、补上条件，只把认可的建议导出为 Markdown。
 
-[一键部署](#一键部署-prompt) · [手动试跑](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测) · [English](#english-quick-start)
+[一键部署](#一键部署-prompt) · [个人报告部署](#个人报告部署) · [可选示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测) · [English](#english-quick-start)
 
 [![虚构果园的协作档案，17 条请求来自 6 次会话，其中 4 次要求比较方案](examples/preview.png)](examples/orchard.jsonl)
 
@@ -14,19 +14,31 @@
 
 ## 一键部署 Prompt
 
-复制给能操作本机终端的 AI 助手。仅用仓库里的虚构记录。
+复制给能操作本机终端的 AI 助手。默认在本机离线处理，无需模型或密钥。
 
 ```text
-本机运行 https://github.com/wind127/turnportrait，只用果园示例在 Git 仓库外新建报告目录，verify 通过后给我 report.html 路径。
+按 https://github.com/wind127/turnportrait 的 README「个人报告部署」处理我选定的记录，沿用配置，只问缺项，验证后给我报告和复跑命令。
 ```
 
-## 先看一个例子
+### 个人报告部署
 
-只需 Git 和 Python 3.10+，无需安装依赖或下载模型。请从 Git 工作区外开始，确保 `orchard-private` 尚不存在。
+1. 复用现有源码，首次用 Git 克隆到固定目录。需要 Python 3.10+。只读取本人授权的[导出文件或专用日志目录](#用自己的记录)，未指定时只补问格式、路径等缺项。不扫描整个主目录，不把原文或报告发给外部服务。
+2. 在 Git 仓库外新建私有输出，保留历史报告。以下以 ChatGPT 导出包为例，请替换为自己的路径。源码已在本机时跳过克隆。
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
 cd turnportrait
+python -m turnportrait build --source "chatgpt=../chatgpt.zip" --out ../private-report
+python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private-report
+```
+
+**验收**　确认 `verify` 通过、有效请求数符合预期、`report.html` 可本机打开。若没有有效请求，先核对格式和来源。交付离线报告路径与本次命令。下次直接打开报告，更新时为两条命令换同一个新输出目录，按需带上[已保存反馈](#让下一份报告记住你的反馈)。
+
+## 先看一个例子
+
+**可选示例。** 这组命令只处理虚构的果园记录。在源码目录执行，确保仓库外的 `orchard-private` 尚不存在。
+
+```sh
 python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orchard-private
 python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-private
 ```
@@ -163,10 +175,14 @@ If you keep rewriting instructions for different AI assistants, TurnPortrait tur
 **One-click setup prompt** for an assistant with terminal access
 
 ```text
-Run https://github.com/wind127/turnportrait locally on the orchard sample only. Build outside Git in a new folder, verify and give me the report.html path.
+Use “Personal report” in the https://github.com/wind127/turnportrait README. Ask only for missing inputs. Verify my report and return its path and rerun command.
 ```
 
-Or use [the commands above](#先看一个例子) with Git and Python 3.10+. You should see 17 verified requests. Open `report.html` locally and keep the entire output folder private. A local model is optional.
+### Personal report
+
+1. Use Git and Python 3.10+. Reuse an existing checkout or follow the [installation commands](#个人报告部署). Process only approved exports or dedicated log folders. Ask for the source format and path if missing. Skip home directory scans and external services.
+2. Replace the sample path with your selected archive. Use the same source and new private output path outside Git for both `build` and `verify`. Check the request count and verify the files before opening `report.html` locally. Investigate an empty result before reporting success.
+3. Return the local report path and the commands used. Reopen the saved HTML anytime. Use a fresh output directory when rebuilding and keep earlier reports private. The [optional orchard example](#先看一个例子) verifies 17 synthetic requests.
 
 Use **保存反馈** to save private choices and evidence corrections. Pass the file to a fresh build with `--feedback path/to/feedback.json`. Sharing an example with later similar requests is opt-in. [Session evaluation](benchmark/v5/README.md) includes the initial trial, independent confirmation and a chronological feedback simulation. Use `python -m benchmark.v5 --check` for offline replay.
 

@@ -2,7 +2,9 @@
 
 **你让 AI 比较了四次方案。第五次，它该直接给结论吗？**
 
-[English](README.md) · [一键部署](#一键部署-prompt) · [个人报告部署](#个人报告部署) · [可选示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测)
+[English](README.md) · **简体中文** · [一键部署](#一键部署-prompt) · [个人报告部署](#个人报告部署) · [可选示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测)
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)
 
 每换一个 AI 助手，都得重写一遍协作说明？TurnPortrait 离线阅读你选定的记录，把反复提过的要求和例外放在一起。你可以逐句核对、补上条件，只把认可的建议导出为 Markdown。
 

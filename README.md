@@ -2,7 +2,9 @@
 
 **You asked an AI to compare options four times. On the fifth, should it just give you the answer?**
 
-[简体中文](README.zh-CN.md) · [Quick setup](#english-quick-start) · [Build your report](#personal-report) · [Try an example](#try-the-orchard-example) · [Input formats](#use-your-own-records) · [Correct a misreading](#carry-feedback-into-your-next-report) · [Evaluation](#versions-and-evaluation)
+**English** · [简体中文](README.zh-CN.md) · [Quick setup](#english-quick-start) · [Build your report](#personal-report) · [Try an example](#try-the-orchard-example) · [Input formats](#use-your-own-records) · [Correct a misreading](#carry-feedback-into-your-next-report) · [Evaluation](#versions-and-evaluation)
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)
 
 Tired of rewriting instructions every time you switch assistants? TurnPortrait reads the conversations you choose offline and puts recurring requests next to their exceptions. Check each suggestion against what you actually said, add conditions and export just the suggestions you approve as Markdown.
 
@@ -12,7 +14,9 @@ An [orchard volunteer](examples/orchard.jsonl) first asks, “Compare the two fr
 
 > When I'm choosing between options, show the differences that affect the decision. **When I'm rushing into a meeting, just give me the answer.**
 
-## English quick start
+<a id="english-quick-start"></a>
+
+## One-click setup prompt
 
 Give this prompt to an assistant with local terminal access. The default workflow runs offline without a model or API key.
 

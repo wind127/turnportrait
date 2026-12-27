@@ -1,33 +1,28 @@
 # TurnPortrait
 
-**You asked an AI to compare options four times. On the fifth, should it just give you the answer?**
+**English** · [简体中文](README.zh-CN.md) · [Quick start](#english-quick-start) · [Personal report](#personal-report) · [Supported exports](#use-your-own-records) · [Evaluation](#versions-and-evaluation)
 
-**English** · [简体中文](README.zh-CN.md) · [Quick setup](#english-quick-start) · [Build your report](#personal-report) · [Try an example](#try-the-orchard-example) · [Input formats](#use-your-own-records) · [Correct a misreading](#carry-feedback-into-your-next-report) · [Evaluation](#versions-and-evaluation)
+**“Compare the options.” Four times. Then, “Just give me the answer.”**
 
-![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)
-
-Tired of rewriting instructions every time you switch assistants? TurnPortrait reads the conversations you choose offline and puts recurring requests next to their exceptions. Check each suggestion against what you actually said, add conditions and export just the suggestions you approve as Markdown.
+If you keep rewriting instructions when you switch AI assistants, TurnPortrait turns selected chat exports into an offline report. Check recurring requests against exceptions, then export only the advice you approve to Markdown.
 
 [![The fictional orchard report shows 17 requests across 6 conversations, including 4 requests to compare options.](examples/preview.png)](examples/orchard.jsonl)
 
-An [orchard volunteer](examples/orchard.jsonl) first asks, “Compare the two fruit basket suppliers.” Then comes “Just the answer this time. Everyone's waiting for the meeting.” With both requests in front of you, you can edit the suggestion to read like this.
-
-> When I'm choosing between options, show the differences that affect the decision. **When I'm rushing into a meeting, just give me the answer.**
+In the [fictional orchard example](examples/orchard.jsonl), a volunteer could save one rule. **Compare options when I’m choosing a supplier. Give me the answer first when I’m rushing into a meeting.**
 
 <a id="english-quick-start"></a>
 
 ## One-click setup prompt
 
-Give this prompt to an assistant with local terminal access. The default workflow runs offline without a model or API key.
+For a local assistant with terminal access. Requires Git and Python 3.10+. No model, API key or extra Python packages.
 
 ```text
-Use “Personal report” in the https://github.com/wind127/turnportrait README. Ask only for missing inputs. Verify my report and return its path and rerun command.
+Run https://github.com/wind127/turnportrait offline on my selected export, verify the report and return its local path.
 ```
 
 ### Personal report
 
-1. Reuse your checkout or clone the repository with Git into a stable directory. You'll need Python 3.10+. Read only [authorized exports or dedicated log directories](#use-your-own-records). Ask only for missing details such as the format or path. Do not scan the user's home directory or send source text or reports to external services.
-2. Choose a new private output directory outside Git and keep earlier reports. Replace the ChatGPT export path below with your own. Skip cloning if you have the source.
+Place your authorized ChatGPT export at `../chatgpt.zip` relative to the checkout or change the path in **both** commands. Use a new private folder outside Git. [Other exports](#use-your-own-records) · [Try fictional data instead](#try-the-orchard-example).
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
@@ -37,6 +32,8 @@ python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private
 ```
 
 **Verify the result.** Check that `verify` passes, the valid request count makes sense and `report.html` opens locally. If there are no valid requests, check the format and source before reporting success. Return the offline report path and the commands used. Reopen the HTML anytime. For updates, use the same fresh output directory in both commands and include [saved feedback](#carry-feedback-into-your-next-report) if needed.
+
+Read only explicitly selected files or dedicated log directories. Keep source text and reports on this device. If a checkout already exists, reuse it and skip cloning.
 
 ## Try the orchard example
 
@@ -188,3 +185,5 @@ python -m benchmark --split all --check
 ```
 
 Run `python -m unittest discover -s tests -v` to test the parsers, evidence rules, privacy checks and reproducibility. To install the command in a virtual environment, run `python -m pip install .`.
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)

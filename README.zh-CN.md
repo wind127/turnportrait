@@ -1,31 +1,26 @@
 # TurnPortrait
 
-**你让 AI 比较了四次方案。第五次，它该直接给结论吗？**
+[English](README.md) · **简体中文** · [一键部署](#一键部署-prompt) · [个人报告](#个人报告部署) · [支持的记录格式](#用自己的记录) · [评测](#版本与评测)
 
-[English](README.md) · **简体中文** · [一键部署](#一键部署-prompt) · [个人报告部署](#个人报告部署) · [可选示例](#先看一个例子) · [支持的记录格式](#用自己的记录) · [纠正误读](#让下一份报告记住你的反馈) · [评测](#版本与评测)
+**四次都说「帮我比较方案」，第五次却说「直接给结论」。**
 
-![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)
-
-每换一个 AI 助手，都得重写一遍协作说明？TurnPortrait 离线阅读你选定的记录，把反复提过的要求和例外放在一起。你可以逐句核对、补上条件，只把认可的建议导出为 Markdown。
+换一个 AI 助手就得重写协作说明？TurnPortrait 把你选定的聊天记录做成离线报告，将反复提到的要求和例外放在一起，只把你认可的建议导出为 Markdown。
 
 [![虚构果园的协作档案，17 条请求来自 6 次会话，其中 4 次要求比较方案](examples/preview.png)](examples/orchard.jsonl)
 
-[果园志愿者](examples/orchard.jsonl)先说「对比一下两家果篮供应商」，紧接着又说「这次只给结论，大家在等开会」。两条请求都保留下来，你就能把建议改成下面这句。
-
-> 选方案时列出影响选择的差异，**赶着开会时只给结论。**
+[虚构果园案例](examples/orchard.jsonl)里的志愿者可以把两种要求合成一句。**选供应商时列出差异，赶着开会时先给结论。**
 
 ## 一键部署 Prompt
 
-复制给能操作本机终端的 AI 助手。默认在本机离线处理，无需模型或密钥。
+发给能操作终端的本机助手。需要 Git 和 Python 3.10+，无需模型、密钥或额外 Python 包。
 
 ```text
-按 https://github.com/wind127/turnportrait 的 README.zh-CN.md「个人报告部署」处理我选定的记录，沿用配置，只问缺项，验证后给我报告和复跑命令。
+请用 https://github.com/wind127/turnportrait 离线处理我指定的导出文件，验证报告后给我本地路径。
 ```
 
 ### 个人报告部署
 
-1. 复用现有源码，首次用 Git 克隆到固定目录。需要 Python 3.10+。只读取本人授权的[导出文件或专用日志目录](#用自己的记录)，未指定时只补问格式、路径等缺项。不扫描整个主目录，不把原文或报告发给外部服务。
-2. 在 Git 仓库外新建私有输出，保留历史报告。以下以 ChatGPT 导出包为例，请替换为自己的路径。源码已在本机时跳过克隆。
+下面假设获准使用的 ChatGPT 导出包与源码目录同级，名为 `chatgpt.zip`。如路径不同，两条命令都要改。输出到仓库外的新私有目录。[其他来源](#用自己的记录) · [用虚构记录试跑](#先看一个例子)。
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
@@ -35,6 +30,8 @@ python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private
 ```
 
 **验收**　确认 `verify` 通过、有效请求数符合预期、`report.html` 可本机打开。若没有有效请求，先核对格式和来源。交付离线报告路径与本次命令。下次直接打开报告，更新时为两条命令换同一个新输出目录，按需带上[已保存反馈](#让下一份报告记住你的反馈)。
+
+只读取本人指定的文件或专用日志目录，原文和报告保留在本机。已有源码时复用原目录，跳过克隆。
 
 ## 先看一个例子
 
@@ -169,3 +166,5 @@ v0.4.0 开始区分「照旧」与「这次不用照旧」，并在报告里同�
 ```sh
 python -m benchmark --split all --check
 ```
+
+![mode](https://img.shields.io/badge/mode-offline--first-007f72?style=flat-square) ![python](https://img.shields.io/badge/python-3.10%2B-3265bc?style=flat-square) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE) [![Evaluation](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml/badge.svg)](https://github.com/wind127/turnportrait/actions/workflows/evaluation.yml)

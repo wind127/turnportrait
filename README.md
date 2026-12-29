@@ -4,7 +4,7 @@
 
 **“Compare the options.” Four times. Then, “Just give me the answer.”**
 
-If you keep rewriting instructions when you switch AI assistants, TurnPortrait turns selected chat exports into an offline report. Check recurring requests against exceptions, then export only the advice you approve to Markdown.
+Switching AI assistants? TurnPortrait analyzes your selected chat history offline and pairs repeated requests with counterexamples. Check the original quotes, then export only the advice you approve to Markdown.
 
 [![The fictional orchard report shows 17 requests across 6 conversations, including 4 requests to compare options.](examples/preview.png)](examples/orchard.jsonl)
 

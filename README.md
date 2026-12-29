@@ -10,6 +10,8 @@ If you keep rewriting instructions when you switch AI assistants, TurnPortrait t
 
 In the [fictional orchard example](examples/orchard.jsonl), a volunteer could save one rule. **Compare options when I’m choosing a supplier. Give me the answer first when I’m rushing into a meeting.**
 
+**Report language.** When you build from this source, the offline report opens in Simplified Chinese. Select **English headings** for category names, supporting evidence and counterexamples. Quotes stay in their original language. Advice, detailed explanations and the Markdown export remain in Chinese unless you edit the advice yourself.
+
 <a id="english-quick-start"></a>
 
 ## One-click setup prompt

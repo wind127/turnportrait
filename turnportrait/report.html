@@ -1050,7 +1050,7 @@ textarea{resize:vertical;margin-top:6px}
 <main class="wrap">
 <div class="intro"><div><h1>我如何与 AI 协作</h1><p class="sub" id="summary"></p></div><div class="date" id="period"></div></div>
 <div class="review-row">
-  <div class="review-links"><button class="link" id="review" aria-haspopup="dialog">查看反馈记录</button><button class="link" id="undo" disabled>撤销上一步</button></div>
+  <div class="review-links"><button class="link" id="heading-language" lang="en">English headings</button><button class="link" id="review" aria-haspopup="dialog">查看反馈记录</button><button class="link" id="undo" disabled>撤销上一步</button></div>
   <span role="status" id="status">本页不会自动保存。刷新前请保存反馈。</span>
 </div>
 <section id="profile" class="grid">
@@ -1136,6 +1136,40 @@ const fmt=d=>d.replaceAll("-","/");
 const stamp=d=>Date.parse(d+"T00:00:00Z");
 const a=p.audit, feedback=p.feedback, historyStack=[];
 const axes=new Map(p.axes.map(axis=>[axis.key,axis]));
+const titles={
+  pilot:"Start with a small trial",
+  compare:"Compare alternatives on equal terms",
+  preserve:"Limit the scope of edits",
+  triage:"Separate necessary changes from optional ones",
+  precision:"Show evidence or verification results",
+  brevity:"Keep the answer short and focused",
+  reference:"Review an example before starting",
+  reuse:"Make the work reusable",
+  handoff:"Follow a specified task through to completion",
+  tools:"Check community activity when choosing tools",
+  archive:"Keep a record of versions or sources"
+};
+let englishHeadings=false;
+function setHeading(node){
+  node.textContent=englishHeadings?node.dataset.en:node.dataset.zh;
+  node.lang=englishHeadings?"en":"zh-CN";
+}
+function heading(node,en){
+  if(!en)return;
+  node.dataset.zh=node.textContent;
+  node.dataset.en=en;
+  setHeading(node);
+}
+get("heading-language").onclick=event=>{
+  englishHeadings=!englishHeadings;
+  event.currentTarget.textContent=englishHeadings?"中文标题":"English headings";
+  event.currentTarget.lang=englishHeadings?"zh-CN":"en";
+  document.querySelectorAll("[data-en]").forEach(setHeading);
+};
+heading(document.querySelector("h1"),"How I work with AI");
+for(const [page,name] of Object.entries({profile:"Profile",evidence:"Evidence",themes:"Topics",input:"Data"})){
+  heading(document.querySelector("nav [data-page="+page+"]"),name);
+}
 const cardsByKey=new Map(p.cards.map(c=>[c.key,c]));
 const requests=new Map(p.requests.map(r=>[r.ref,r]));
 const pendingRefs=new Set(p.pending.map(item=>item.evidence.ref));
@@ -1270,7 +1304,7 @@ function repaint(){
     const b=btn(list,"",()=>{active=r.key;repaint();list.querySelector(".active")?.focus({preventScroll:true})},"item"+(selected?" active":""));
     b.setAttribute("aria-pressed",selected);
     const row=add(b,"div",undefined,"row");
-    add(row,"strong",r.title);
+    heading(add(row,"strong",r.title),titles[r.key]);
     const dec=decisions.get(r.key)?.decision;
     const badge=add(row,"span",decisionNames[dec]||"","check");
     if(dec)badge.dataset.state=dec;
@@ -1285,7 +1319,7 @@ function repaint(){
   const lvl=add(tag,"span",c.level,"level-badge");
   lvl.dataset.level=c.level==="局部线索"?"once":"multi";
   const decision=decisions.get(c.key);
-  add(d,"h2",c.title);add(d,"p",decision?.advice||c.advice,"advice");
+  heading(add(d,"h2",c.title),titles[c.key]);add(d,"p",decision?.advice||c.advice,"advice");
   if(decision?.decision==="edit"){
     const original=add(d,"details",undefined,"original");
     add(original,"summary","已改写，查看原建议");add(original,"p",c.advice);
@@ -1312,11 +1346,11 @@ function repaint(){
   add(dates,"small",fmt(p.first));add(dates,"small","按日显示提及次数");add(dates,"small",fmt(p.last));
   const context=Object.entries(c.contexts).filter(([,n])=>n>0).sort((a,b)=>b[1]-a[1]).slice(0,2);
   if(context.length)add(d,"p","共同出现的话题　"+context.map(([k,n])=>k+" "+n+" 条").join("，"),"quiet");
-  add(d,"h3","依据来自哪些请求");
+  heading(add(d,"h3","依据来自哪些请求"),"Supporting evidence");
   for(const r of c.support.slice(0,2))quote(d,r,c.key);
   moreQuotes(d,c.support,2,c.key,"查看其余 "+(c.support.length-2)+" 条引文");
   const aside=add(d,"div",undefined,"boundary");
-  add(aside,"b",c.limits.length?"换个情境，要求可能不同":"适用边界");
+  heading(add(aside,"b",c.limits.length?"换个情境，要求可能不同":"适用边界"),c.limits.length?"Counterexamples":"When this applies");
   add(aside,"p",c.boundary);
   for(const r of c.limits.slice(0,1))quote(aside,r,c.key);
   moreQuotes(aside,c.limits,1,c.key,"还有 "+(c.limits.length-1)+" 条不同要求");
@@ -1340,7 +1374,7 @@ function validateAdvice(){
   return ok;
 }
 function openEditor(c){
-  get("edit-title").textContent=c.title;
+  get("edit-title").textContent=c.title;heading(get("edit-title"),titles[c.key]);
   draft.value=decisions.get(c.key)?.advice||c.advice;
   validateAdvice();
   get("editor").showModal();draft.focus();draft.select();
@@ -1428,7 +1462,11 @@ get("close-ledger").onclick=()=>get("ledger").close();
 // The index reflects the last build. New marks are kept separately until a rebuild.
 const search=get("request-search"), filter=get("request-filter"), axis=get("axis");
 const intents=[...document.querySelectorAll('input[name="intent"]')], learn=get("learn");
-for(const {key,title} of p.axes)add(axis,"option",title).value=key;
+for(const {key,title} of p.axes){
+  const option=add(axis,"option",title);
+  option.value=key;
+  heading(option,titles[key]);
+}
 const pageSize=12;
 let currentRequest, currentAxis;
 function openRequest(ref,key){
@@ -1487,7 +1525,7 @@ function renderRequests(){
   }
   const stamp=add(summary,"div",undefined,"stamp");
   add(stamp,"b",r.source);add(stamp,"span",fmt(r.time));
-  add(summary,"h3","请求 #"+r.ref);
+  heading(add(summary,"h3","请求 #"+r.ref),"Request #"+r.ref);
   add(summary,"blockquote",r.text,"excerpt").tabIndex=0;
   const marks=marksByRef.get(r.ref)||new Map();
   const keys=new Set([...marks.keys(),...r.labels,...r.limits]);
@@ -1578,7 +1616,9 @@ if(p.pending.length){
   const box=section("input","待复核 · "+p.pending.length+" 条","这些推断只保留在此处，未计入建议、复现次数或导出内容。");
   for(const item of p.pending){
     const more=add(box,"details");
-    add(more,"summary",item.title+"（"+(item.side==="labels"?"正向":"反向")+"）　"+item.why);
+    const label=add(more,"summary");
+    heading(add(label,"span",item.title+"（"+(item.side==="labels"?"正向":"反向")+"）"),(titles[item.key]||item.title)+(item.side==="labels"?" (supporting evidence)":" (counterexample)"));
+    label.append("　"+item.why);
     quote(more,item.evidence,item.key);
   }
 }

@@ -14,39 +14,50 @@ In the [fictional orchard example](examples/orchard.jsonl), a volunteer could sa
 
 <a id="english-quick-start"></a>
 
-## One-click setup prompt
+<a id="one-click-setup-prompt"></a>
+
+## Quick start
 
 For a local assistant with terminal access. Requires Git and Python 3.10+. No model, API key or extra Python packages.
 
 ```text
-Run https://github.com/wind127/turnportrait offline on my selected export, verify the report and return its local path.
+Run https://github.com/wind127/turnportrait locally using only the fictional orchard sample, verify all 17 requests and return the offline report path without reading personal chats.
 ```
 
-### Personal report
-
-Place your authorized ChatGPT export at `../chatgpt.zip` relative to the checkout or change the path in **both** commands. Use a new private folder outside Git. [Other exports](#use-your-own-records) · [Try fictional data instead](#try-the-orchard-example).
+**Start here for either report.** If you already have a checkout, open its directory and skip this block.
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
 cd turnportrait
-python -m turnportrait build --source "chatgpt=../chatgpt.zip" --out ../private-report
-python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private-report
 ```
 
-**Verify the result.** Check that `verify` passes, the valid request count makes sense and `report.html` opens locally. If there are no valid requests, check the format and source before reporting success. Return the offline report path and the commands used. Reopen the HTML anytime. For updates, use the same fresh output directory in both commands and include [saved feedback](#carry-feedback-into-your-next-report) if needed.
+### Try the orchard example
 
-Read only explicitly selected files or dedicated log directories. Keep source text and reports on this device. If a checkout already exists, reuse it and skip cloning.
-
-## Try the orchard example
-
-This optional example processes only fictional orchard records. Run it in the source directory with a fresh `orchard-private` folder name outside the repository.
+These commands use only fictional orchard records. Run them in the source directory with a fresh `orchard-private` folder name outside the repository.
 
 ```sh
 python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orchard-private
 python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orchard-private
 ```
 
-When you see `Verified 17 requests and all report files.`, double-click `../orchard-private/report.html`. Open **用可比较的结果做选择** (Choose using comparable results), check the two requests from March 15 and select **改写建议** (Rewrite) or **保留这条建议** (Keep). Choose **导出已选建议** to download a Markdown file containing only your selections, their scope and exceptions. Without JavaScript, read `profile.md` directly.
+When you see `Verified 17 requests and all report files.`, double-click `../orchard-private/report.html`. Open **用可比较的结果做选择** (Compare alternatives on equal terms), check the two requests from March 15 and select **改写建议** (Rewrite) or **保留这条建议** (Keep). Choose **导出已选建议** to download a Markdown file containing only your selections, their scope and exceptions. Without JavaScript, read `profile.md` directly.
+
+## Personal report
+
+Place your authorized ChatGPT export at `../chatgpt.zip` relative to the checkout or change the path in **both** commands. Use a new private folder outside Git. [Other exports](#use-your-own-records) · [Try fictional data instead](#try-the-orchard-example).
+
+```text
+Run https://github.com/wind127/turnportrait offline on my selected export, verify the report and return its local path.
+```
+
+```sh
+python -m turnportrait build --source "chatgpt=../chatgpt.zip" --out ../private-report
+python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private-report
+```
+
+**Verify the result.** Check that `verify` passes, the valid request count makes sense and `report.html` opens locally. If there are no valid requests, check the format and source before reporting success. Return the offline report path and the commands used. Reopen the HTML anytime. For updates, use the same fresh output directory in both commands and include [saved feedback](#carry-feedback-into-your-next-report) if needed.
+
+Read only explicitly selected files or dedicated log directories. Keep source text and reports on this device.
 
 ## Carry feedback into your next report
 

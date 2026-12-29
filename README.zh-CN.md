@@ -12,32 +12,26 @@
 
 **报告语言。** 用当前源码生成的离线报告默认显示简体中文。点「English headings」可切换建议类别、依据和反例标题，原文引句保持不变。建议正文、详细说明和 Markdown 导出仍使用中文，手动改写的建议保留原文。
 
-## 一键部署 Prompt
+<a id="一键部署-prompt"></a>
+
+## 快速开始
 
 发给能操作终端的本机助手。需要 Git 和 Python 3.10+，无需模型、密钥或额外 Python 包。
 
 ```text
-请用 https://github.com/wind127/turnportrait 离线处理我指定的导出文件，验证报告后给我本地路径。
+请只用 https://github.com/wind127/turnportrait 的虚构果园样例在本机生成报告，核验全部 17 条请求并返回离线报告路径，不读取个人聊天记录。
 ```
 
-### 个人报告部署
-
-下面假设获准使用的 ChatGPT 导出包与源码目录同级，名为 `chatgpt.zip`。如路径不同，两条命令都要改。输出到仓库外的新私有目录。[其他来源](#用自己的记录) · [用虚构记录试跑](#先看一个例子)。
+**两种报告共用这一步。** 已有源码时直接进入源码目录，跳过下面两行。
 
 ```sh
 git clone https://github.com/wind127/turnportrait.git
 cd turnportrait
-python -m turnportrait build --source "chatgpt=../chatgpt.zip" --out ../private-report
-python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private-report
 ```
 
-**验收**　确认 `verify` 通过、有效请求数符合预期、`report.html` 可本机打开。若没有有效请求，先核对格式和来源。交付离线报告路径与本次命令。下次直接打开报告，更新时为两条命令换同一个新输出目录，按需带上[已保存反馈](#让下一份报告记住你的反馈)。
+### 先看一个例子
 
-只读取本人指定的文件或专用日志目录，原文和报告保留在本机。已有源码时复用原目录，跳过克隆。
-
-## 先看一个例子
-
-**可选示例。** 这组命令只处理虚构的果园记录。在源码目录执行，确保仓库外的 `orchard-private` 尚不存在。
+这组命令只处理虚构的果园记录。在源码目录执行，确保仓库外的 `orchard-private` 尚不存在。
 
 ```sh
 python -m turnportrait build --source jsonl=examples/orchard.jsonl --out ../orchard-private
@@ -45,6 +39,23 @@ python -m turnportrait verify --source jsonl=examples/orchard.jsonl --out ../orc
 ```
 
 看到 `Verified 17 requests and all report files.` 后，双击 `../orchard-private/report.html`。打开「用可比较的结果做选择」，核对 3 月 15 日的两条请求，再选「改写建议」或「保留这条建议」。点「导出已选建议」可下载仅含已选建议、适用范围和边界的 Markdown。禁用 JavaScript 时可直接阅读 `profile.md`。
+
+## 个人报告部署
+
+下面假设获准使用的 ChatGPT 导出包与源码目录同级，名为 `chatgpt.zip`。如路径不同，两条命令都要改。输出到仓库外的新私有目录。[其他来源](#用自己的记录) · [用虚构记录试跑](#先看一个例子)。
+
+```text
+请用 https://github.com/wind127/turnportrait 离线处理我指定的导出文件，验证报告后给我本地路径。
+```
+
+```sh
+python -m turnportrait build --source "chatgpt=../chatgpt.zip" --out ../private-report
+python -m turnportrait verify --source "chatgpt=../chatgpt.zip" --out ../private-report
+```
+
+**验收**　确认 `verify` 通过、有效请求数符合预期、`report.html` 可本机打开。若没有有效请求，先核对格式和来源。交付离线报告路径与本次命令。下次直接打开报告，更新时为两条命令换同一个新输出目录，按需带上[已保存反馈](#让下一份报告记住你的反馈)。
+
+只读取本人指定的文件或专用日志目录，原文和报告保留在本机。
 
 ## 让下一份报告记住你的反馈
 

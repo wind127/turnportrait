@@ -115,7 +115,9 @@ def collect(sources, offset=0, until=None):
             sources_seen[src] += 1
             events.append(dict(ref=identity, session=session, source=src,
                                time=when_local, text=text))
-    events.sort(key=lambda e: (e["time"], e["ref"]))
+    # A date-only export can give an entire conversation the same timestamp.
+    # Stable sorting preserves turn order, including the anchor for a follow-up.
+    events.sort(key=lambda e: e["time"])
     if not events:
         raise ValueError("No usable requests. Check the format, dates and selected files.")
     return events, dict(records=dict(counters), sources=dict(sources_seen),

@@ -8,6 +8,7 @@ import re
 
 from . import __version__
 from .analysis import analyze, candidates
+from .corpus import digest
 from .reviewer import OPTIONS
 from .phrases import discover
 from .feedback import attach, load
@@ -121,15 +122,25 @@ def write(dest, events, audit, votes, decisions=None):
         with (dest / name).open("xb") as f:
             f.write(data)
         checks[name] = sha256(data).hexdigest()
-    manifest = dict(version=__version__, sha256=checks)
+    manifest = dict(version=__version__, tie_order="input", sha256=checks)
     (dest / "manifest.json").write_bytes((serialize(manifest) + "\n").encode())
 
 
-def verify(folder, events, audit, decisions=None):
+def verify(folder, events, audit, decisions=None, *, train=None, encoder=None, feedback_path=None):
     manifest = json.loads((folder / "manifest.json").read_bytes())
-    if manifest["version"] != __version__:
+    if not isinstance(manifest, dict) or manifest.get("version") != __version__:
         raise ValueError("Use the original TurnPortrait version for verification")
-    decisions = decisions or profile(events, feedback=load(folder / "feedback.json"))
+    checks = manifest.get("sha256")
+    if not isinstance(checks, dict) or set(checks) != set(FILES):
+        raise ValueError("Unexpected or incomplete file list in report manifest")
+    if "tie_order" not in manifest:
+        # Earlier reports ordered ties by anonymous reference. Replay that
+        # order before deriving context, without modifying the caller's data.
+        events = sorted(events, key=lambda e: (e["time"], e["ref"]))
+        audit = dict(audit, fingerprint=digest(events))
+    elif manifest["tie_order"] != "input":
+        raise ValueError("Unknown request order in report manifest")
+    decisions = decisions or profile(events, train, encoder, load(feedback_path or folder / "feedback.json"))
     votes = json.loads((folder / "votes.json").read_bytes())
     expected = {rule.key + "/" + h["ref"] for rule, hits, _ in candidates(events, decisions) for h in hits}
     if not isinstance(votes, dict) or (votes and set(votes) != expected) or any(
@@ -137,6 +148,6 @@ def verify(folder, events, audit, decisions=None):
         raise ValueError("Invalid vote ledger")
     for name, data in contents(events, audit, votes, decisions).items():
         saved = (folder / name).read_bytes()
-        if saved != data.encode() or sha256(saved).hexdigest() != manifest["sha256"][name]:
+        if saved != data.encode() or sha256(saved).hexdigest() != checks[name]:
             raise ValueError(f"Reproduction failed for {name}")
     return len(events)

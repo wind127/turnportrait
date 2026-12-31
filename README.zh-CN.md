@@ -99,7 +99,9 @@ python -m turnportrait build --source chatgpt=chatgpt.zip --source claude=claude
 {"id":"m1","session":"event-a","source":"jsonl","time":"2025-03-01T09:00:00Z","role":"user","text":"请比较两种果园预约方案。"}
 ```
 
-目录会递归读取 JSONL，避免选择主目录或整个磁盘。ZIP 只读名为 `conversations.json` 或带数字分卷的成员，仅支持存储和 Deflate，累计解压上限 256 MiB。JSON 文件或单个成员会整体载入内存。格式变化可能导致漏读，先检查「数据说明」。解析错误默认阻止出报告，`--allow-partial` 可保留可读部分和错误计数。
+请求按时间排序。同一时刻的请求保留读取顺序，因此只记录日期的日志也能让「同上」跟在原请求之后。同一会话分散在多个文件中时，请按对话顺序传入 `--source`，运行 `verify` 时保持顺序一致。指定目录时，会按名称排序并递归读取 JSONL。
+
+避免选择主目录或整个磁盘。ZIP 只读名为 `conversations.json` 或带数字分卷的成员，仅支持存储和 Deflate，累计解压上限 256 MiB。JSON 文件或单个成员会整体载入内存。格式变化可能导致漏读，先检查「数据说明」。解析错误默认阻止出报告，`--allow-partial` 可保留可读部分和错误计数。
 
 ## 怎么读结果
 
@@ -142,7 +144,9 @@ python -m turnportrait build --source jsonl=examples/orchard.jsonl --review-port
 |`evidence.jsonl`|清理后的所有有效请求，可按 ref 查找|
 |`votes.json`|可选模型的复查意见，默认空对象|
 |`feedback.json`|本次构建使用的本机反馈副本，默认没有标注|
-|`manifest.json`|工具版本和各文件 SHA-256|
+|`manifest.json`|工具版本、同一时刻的排序方式和各文件 SHA-256|
+
+复核未记录 `tie_order` 的旧报告时，仍按原来的匿名编号顺序重放。如需对相同时间的请求使用输入顺序，请在新目录中生成报告。
 
 用原版本、相同输入、时区及截止时间，改用 `verify` 子命令并指定已有目录。复核会重新读取源文件、使用已保存的模型判断重建输出并逐字节比较。复查模式不需要重传 `--review-port` 和 `--model`。混合模式仍需相同的 `--train`、`--encoder`、Python 和数值依赖环境。验证可以发现输入或文件变化，不能证明模型判断正确，也不能抵抗同时修改数据和清单的攻击。活动日志变化会影响计数，建议先留存只读副本。
 

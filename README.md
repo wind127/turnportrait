@@ -105,7 +105,9 @@ For generic JSONL, include a session ID, message ID and timestamp. Unix seconds 
 {"id":"m1","session":"event-a","source":"jsonl","time":"2025-03-01T09:00:00Z","role":"user","text":"请比较两种果园预约方案。"}
 ```
 
-Directories are scanned recursively for JSONL. Avoid choosing your entire drive or home folder. ZIP processing reads only `conversations.json` and its numbered parts. It supports stored and Deflate entries with a cumulative uncompressed limit of 256 MiB. Each JSON file or archive member loads into memory in full. Format changes may cause omissions, so check **数据说明** (Data notes) first. Parsing errors stop report generation by default. Use `--allow-partial` to retain readable material and error counts.
+Requests are sorted by time. Ties keep the order in which requests were read, so a follow-up stays after the request it refers to even in a date-only log. When a conversation spans files, pass `--source` arguments in conversation order and keep that order for `verify`. For a directory, JSONL files are read recursively in sorted name order.
+
+Avoid choosing your entire drive or home folder. ZIP processing reads only `conversations.json` and its numbered parts. It supports stored and Deflate entries with a cumulative uncompressed limit of 256 MiB. Each JSON file or archive member loads into memory in full. Format changes may cause omissions, so check **数据说明** (Data notes) first. Parsing errors stop report generation by default. Use `--allow-partial` to retain readable material and error counts.
 
 ## Read the results
 
@@ -157,7 +159,9 @@ The application sends only candidate excerpts and their topics to `127.0.0.1` an
 | `evidence.jsonl` | All cleaned, valid requests, searchable by `ref` |
 | `votes.json` | Optional model review results, an empty object by default |
 | `feedback.json` | Local copy of the feedback used in this build, with no annotations by default |
-| `manifest.json` | Tool version and SHA-256 digests for each file |
+| `manifest.json` | Tool version, tie ordering and SHA-256 digests for each file |
+
+Older reports without `tie_order` still use the original anonymous reference order during verification. Build a new report in a separate directory to use input order for tied timestamps.
 
 Run `verify` against the existing directory using the original version, inputs, time zone and cutoff. It rereads sources, recreates outputs from saved model judgments and compares them byte for byte. Model review needs no repeat of `--review-port` or `--model`. Hybrid mode still needs the same `--train`, `--encoder`, Python environment and numerical dependencies. Verification detects source or file changes. It cannot validate the model's judgment or detect someone changing both the data and manifest together. Active logs can change counts. Keep a read-only snapshot first.
 

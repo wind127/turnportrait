@@ -53,8 +53,8 @@ def main(argv=None):
         events, audit = collect(args.source, args.utc_offset, args.until)
         count = audit["records"]
         if args.action == "verify":
-            feedback = load(args.feedback or out / "feedback.json")
-            n = verify(out, events, audit, profile(events, args.train, args.encoder, feedback))
+            n = verify(out, events, audit, train=args.train, encoder=args.encoder,
+                       feedback_path=args.feedback)
             print(f"Verified {n} requests and all report files.")
             return 0
         errors = {k: count[k] for k in ("file_errors", "archive_errors", "invalid_json",
